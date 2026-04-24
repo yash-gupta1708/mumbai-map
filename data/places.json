@@ -1,0 +1,7246 @@
+[
+  {
+    "id": "kabra-prarthana",
+    "name": "Kabra Prarthana",
+    "category": "Stay",
+    "normalizedCategory": "stay",
+    "area": "Gulmohar Road / MHADA Colony Juhu / Vile Parle West",
+    "rating": null,
+    "famousFor": "Your home base for this Mumbai map.",
+    "pricePoint": null,
+    "lat": 19.1120539,
+    "lng": 72.8309895,
+    "anchorArea": "Juhu",
+    "coordinateSource": "geocoded-nearby-landmark",
+    "color": "#dc2626",
+    "isHome": true,
+    "distanceFromHomeKm": 0.0,
+    "nearestStation": {
+      "id": "azad-nagar",
+      "name": "Azad Nagar",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 1.12
+    }
+  },
+  {
+    "id": "juhu-beach-kayaking",
+    "name": "Juhu Beach Kayaking",
+    "category": "Adventure / water activity",
+    "normalizedCategory": "activity",
+    "area": "Juhu",
+    "rating": null,
+    "famousFor": "More active alternative to just walking the beach, with sunrise/sunset appeal.",
+    "pricePoint": null,
+    "lat": 19.1026521,
+    "lng": 72.8246792,
+    "anchorArea": "Juhu",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#0284c7",
+    "isHome": false,
+    "distanceFromHomeKm": 1.24,
+    "nearestStation": {
+      "id": "vile-parle",
+      "name": "Vile Parle",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 2.31
+    }
+  },
+  {
+    "id": "chor-bazaar",
+    "name": "Chor Bazaar",
+    "category": "Antiques / flea market",
+    "normalizedCategory": "sightseeing",
+    "area": "Bhendi Bazaar",
+    "rating": null,
+    "famousFor": "Best for curiosity, browsing, and old Bombay textures rather than polished shopping.",
+    "pricePoint": null,
+    "lat": 18.9593519,
+    "lng": 72.829914,
+    "anchorArea": "Bhendi Bazaar",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#0f766e",
+    "isHome": false,
+    "distanceFromHomeKm": 16.98,
+    "nearestStation": {
+      "id": "kalbadevi",
+      "name": "Kalbadevi",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.93
+    }
+  },
+  {
+    "id": "kala-ghoda",
+    "name": "Kala Ghoda",
+    "category": "Art district / walkable precinct",
+    "normalizedCategory": "sightseeing",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": "Good for galleries, architecture, bookstores, and aimless wandering.",
+    "pricePoint": null,
+    "lat": 18.9284581,
+    "lng": 72.8325994,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#0f766e",
+    "isHome": false,
+    "distanceFromHomeKm": 20.42,
+    "nearestStation": {
+      "id": "hutatma-chowk",
+      "name": "Hutatma Chowk",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.39
+    }
+  },
+  {
+    "id": "b-merwan-co",
+    "name": "B. Merwan & Co.",
+    "category": "Bakery / Irani",
+    "normalizedCategory": "eatery",
+    "area": "Grant Road",
+    "rating": null,
+    "famousFor": "Mawa cake, khari biscuits, akuri",
+    "pricePoint": null,
+    "lat": 18.9633,
+    "lng": 72.813,
+    "anchorArea": "Grant Road",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 16.65,
+    "nearestStation": {
+      "id": "grant-road-metro",
+      "name": "Grant Road Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.38
+    }
+  },
+  {
+    "id": "yazdani-bakery",
+    "name": "Yazdani Bakery",
+    "category": "Bakery / Irani",
+    "normalizedCategory": "eatery",
+    "area": "Fort",
+    "rating": null,
+    "famousFor": "Apple pie, brun maska, mawa cake",
+    "pricePoint": null,
+    "lat": 18.9330785,
+    "lng": 72.8335542,
+    "anchorArea": "Fort",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 19.9,
+    "nearestStation": {
+      "id": "hutatma-chowk",
+      "name": "Hutatma Chowk",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.22
+    }
+  },
+  {
+    "id": "twenty-seven-bakehouse",
+    "name": "Twenty Seven Bakehouse",
+    "category": "Bakery / desserts",
+    "normalizedCategory": "eatery",
+    "area": "Pali Hill / Bandra West",
+    "rating": null,
+    "famousFor": "Croissants, breads, pastries",
+    "pricePoint": null,
+    "lat": 19.0687,
+    "lng": 72.8263,
+    "anchorArea": "Pali Hill",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 4.85,
+    "nearestStation": {
+      "id": "khar-road",
+      "name": "Khar Road",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 1.41
+    }
+  },
+  {
+    "id": "monkey-bar",
+    "name": "Monkey Bar",
+    "category": "Bar / gastropub",
+    "normalizedCategory": "eatery",
+    "area": "Bandra West / Linking Road",
+    "rating": null,
+    "famousFor": "Cocktails, bar food",
+    "pricePoint": null,
+    "lat": 19.065927,
+    "lng": 72.8343804,
+    "anchorArea": "Linking Road",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 5.14,
+    "nearestStation": {
+      "id": "khar-road",
+      "name": "Khar Road",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 0.68
+    }
+  },
+  {
+    "id": "juhu-beach",
+    "name": "Juhu Beach",
+    "category": "Beach / promenade",
+    "normalizedCategory": "sightseeing",
+    "area": "Juhu",
+    "rating": null,
+    "famousFor": "Closest easy-access beach from your base and good for a loose evening walk/snack run.",
+    "pricePoint": null,
+    "lat": 19.1026521,
+    "lng": 72.8246792,
+    "anchorArea": "Juhu",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#0f766e",
+    "isHome": false,
+    "distanceFromHomeKm": 1.24,
+    "nearestStation": {
+      "id": "vile-parle",
+      "name": "Vile Parle",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 2.31
+    }
+  },
+  {
+    "id": "public-beer-hall-snack-bar",
+    "name": "Public Beer Hall & Snack Bar",
+    "category": "Beer hall / bar snacks",
+    "normalizedCategory": "eatery",
+    "area": "Versova",
+    "rating": null,
+    "famousFor": "Beer, regional bar snacks",
+    "pricePoint": null,
+    "lat": 19.1302521,
+    "lng": 72.8213775,
+    "anchorArea": "Versova",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 2.26,
+    "nearestStation": {
+      "id": "versova",
+      "name": "Versova",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 0.19
+    }
+  },
+  {
+    "id": "sthamba-global-brewery",
+    "name": "Sthamba Global Brewery",
+    "category": "Brewery / bar",
+    "normalizedCategory": "eatery",
+    "area": "Andheri West / Lokhandwala",
+    "rating": null,
+    "famousFor": "House brews, bar plates",
+    "pricePoint": null,
+    "lat": 19.1417,
+    "lng": 72.8247,
+    "anchorArea": "Lokhandwala",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 3.36,
+    "nearestStation": {
+      "id": "lower-oshiwara",
+      "name": "Lower Oshiwara",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 2A"
+      ],
+      "distanceKm": 1.16
+    }
+  },
+  {
+    "id": "kanheri-caves",
+    "name": "Kanheri Caves",
+    "category": "Buddhist caves / archaeology",
+    "normalizedCategory": "sightseeing",
+    "area": "Inside SGNP",
+    "rating": null,
+    "famousFor": "A better explorer pick than many standard city stops, especially when paired with the park.",
+    "pricePoint": null,
+    "lat": 19.2147,
+    "lng": 72.9106,
+    "anchorArea": "SGNP",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#0f766e",
+    "isHome": false,
+    "distanceFromHomeKm": 14.15,
+    "nearestStation": {
+      "id": "borivali-east-metro",
+      "name": "Borivali East",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 7"
+      ],
+      "distanceKm": 5.4
+    }
+  },
+  {
+    "id": "prithvi-cafe",
+    "name": "Prithvi Cafe",
+    "category": "Cafe / theatre hangout",
+    "normalizedCategory": "eatery",
+    "area": "Juhu",
+    "rating": null,
+    "famousFor": "Irish coffee, sandwiches, keema",
+    "pricePoint": null,
+    "lat": 19.1062054,
+    "lng": 72.825633,
+    "anchorArea": "Juhu",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 0.86,
+    "nearestStation": {
+      "id": "azad-nagar",
+      "name": "Azad Nagar",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 1.98
+    }
+  },
+  {
+    "id": "shankar-bhel",
+    "name": "Shankar Bhel",
+    "category": "Chaat / sandwiches",
+    "normalizedCategory": "eatery",
+    "area": "Khar West",
+    "rating": null,
+    "famousFor": "Bhel, sandwiches, chaat",
+    "pricePoint": null,
+    "lat": 19.0725,
+    "lng": 72.8344,
+    "anchorArea": "Khar West",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 4.41,
+    "nearestStation": {
+      "id": "khar-road",
+      "name": "Khar Road",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 0.66
+    }
+  },
+  {
+    "id": "dr-bhau-daji-lad-museum",
+    "name": "Dr. Bhau Daji Lad Museum",
+    "category": "City museum",
+    "normalizedCategory": "sightseeing",
+    "area": "Byculla",
+    "rating": null,
+    "famousFor": "Best museum for Mumbai-specific history and design context.",
+    "pricePoint": null,
+    "lat": 18.9791016,
+    "lng": 72.8347935,
+    "anchorArea": "Byculla",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#0f766e",
+    "isHome": false,
+    "distanceFromHomeKm": 14.79,
+    "nearestStation": {
+      "id": "byculla",
+      "name": "Byculla",
+      "mode": "local",
+      "systems": [
+        "Central Line"
+      ],
+      "distanceKm": 0.32
+    }
+  },
+  {
+    "id": "oh-dough",
+    "name": "Oh Dough",
+    "category": "Cookies / desserts / cafe",
+    "normalizedCategory": "eatery",
+    "area": "Kala Ghoda",
+    "rating": null,
+    "famousFor": "Giant cookies, desserts",
+    "pricePoint": null,
+    "lat": 18.9787476,
+    "lng": 72.8352916,
+    "anchorArea": "Kala Ghoda",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 14.83,
+    "nearestStation": {
+      "id": "byculla",
+      "name": "Byculla",
+      "mode": "local",
+      "systems": [
+        "Central Line"
+      ],
+      "distanceKm": 0.32
+    }
+  },
+  {
+    "id": "doolally-taproom",
+    "name": "Doolally Taproom",
+    "category": "Craft beer / pub",
+    "normalizedCategory": "other",
+    "area": "Khar / multiple outlets",
+    "rating": null,
+    "famousFor": "Fresh brews, cider, bar snacks",
+    "pricePoint": null,
+    "lat": 18.935482,
+    "lng": 72.82884,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#475569",
+    "isHome": false,
+    "distanceFromHomeKm": 19.64,
+    "nearestStation": {
+      "id": "churchgate",
+      "name": "Churchgate",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 0.22
+    }
+  },
+  {
+    "id": "k-rustoms-co-ice-cream-parlour",
+    "name": "K. Rustoms & Co. Ice Cream Parlour",
+    "category": "Desserts / Ice Cream",
+    "normalizedCategory": "eatery",
+    "area": "86 Veer Nariman Road, Stadium House, Churchgate, Mumbai 400020",
+    "rating": 4.5,
+    "famousFor": "Wafer sandwich ice creams, classic old-school Mumbai dessert stop",
+    "pricePoint": "\u20b9",
+    "lat": 18.9331765,
+    "lng": 72.8249893,
+    "anchorArea": "Churchgate",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 19.9,
+    "nearestStation": {
+      "id": "churchgate-metro",
+      "name": "Churchgate Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.17
+    }
+  },
+  {
+    "id": "bombay-sweet-shop-fort",
+    "name": "Bombay Sweet Shop (Fort)",
+    "category": "Desserts / Mithai",
+    "normalizedCategory": "eatery",
+    "area": "Shop 5B, 5C & 5D, Seksaria Chambers, 139 Nagindas Master Road, Fort, Mumbai",
+    "rating": 4.7,
+    "famousFor": "Modern mithai, desserts, snacks, chocolate-forward Indian sweets",
+    "pricePoint": "\u20b9\u20b9",
+    "lat": 18.930682,
+    "lng": 72.83734,
+    "anchorArea": "Fort",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 20.18,
+    "nearestStation": {
+      "id": "hutatma-chowk",
+      "name": "Hutatma Chowk",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.29
+    }
+  },
+  {
+    "id": "maharaja-dhaba",
+    "name": "Maharaja Dhaba",
+    "category": "Dhaba / North Indian / Mughlai",
+    "normalizedCategory": "other",
+    "area": "New Panvel / Navi Mumbai",
+    "rating": null,
+    "famousFor": "Kebabs, curries, biryani",
+    "pricePoint": null,
+    "lat": 18.9904678,
+    "lng": 73.1279357,
+    "anchorArea": "New Panvel",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#475569",
+    "isHome": false,
+    "distanceFromHomeKm": 34.01,
+    "nearestStation": {
+      "id": "kharghar",
+      "name": "Kharghar",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 8.33
+    }
+  },
+  {
+    "id": "anando-chocolate-milk",
+    "name": "Anando Chocolate Milk",
+    "category": "Flavoured milk / dessert drink",
+    "normalizedCategory": "other",
+    "area": "Girgaum / South Mumbai",
+    "rating": null,
+    "famousFor": "Chocolate flavoured milk",
+    "pricePoint": null,
+    "lat": 18.9538,
+    "lng": 72.8138,
+    "anchorArea": "Girgaon",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#475569",
+    "isHome": false,
+    "distanceFromHomeKm": 17.69,
+    "nearestStation": {
+      "id": "charni-road",
+      "name": "Charni Road",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 0.56
+    }
+  },
+  {
+    "id": "bandra-fort-castella-de-aguada",
+    "name": "Bandra Fort (Castella de Aguada)",
+    "category": "Fort / viewpoint",
+    "normalizedCategory": "other",
+    "area": "Bandra West",
+    "rating": null,
+    "famousFor": "History plus one of the best open views of the sea and Sea Link.",
+    "pricePoint": null,
+    "lat": 19.0583358,
+    "lng": 72.8302669,
+    "anchorArea": "Bandra West",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#475569",
+    "isHome": false,
+    "distanceFromHomeKm": 5.97,
+    "nearestStation": {
+      "id": "bandra",
+      "name": "Bandra",
+      "mode": "local",
+      "systems": [
+        "Western Line",
+        "Harbour Line"
+      ],
+      "distanceKm": 1.12
+    }
+  },
+  {
+    "id": "swati-snacks",
+    "name": "Swati Snacks",
+    "category": "Gujarati / Mumbai veg",
+    "normalizedCategory": "other",
+    "area": "Tardeo",
+    "rating": null,
+    "famousFor": "Panki, handvo, sev puri, seasonal specials",
+    "pricePoint": null,
+    "lat": 18.9722,
+    "lng": 72.8148,
+    "anchorArea": "Tardeo",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#475569",
+    "isHome": false,
+    "distanceFromHomeKm": 15.64,
+    "nearestStation": {
+      "id": "mumbai-central",
+      "name": "Mumbai Central",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 0.59
+    }
+  },
+  {
+    "id": "soam",
+    "name": "Soam",
+    "category": "Gujarati / home-style veg",
+    "normalizedCategory": "other",
+    "area": "Girgaon / Chowpatty",
+    "rating": null,
+    "famousFor": "Panki, dal dhokli, street-food style snacks",
+    "pricePoint": null,
+    "lat": 18.9546,
+    "lng": 72.8137,
+    "anchorArea": "Chowpatty",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#475569",
+    "isHome": false,
+    "distanceFromHomeKm": 17.6,
+    "nearestStation": {
+      "id": "charni-road",
+      "name": "Charni Road",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 0.55
+    }
+  },
+  {
+    "id": "taj-ice-cream",
+    "name": "Taj Ice Cream",
+    "category": "Heritage ice cream",
+    "normalizedCategory": "other",
+    "area": "Bohri Mohalla / Bhendi Bazaar",
+    "rating": null,
+    "famousFor": "Sitaphal, seasonal fruit flavours",
+    "pricePoint": null,
+    "lat": 18.9581,
+    "lng": 72.8334,
+    "anchorArea": "Bohri Mohalla",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#475569",
+    "isHome": false,
+    "distanceFromHomeKm": 17.12,
+    "nearestStation": {
+      "id": "kalbadevi",
+      "name": "Kalbadevi",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.89
+    }
+  },
+  {
+    "id": "khotachiwadi",
+    "name": "Khotachiwadi",
+    "category": "Heritage precinct",
+    "normalizedCategory": "sightseeing",
+    "area": "Girgaon / Charni Road",
+    "rating": null,
+    "famousFor": "Atmospheric old neighborhood with surviving Indo-Portuguese style homes.",
+    "pricePoint": null,
+    "lat": 18.9558,
+    "lng": 72.8184,
+    "anchorArea": "Charni Road",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#0f766e",
+    "isHome": false,
+    "distanceFromHomeKm": 17.42,
+    "nearestStation": {
+      "id": "charni-road",
+      "name": "Charni Road",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 0.05
+    }
+  },
+  {
+    "id": "naturals-ice-cream-original-store",
+    "name": "Naturals Ice Cream (Original Store)",
+    "category": "Ice cream",
+    "normalizedCategory": "other",
+    "area": "Juhu",
+    "rating": null,
+    "famousFor": "Tender coconut, sitaphal",
+    "pricePoint": null,
+    "lat": 19.1070215,
+    "lng": 72.8275275,
+    "anchorArea": "Juhu",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#475569",
+    "isHome": false,
+    "distanceFromHomeKm": 0.67,
+    "nearestStation": {
+      "id": "azad-nagar",
+      "name": "Azad Nagar",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 1.79
+    }
+  },
+  {
+    "id": "new-york-ice-cream-parlour",
+    "name": "New York Ice Cream Parlour",
+    "category": "Ice cream / desserts",
+    "normalizedCategory": "eatery",
+    "area": "Churchgate / Marine Drive",
+    "rating": null,
+    "famousFor": "Classic scoops, sundaes",
+    "pricePoint": null,
+    "lat": 18.931782,
+    "lng": 72.83074,
+    "anchorArea": "Churchgate",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 20.05,
+    "nearestStation": {
+      "id": "hutatma-chowk",
+      "name": "Hutatma Chowk",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.42
+    }
+  },
+  {
+    "id": "sassanian-restaurant-bakery",
+    "name": "Sassanian Restaurant & Bakery",
+    "category": "Irani / Parsi",
+    "normalizedCategory": "other",
+    "area": "Marine Lines / Dhobi Talao",
+    "rating": null,
+    "famousFor": "Dhansak, bun maska, cakes, biscuits",
+    "pricePoint": null,
+    "lat": 18.9447,
+    "lng": 72.8318,
+    "anchorArea": "Dhobi Talao",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#475569",
+    "isHome": false,
+    "distanceFromHomeKm": 18.61,
+    "nearestStation": {
+      "id": "csmt-metro",
+      "name": "CSMT Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.65
+    }
+  },
+  {
+    "id": "cafe-colony",
+    "name": "Cafe Colony",
+    "category": "Irani cafe",
+    "normalizedCategory": "eatery",
+    "area": "Dadar East",
+    "rating": null,
+    "famousFor": "Irani chai, kebabs, keema, Sulemani chai",
+    "pricePoint": null,
+    "lat": 19.0178,
+    "lng": 72.8478,
+    "anchorArea": "Dadar",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 10.63,
+    "nearestStation": {
+      "id": "dadar-cr",
+      "name": "Dadar (Central)",
+      "mode": "local",
+      "systems": [
+        "Central Line"
+      ],
+      "distanceKm": 0.33
+    }
+  },
+  {
+    "id": "cafe-irani-chai",
+    "name": "Cafe Irani Chai",
+    "category": "Irani cafe",
+    "normalizedCategory": "eatery",
+    "area": "Mahim",
+    "rating": null,
+    "famousFor": "Irani chai, bun maska, keema, rolls",
+    "pricePoint": null,
+    "lat": 19.0358,
+    "lng": 72.84,
+    "anchorArea": "Mahim",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 8.53,
+    "nearestStation": {
+      "id": "shitaladevi",
+      "name": "Shitaladevi",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.22
+    }
+  },
+  {
+    "id": "cafe-military",
+    "name": "Cafe Military",
+    "category": "Irani cafe",
+    "normalizedCategory": "eatery",
+    "area": "Fort",
+    "rating": null,
+    "famousFor": "Biryani, bun maska, fish and chips",
+    "pricePoint": null,
+    "lat": 18.9307521,
+    "lng": 72.8320601,
+    "anchorArea": "Fort",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 20.16,
+    "nearestStation": {
+      "id": "hutatma-chowk",
+      "name": "Hutatma Chowk",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.29
+    }
+  },
+  {
+    "id": "kyani-co",
+    "name": "Kyani & Co.",
+    "category": "Irani cafe",
+    "normalizedCategory": "eatery",
+    "area": "Marine Lines / Dhobi Talao",
+    "rating": null,
+    "famousFor": "Bun maska, Irani chai, caramel custard",
+    "pricePoint": null,
+    "lat": 18.941382,
+    "lng": 72.83484,
+    "anchorArea": "Dhobi Talao",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 18.98,
+    "nearestStation": {
+      "id": "csmt-metro",
+      "name": "CSMT Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.17
+    }
+  },
+  {
+    "id": "olympia-coffee-house",
+    "name": "Olympia Coffee House",
+    "category": "Irani cafe / breakfast",
+    "normalizedCategory": "eatery",
+    "area": "Colaba",
+    "rating": null,
+    "famousFor": "Keema pav, omelette toast, Irani chai",
+    "pricePoint": null,
+    "lat": 18.9067,
+    "lng": 72.8147,
+    "anchorArea": "Colaba",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 22.9,
+    "nearestStation": {
+      "id": "cuffe-parade",
+      "name": "Cuffe Parade",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.58
+    }
+  },
+  {
+    "id": "mia-kebab-miya-kebabs",
+    "name": "Mia Kebab (Miya Kebabs)",
+    "category": "Kebabs / shawarma",
+    "normalizedCategory": "eatery",
+    "area": "Bandra West / Pali Village",
+    "rating": null,
+    "famousFor": "Shawarma, kebabs, baida roti",
+    "pricePoint": null,
+    "lat": 19.0687787,
+    "lng": 72.8261815,
+    "anchorArea": "Bandra West",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 4.84,
+    "nearestStation": {
+      "id": "khar-road",
+      "name": "Khar Road",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 1.42
+    }
+  },
+  {
+    "id": "aaswad",
+    "name": "Aaswad",
+    "category": "Maharashtrian vegetarian",
+    "normalizedCategory": "other",
+    "area": "Shivaji Park / Dadar",
+    "rating": null,
+    "famousFor": "Misal pav, sabudana vada, thalipeeth",
+    "pricePoint": null,
+    "lat": 19.014482,
+    "lng": 72.85084,
+    "anchorArea": "Dadar",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#475569",
+    "isHome": false,
+    "distanceFromHomeKm": 11.05,
+    "nearestStation": {
+      "id": "wadala-road",
+      "name": "Wadala Road",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 0.67
+    }
+  },
+  {
+    "id": "crawford-market",
+    "name": "Crawford Market",
+    "category": "Market / Sightseeing",
+    "normalizedCategory": "sightseeing",
+    "area": "Lokmanya Tilak Rd, Dhobi Talao, Chhatrapati Shivaji Terminus Area, Mumbai 400001",
+    "rating": 3.9,
+    "famousFor": "Wholesale-style market wandering, produce, spices, shopping, old-Bombay vibe",
+    "pricePoint": "Free to explore",
+    "lat": 18.9473586,
+    "lng": 72.8337336,
+    "anchorArea": "Dhobi Talao",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#0f766e",
+    "isHome": false,
+    "distanceFromHomeKm": 18.32,
+    "nearestStation": {
+      "id": "kalbadevi",
+      "name": "Kalbadevi",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.6
+    }
+  },
+  {
+    "id": "colaba-causeway",
+    "name": "Colaba Causeway",
+    "category": "Market street / neighborhood",
+    "normalizedCategory": "sightseeing",
+    "area": "Colaba",
+    "rating": null,
+    "famousFor": "Chaotic, browsable, and ideal for walking, shopping, and people-watching.",
+    "pricePoint": null,
+    "lat": 18.9176506,
+    "lng": 72.8277167,
+    "anchorArea": "Colaba",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#0f766e",
+    "isHome": false,
+    "distanceFromHomeKm": 21.62,
+    "nearestStation": {
+      "id": "hutatma-chowk",
+      "name": "Hutatma Chowk",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 1.7
+    }
+  },
+  {
+    "id": "gateway-of-india",
+    "name": "Gateway of India",
+    "category": "Monument / waterfront",
+    "normalizedCategory": "other",
+    "area": "Colaba",
+    "rating": null,
+    "famousFor": "Iconic arch, harbor views, and the launch point for Elephanta ferries.",
+    "pricePoint": null,
+    "lat": 18.907092,
+    "lng": 72.810217,
+    "anchorArea": "Colaba",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#475569",
+    "isHome": false,
+    "distanceFromHomeKm": 22.9,
+    "nearestStation": {
+      "id": "cuffe-parade",
+      "name": "Cuffe Parade",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.39
+    }
+  },
+  {
+    "id": "persian-darbar",
+    "name": "Persian Darbar",
+    "category": "Mughlai / North Indian",
+    "normalizedCategory": "other",
+    "area": "Byculla / multiple outlets",
+    "rating": null,
+    "famousFor": "Tandoori platters, biryani, kebabs",
+    "pricePoint": null,
+    "lat": 18.972982,
+    "lng": 72.83544,
+    "anchorArea": "Byculla",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#475569",
+    "isHome": false,
+    "distanceFromHomeKm": 15.47,
+    "nearestStation": {
+      "id": "byculla",
+      "name": "Byculla",
+      "mode": "local",
+      "systems": [
+        "Central Line"
+      ],
+      "distanceKm": 0.48
+    }
+  },
+  {
+    "id": "csmvs",
+    "name": "CSMVS",
+    "category": "Museum",
+    "normalizedCategory": "sightseeing",
+    "area": "Kala Ghoda",
+    "rating": null,
+    "famousFor": "Big, high-quality museum that rewards a slow visit if you like art/history.",
+    "pricePoint": null,
+    "lat": 18.9261312,
+    "lng": 72.8330463,
+    "anchorArea": "Kala Ghoda",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#0f766e",
+    "isHome": false,
+    "distanceFromHomeKm": 20.67,
+    "nearestStation": {
+      "id": "hutatma-chowk",
+      "name": "Hutatma Chowk",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.61
+    }
+  },
+  {
+    "id": "breach-candy",
+    "name": "Breach Candy",
+    "category": "Neighborhood / Sightseeing",
+    "normalizedCategory": "other",
+    "area": "Bhulabhai Desai Road / Cumballa Hill side, South Mumbai",
+    "rating": null,
+    "famousFor": "Upscale sea-facing South Mumbai neighborhood, promenade views, old-money city vibe",
+    "pricePoint": "Free to explore / Upscale area",
+    "lat": 18.9714363,
+    "lng": 72.8051492,
+    "anchorArea": "Cumballa Hill",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#475569",
+    "isHome": false,
+    "distanceFromHomeKm": 15.87,
+    "nearestStation": {
+      "id": "grant-road-metro",
+      "name": "Grant Road Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 1.13
+    }
+  },
+  {
+    "id": "khaane-khaas",
+    "name": "Khaane Khaas",
+    "category": "North Indian / Mughlai / Peshawari",
+    "normalizedCategory": "other",
+    "area": "Nagpada / Agripada",
+    "rating": null,
+    "famousFor": "Kabli angara, seekh, dal",
+    "pricePoint": null,
+    "lat": 18.9698,
+    "lng": 72.828,
+    "anchorArea": "Nagpada",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#475569",
+    "isHome": false,
+    "distanceFromHomeKm": 15.82,
+    "nearestStation": {
+      "id": "mumbai-central",
+      "name": "Mumbai Central",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 0.92
+    }
+  },
+  {
+    "id": "ranwar-village",
+    "name": "Ranwar Village",
+    "category": "Old village precinct",
+    "normalizedCategory": "sightseeing",
+    "area": "Bandra West",
+    "rating": null,
+    "famousFor": "One of Bandra's oldest surviving East Indian neighborhoods with quiet lanes and old homes.",
+    "pricePoint": null,
+    "lat": 19.061092,
+    "lng": 72.831517,
+    "anchorArea": "Bandra West",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#0f766e",
+    "isHome": false,
+    "distanceFromHomeKm": 5.67,
+    "nearestStation": {
+      "id": "bandra",
+      "name": "Bandra",
+      "mode": "local",
+      "systems": [
+        "Western Line",
+        "Harbour Line"
+      ],
+      "distanceKm": 1.15
+    }
+  },
+  {
+    "id": "britannia-co",
+    "name": "Britannia & Co.",
+    "category": "Parsi / Irani",
+    "normalizedCategory": "other",
+    "area": "Ballard Estate / Fort",
+    "rating": null,
+    "famousFor": "Berry pulao, salli boti, patra ni machhi",
+    "pricePoint": null,
+    "lat": 18.9344727,
+    "lng": 72.8403579,
+    "anchorArea": "Ballard Estate",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#475569",
+    "isHome": false,
+    "distanceFromHomeKm": 19.77,
+    "nearestStation": {
+      "id": "hutatma-chowk",
+      "name": "Hutatma Chowk",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.69
+    }
+  },
+  {
+    "id": "jimmy-boy-mahim-listing",
+    "name": "Jimmy Boy (Mahim listing)",
+    "category": "Parsi / Irani",
+    "normalizedCategory": "other",
+    "area": "3/B, Hiren Industrial Estate, Mogul Lane, Mahim, Mumbai",
+    "rating": 4.3,
+    "famousFor": "Jardaloo salli boti, gravy cutlet, patra fish, raspberry soda, Parsi classics",
+    "pricePoint": "\u20b9\u20b9",
+    "lat": 19.032482,
+    "lng": 72.84304,
+    "anchorArea": "Mahim",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#475569",
+    "isHome": false,
+    "distanceFromHomeKm": 8.94,
+    "nearestStation": {
+      "id": "mahim-jn",
+      "name": "Mahim Junction",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 0.59
+    }
+  },
+  {
+    "id": "dinshaw-s-xpress-cafe",
+    "name": "Dinshaw's Xpress Cafe",
+    "category": "Parsi cafe",
+    "normalizedCategory": "eatery",
+    "area": "Oshiwara / Andheri West",
+    "rating": null,
+    "famousFor": "Keema pao, salli boti, berry pulao",
+    "pricePoint": null,
+    "lat": 19.1482697,
+    "lng": 72.8316484,
+    "anchorArea": "Andheri West",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 4.03,
+    "nearestStation": {
+      "id": "lower-oshiwara",
+      "name": "Lower Oshiwara",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 2A"
+      ],
+      "distanceKm": 0.64
+    }
+  },
+  {
+    "id": "pass-the-salt",
+    "name": "Pass The Salt",
+    "category": "Pizza / cafe",
+    "normalizedCategory": "eatery",
+    "area": "Fort",
+    "rating": null,
+    "famousFor": "Deep-dish or craft pizza",
+    "pricePoint": null,
+    "lat": 18.936739,
+    "lng": 72.83787,
+    "anchorArea": "Fort",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 19.51,
+    "nearestStation": {
+      "id": "csmt-rail",
+      "name": "CSMT",
+      "mode": "local",
+      "systems": [
+        "Central Line",
+        "Harbour Line"
+      ],
+      "distanceKm": 0.43
+    }
+  },
+  {
+    "id": "marine-drive",
+    "name": "Marine Drive",
+    "category": "Promenade / sea face",
+    "normalizedCategory": "sightseeing",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": "Classic sunset promenade and one of the best low-effort city experiences.",
+    "pricePoint": null,
+    "lat": 18.9304214,
+    "lng": 72.822244,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#0f766e",
+    "isHome": false,
+    "distanceFromHomeKm": 20.22,
+    "nearestStation": {
+      "id": "churchgate-metro",
+      "name": "Churchgate Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.53
+    }
+  },
+  {
+    "id": "toto-s-garage",
+    "name": "Toto's Garage",
+    "category": "Pub / bar",
+    "normalizedCategory": "eatery",
+    "area": "Pali Hill / Bandra West",
+    "rating": null,
+    "famousFor": "Beer, Chinese bar food",
+    "pricePoint": null,
+    "lat": 19.0624858,
+    "lng": 72.8298004,
+    "anchorArea": "Pali Hill",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 5.51,
+    "nearestStation": {
+      "id": "khar-road",
+      "name": "Khar Road",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 1.29
+    }
+  },
+  {
+    "id": "st-thomas-cathedral",
+    "name": "St. Thomas Cathedral",
+    "category": "Religious Site / Cathedral / Christian heritage",
+    "normalizedCategory": "other",
+    "area": "Fort / Horniman Circle",
+    "rating": null,
+    "famousFor": "Oldest church in Mumbai and an easy heritage-spiritual stop while walking Fort.",
+    "pricePoint": null,
+    "lat": 18.9318624,
+    "lng": 72.8336822,
+    "anchorArea": "Fort",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#475569",
+    "isHome": false,
+    "distanceFromHomeKm": 20.04,
+    "nearestStation": {
+      "id": "hutatma-chowk",
+      "name": "Hutatma Chowk",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.12
+    }
+  },
+  {
+    "id": "mount-mary-basilica",
+    "name": "Mount Mary Basilica",
+    "category": "Religious Site / Catholic basilica",
+    "normalizedCategory": "other",
+    "area": "Bandra West",
+    "rating": null,
+    "famousFor": "Peaceful hilltop church with sea views and one of Bandra's most loved spiritual sites.",
+    "pricePoint": null,
+    "lat": 19.0583358,
+    "lng": 72.8302669,
+    "anchorArea": "Bandra West",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#475569",
+    "isHome": false,
+    "distanceFromHomeKm": 5.97,
+    "nearestStation": {
+      "id": "bandra",
+      "name": "Bandra",
+      "mode": "local",
+      "systems": [
+        "Western Line",
+        "Harbour Line"
+      ],
+      "distanceKm": 1.12
+    }
+  },
+  {
+    "id": "siddhivinayak-temple",
+    "name": "Siddhivinayak Temple",
+    "category": "Religious Site / Hindu / Ganesha",
+    "normalizedCategory": "other",
+    "area": "Prabhadevi",
+    "rating": null,
+    "famousFor": "One of Mumbai's most revered temples and a must-do if you want a classic Mumbai spiritual stop.",
+    "pricePoint": null,
+    "lat": 19.0166,
+    "lng": 72.8295,
+    "anchorArea": "Prabhadevi",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#475569",
+    "isHome": false,
+    "distanceFromHomeKm": 10.62,
+    "nearestStation": {
+      "id": "siddhivinayak",
+      "name": "Siddhivinayak",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.19
+    }
+  },
+  {
+    "id": "mahalaxmi-temple",
+    "name": "Mahalaxmi Temple",
+    "category": "Religious Site / Hindu / Goddess",
+    "normalizedCategory": "other",
+    "area": "Bhulabhai Desai Marg",
+    "rating": null,
+    "famousFor": "Important city temple and easy to combine with Haji Ali / Tardeo side plans.",
+    "pricePoint": null,
+    "lat": 18.941539,
+    "lng": 72.82937,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#475569",
+    "isHome": false,
+    "distanceFromHomeKm": 18.96,
+    "nearestStation": {
+      "id": "marine-lines",
+      "name": "Marine Lines",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 0.65
+    }
+  },
+  {
+    "id": "iskcon-juhu",
+    "name": "ISKCON Juhu",
+    "category": "Religious Site / Hindu / Krishna",
+    "normalizedCategory": "other",
+    "area": "Juhu",
+    "rating": null,
+    "famousFor": "Large marble temple complex with darshan, prasadam, and a calm campus near the beach.",
+    "pricePoint": null,
+    "lat": 19.1129458,
+    "lng": 72.8269424,
+    "anchorArea": "Juhu",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#475569",
+    "isHome": false,
+    "distanceFromHomeKm": 0.44,
+    "nearestStation": {
+      "id": "dn-nagar",
+      "name": "D.N. Nagar",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1",
+        "Metro Line 2A"
+      ],
+      "distanceKm": 1.31
+    }
+  },
+  {
+    "id": "babulnath-temple",
+    "name": "Babulnath Temple",
+    "category": "Religious Site / Hindu / Shiva",
+    "normalizedCategory": "other",
+    "area": "Charni Road / Malabar Hill edge",
+    "rating": null,
+    "famousFor": "Old Shiva temple on a small hill close to Girgaon / Chowpatty.",
+    "pricePoint": null,
+    "lat": 18.952482,
+    "lng": 72.82144,
+    "anchorArea": "Charni Road",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#475569",
+    "isHome": false,
+    "distanceFromHomeKm": 17.77,
+    "nearestStation": {
+      "id": "charni-road",
+      "name": "Charni Road",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 0.44
+    }
+  },
+  {
+    "id": "walkeshwar-temple",
+    "name": "Walkeshwar Temple",
+    "category": "Religious Site / Hindu / Shiva",
+    "normalizedCategory": "other",
+    "area": "Malabar Hill",
+    "rating": null,
+    "famousFor": "Ancient temple precinct near Banganga with strong old-Mumbai sacred ambience.",
+    "pricePoint": null,
+    "lat": 18.9456145,
+    "lng": 72.7932007,
+    "anchorArea": "Malabar Hill",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#475569",
+    "isHome": false,
+    "distanceFromHomeKm": 18.93,
+    "nearestStation": {
+      "id": "charni-road",
+      "name": "Charni Road",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 2.91
+    }
+  },
+  {
+    "id": "mumbadevi-temple",
+    "name": "Mumbadevi Temple",
+    "category": "Religious Site / Hindu / city goddess",
+    "normalizedCategory": "other",
+    "area": "Bhuleshwar",
+    "rating": null,
+    "famousFor": "Historic temple tied to the city's identity and name.",
+    "pricePoint": null,
+    "lat": 18.9519817,
+    "lng": 72.8307259,
+    "anchorArea": "Bhuleshwar",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#475569",
+    "isHome": false,
+    "distanceFromHomeKm": 17.8,
+    "nearestStation": {
+      "id": "kalbadevi",
+      "name": "Kalbadevi",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.17
+    }
+  },
+  {
+    "id": "global-vipassana-pagoda",
+    "name": "Global Vipassana Pagoda",
+    "category": "Religious Site / Meditation / Buddhist-inspired",
+    "normalizedCategory": "other",
+    "area": "Gorai",
+    "rating": null,
+    "famousFor": "Longer detour, but a distinctive contemplative site and major architectural landmark.",
+    "pricePoint": null,
+    "lat": 19.2364095,
+    "lng": 72.8187174,
+    "anchorArea": "Gorai",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#475569",
+    "isHome": false,
+    "distanceFromHomeKm": 13.89,
+    "nearestStation": {
+      "id": "borivali",
+      "name": "Borivali",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 4.14
+    }
+  },
+  {
+    "id": "haji-ali-dargah",
+    "name": "Haji Ali Dargah",
+    "category": "Religious Site / Sufi dargah",
+    "normalizedCategory": "religious",
+    "area": "Worli / Mahalakshmi",
+    "rating": null,
+    "famousFor": "Iconic sea-linked shrine with one of the city's most recognizable approaches.",
+    "pricePoint": null,
+    "lat": 18.9828229,
+    "lng": 72.8089926,
+    "anchorArea": "Worli",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#7c3aed",
+    "isHome": false,
+    "distanceFromHomeKm": 14.55,
+    "nearestStation": {
+      "id": "mahalaxmi",
+      "name": "Mahalaxmi",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 1.05
+    }
+  },
+  {
+    "id": "mahim-dargah",
+    "name": "Mahim Dargah",
+    "category": "Religious Site / Sufi dargah",
+    "normalizedCategory": "religious",
+    "area": "Mahim",
+    "rating": null,
+    "famousFor": "Historic dargah of Makhdoom Ali Mahimi and an important spiritual stop in central-west Mumbai.",
+    "pricePoint": null,
+    "lat": 19.0423145,
+    "lng": 72.8398344,
+    "anchorArea": "Mahim",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#7c3aed",
+    "isHome": false,
+    "distanceFromHomeKm": 7.81,
+    "nearestStation": {
+      "id": "shitaladevi",
+      "name": "Shitaladevi",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.61
+    }
+  },
+  {
+    "id": "7-hills-juhu",
+    "name": "7 Hills Juhu",
+    "category": "Resto-bar",
+    "normalizedCategory": "eatery",
+    "area": "Juhu",
+    "rating": null,
+    "famousFor": "Bar snacks, cocktails",
+    "pricePoint": null,
+    "lat": 19.1070215,
+    "lng": 72.8275275,
+    "anchorArea": "Juhu",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 0.67,
+    "nearestStation": {
+      "id": "azad-nagar",
+      "name": "Azad Nagar",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 1.79
+    }
+  },
+  {
+    "id": "banganga-tank",
+    "name": "Banganga Tank",
+    "category": "Sacred heritage precinct",
+    "normalizedCategory": "sightseeing",
+    "area": "Walkeshwar / Malabar Hill",
+    "rating": null,
+    "famousFor": "Feels unlike the rest of Mumbai and is one of the city's strongest explorer picks.",
+    "pricePoint": null,
+    "lat": 18.9454907,
+    "lng": 72.7936429,
+    "anchorArea": "Walkeshwar",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#0f766e",
+    "isHome": false,
+    "distanceFromHomeKm": 18.93,
+    "nearestStation": {
+      "id": "charni-road",
+      "name": "Charni Road",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 2.87
+    }
+  },
+  {
+    "id": "veronica-s",
+    "name": "Veronica's",
+    "category": "Sandwich shop / cafe",
+    "normalizedCategory": "eatery",
+    "area": "Ranwar / Bandra West",
+    "rating": null,
+    "famousFor": "Sandwiches, coffee",
+    "pricePoint": null,
+    "lat": 19.0540462,
+    "lng": 72.8268024,
+    "anchorArea": "Ranwar",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 6.47,
+    "nearestStation": {
+      "id": "bandra",
+      "name": "Bandra",
+      "mode": "local",
+      "systems": [
+        "Western Line",
+        "Harbour Line"
+      ],
+      "distanceKm": 1.41
+    }
+  },
+  {
+    "id": "trishna",
+    "name": "Trishna",
+    "category": "Seafood",
+    "normalizedCategory": "eatery",
+    "area": "Kala Ghoda / Fort",
+    "rating": null,
+    "famousFor": "Butter garlic crab, pomfret",
+    "pricePoint": null,
+    "lat": 18.9286576,
+    "lng": 72.8323932,
+    "anchorArea": "Kala Ghoda",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 20.39,
+    "nearestStation": {
+      "id": "hutatma-chowk",
+      "name": "Hutatma Chowk",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.39
+    }
+  },
+  {
+    "id": "time-to-sea",
+    "name": "Time To Sea",
+    "category": "Seafood / Goan / Coastal",
+    "normalizedCategory": "eatery",
+    "area": "Ground Floor, 26, Link Plaza, Oshiwara, Andheri West, Mumbai",
+    "rating": 4.5,
+    "famousFor": "Coastal seafood, Goan and Maharashtrian plates",
+    "pricePoint": "\u20b9\u20b9\u20b9",
+    "lat": 19.133382,
+    "lng": 72.83084,
+    "anchorArea": "Andheri West",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 2.37,
+    "nearestStation": {
+      "id": "andheri-west-metro",
+      "name": "Andheri West",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 2A"
+      ],
+      "distanceKm": 0.36
+    }
+  },
+  {
+    "id": "fresh-catch",
+    "name": "Fresh Catch",
+    "category": "Seafood / Karwari",
+    "normalizedCategory": "eatery",
+    "area": "Lt Kotnis Marg, Mahim, Mumbai",
+    "rating": 4.3,
+    "famousFor": "Homestyle seafood, bombil fry, fresh catch of the day",
+    "pricePoint": "\u20b9\u20b9",
+    "lat": 19.038539,
+    "lng": 72.84357,
+    "anchorArea": "Mahim",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 8.28,
+    "nearestStation": {
+      "id": "mahim-jn",
+      "name": "Mahim Junction",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 0.36
+    }
+  },
+  {
+    "id": "gajalee",
+    "name": "Gajalee",
+    "category": "Seafood / Maharashtrian",
+    "normalizedCategory": "eatery",
+    "area": "Kadamgiri Complex, Hanuman Road, Vile Parle East, Mumbai",
+    "rating": 4.4,
+    "famousFor": "Clam masala, tandoori crab, stuffed pomfret, surmai curry",
+    "pricePoint": "\u20b9\u20b9\u20b9",
+    "lat": 19.1007,
+    "lng": 72.8513,
+    "anchorArea": "Vile Parle East",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 2.48,
+    "nearestStation": {
+      "id": "vile-parle",
+      "name": "Vile Parle",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 0.55
+    }
+  },
+  {
+    "id": "jai-jawan",
+    "name": "Jai Jawan",
+    "category": "Seafood / kebabs / North Indian",
+    "normalizedCategory": "eatery",
+    "area": "Bandra West / Linking Road",
+    "rating": null,
+    "famousFor": "Prawns koliwada, fish fry, seekh kebab",
+    "pricePoint": null,
+    "lat": 19.0680214,
+    "lng": 72.8323561,
+    "anchorArea": "Linking Road",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 4.9,
+    "nearestStation": {
+      "id": "khar-road",
+      "name": "Khar Road",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 0.79
+    }
+  },
+  {
+    "id": "cafe-madras",
+    "name": "Cafe Madras",
+    "category": "South Indian",
+    "normalizedCategory": "other",
+    "area": "Matunga",
+    "rating": null,
+    "famousFor": "Dosas, filter coffee",
+    "pricePoint": null,
+    "lat": 19.0276726,
+    "lng": 72.8550473,
+    "anchorArea": "Matunga",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#475569",
+    "isHome": false,
+    "distanceFromHomeKm": 9.72,
+    "nearestStation": {
+      "id": "kings-circle",
+      "name": "King's Circle",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 0.2
+    }
+  },
+  {
+    "id": "a1-samosa-opp-gurukripa",
+    "name": "A1 Samosa (opp. Gurukripa)",
+    "category": "Street food",
+    "normalizedCategory": "eatery",
+    "area": "Sion",
+    "rating": null,
+    "famousFor": "Punjabi/aloo samosa",
+    "pricePoint": null,
+    "lat": 19.0465213,
+    "lng": 72.8632834,
+    "anchorArea": "Sion",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 8.04,
+    "nearestStation": {
+      "id": "sion-rail",
+      "name": "Sion",
+      "mode": "local",
+      "systems": [
+        "Central Line"
+      ],
+      "distanceKm": 0.17
+    }
+  },
+  {
+    "id": "amar-juice-centre",
+    "name": "Amar Juice Centre",
+    "category": "Street food / juices / pav bhaji",
+    "normalizedCategory": "eatery",
+    "area": "Juhu",
+    "rating": null,
+    "famousFor": "Pav bhaji, grilled sandwiches, juices",
+    "pricePoint": null,
+    "lat": 19.1070215,
+    "lng": 72.8275275,
+    "anchorArea": "Juhu",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 0.67,
+    "nearestStation": {
+      "id": "azad-nagar",
+      "name": "Azad Nagar",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 1.79
+    }
+  },
+  {
+    "id": "sardar-pav-bhaji",
+    "name": "Sardar Pav Bhaji",
+    "category": "Street food / pav bhaji",
+    "normalizedCategory": "eatery",
+    "area": "Tardeo",
+    "rating": null,
+    "famousFor": "Butter pav bhaji, cheese pav bhaji",
+    "pricePoint": null,
+    "lat": 18.9722351,
+    "lng": 72.8203423,
+    "anchorArea": "Tardeo",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 15.59,
+    "nearestStation": {
+      "id": "mumbai-central",
+      "name": "Mumbai Central",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 0.38
+    }
+  },
+  {
+    "id": "ashok-vada-pav",
+    "name": "Ashok Vada Pav",
+    "category": "Street food / vada pav",
+    "normalizedCategory": "eatery",
+    "area": "Dadar West / near Kirti College",
+    "rating": null,
+    "famousFor": "Classic vada pav",
+    "pricePoint": null,
+    "lat": 19.0205197,
+    "lng": 72.8313766,
+    "anchorArea": "Dadar",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 10.18,
+    "nearestStation": {
+      "id": "siddhivinayak",
+      "name": "Siddhivinayak",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.58
+    }
+  },
+  {
+    "id": "walkeshwar-temple-precinct",
+    "name": "Walkeshwar Temple precinct",
+    "category": "Temple / heritage zone",
+    "normalizedCategory": "religious",
+    "area": "Malabar Hill",
+    "rating": null,
+    "famousFor": "Ancient precinct that pairs naturally with Banganga.",
+    "pricePoint": null,
+    "lat": 18.9581616,
+    "lng": 72.8033665,
+    "anchorArea": "Malabar Hill",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#7c3aed",
+    "isHome": false,
+    "distanceFromHomeKm": 17.36,
+    "nearestStation": {
+      "id": "grant-road-metro",
+      "name": "Grant Road Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 1.49
+    }
+  },
+  {
+    "id": "khao-man-gai-by-seefah",
+    "name": "Khao Man Gai by Seefah",
+    "category": "Thai / chicken rice",
+    "normalizedCategory": "other",
+    "area": "Bandra West",
+    "rating": null,
+    "famousFor": "Khao man gai",
+    "pricePoint": null,
+    "lat": 19.0583358,
+    "lng": 72.8302669,
+    "anchorArea": "Bandra West",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#475569",
+    "isHome": false,
+    "distanceFromHomeKm": 5.97,
+    "nearestStation": {
+      "id": "bandra",
+      "name": "Bandra",
+      "mode": "local",
+      "systems": [
+        "Western Line",
+        "Harbour Line"
+      ],
+      "distanceKm": 1.12
+    }
+  },
+  {
+    "id": "elephanta-caves",
+    "name": "Elephanta Caves",
+    "category": "UNESCO cave complex",
+    "normalizedCategory": "sightseeing",
+    "area": "Gharapuri Island",
+    "rating": null,
+    "famousFor": "Essential day trip for cave art, sculptures, and the ferry ride across the harbor.",
+    "pricePoint": null,
+    "lat": 18.934368,
+    "lng": 72.825019,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#0f766e",
+    "isHome": false,
+    "distanceFromHomeKm": 19.77,
+    "nearestStation": {
+      "id": "churchgate",
+      "name": "Churchgate",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 0.2
+    }
+  },
+  {
+    "id": "chhatrapati-shivaji-maharaj-terminus-csmt",
+    "name": "Chhatrapati Shivaji Maharaj Terminus (CSMT)",
+    "category": "UNESCO rail terminus",
+    "normalizedCategory": "sightseeing",
+    "area": "Fort / CSMT",
+    "rating": null,
+    "famousFor": "Historic station with dramatic architecture and pure Mumbai energy.",
+    "pricePoint": null,
+    "lat": 18.939856,
+    "lng": 72.8355191,
+    "anchorArea": "CSMT",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#0f766e",
+    "isHome": false,
+    "distanceFromHomeKm": 19.15,
+    "nearestStation": {
+      "id": "csmt-rail",
+      "name": "CSMT",
+      "mode": "local",
+      "systems": [
+        "Central Line",
+        "Harbour Line"
+      ],
+      "distanceKm": 0.01
+    }
+  },
+  {
+    "id": "sanjay-gandhi-national-park",
+    "name": "Sanjay Gandhi National Park",
+    "category": "Urban national park",
+    "normalizedCategory": "sightseeing",
+    "area": "Borivali",
+    "rating": null,
+    "famousFor": "Main nature/adventure option inside the city with cycling and trails.",
+    "pricePoint": null,
+    "lat": 19.2307,
+    "lng": 72.8567,
+    "anchorArea": "Borivali",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#0f766e",
+    "isHome": false,
+    "distanceFromHomeKm": 13.47,
+    "nearestStation": {
+      "id": "borivali",
+      "name": "Borivali",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 0.15
+    }
+  },
+  {
+    "id": "maharaja-bhog",
+    "name": "Maharaja Bhog",
+    "category": "Veg thali / Gujarati-Rajasthani",
+    "normalizedCategory": "eatery",
+    "area": "Multiple outlets",
+    "rating": null,
+    "famousFor": "Unlimited thali",
+    "pricePoint": null,
+    "lat": 18.942595,
+    "lng": 72.823382,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 18.86,
+    "nearestStation": {
+      "id": "marine-lines",
+      "name": "Marine Lines",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 0.25
+    }
+  },
+  {
+    "id": "sassoon-dock",
+    "name": "Sassoon Dock",
+    "category": "Working dock / market",
+    "normalizedCategory": "sightseeing",
+    "area": "Colaba",
+    "rating": null,
+    "famousFor": "One of the most atmospheric non-touristy corners of the city and excellent for early-morning urban exploration.",
+    "pricePoint": null,
+    "lat": 18.9144076,
+    "lng": 72.8242278,
+    "anchorArea": "Colaba",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#0f766e",
+    "isHome": false,
+    "distanceFromHomeKm": 21.99,
+    "nearestStation": {
+      "id": "cuffe-parade",
+      "name": "Cuffe Parade",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 1.47
+    }
+  },
+  {
+    "id": "jimis-burger",
+    "name": "Jimis Burger",
+    "category": "Food / burger",
+    "normalizedCategory": "eatery",
+    "area": "Vashi",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.076,
+    "lng": 72.9986,
+    "anchorArea": "Vashi",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 18.06,
+    "nearestStation": {
+      "id": "vashi",
+      "name": "Vashi",
+      "mode": "local",
+      "systems": [
+        "Harbour Line",
+        "Trans-Harbour Line"
+      ],
+      "distanceKm": 0.1
+    }
+  },
+  {
+    "id": "1bhk",
+    "name": "1BHK",
+    "category": "Food / cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Vashi",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.0632481,
+    "lng": 72.9987966,
+    "anchorArea": "Vashi",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 18.45,
+    "nearestStation": {
+      "id": "sanpada",
+      "name": "Sanpada",
+      "mode": "local",
+      "systems": [
+        "Harbour Line",
+        "Trans-Harbour Line"
+      ],
+      "distanceKm": 0.86
+    }
+  },
+  {
+    "id": "la-farine",
+    "name": "La Farine",
+    "category": "Bakery / cafe",
+    "normalizedCategory": "eatery",
+    "area": "Kharghar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "anchorArea": "Kharghar",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 25.83,
+    "nearestStation": {
+      "id": "kharghar",
+      "name": "Kharghar",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 0.97
+    }
+  },
+  {
+    "id": "bella-crosta",
+    "name": "Bella Crosta",
+    "category": "Pizza / cafe",
+    "normalizedCategory": "eatery",
+    "area": "Kharghar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "anchorArea": "Kharghar",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 25.83,
+    "nearestStation": {
+      "id": "kharghar",
+      "name": "Kharghar",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 0.97
+    }
+  },
+  {
+    "id": "kallol-cafe",
+    "name": "Kallol Cafe",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Kharghar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "anchorArea": "Kharghar",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 25.83,
+    "nearestStation": {
+      "id": "kharghar",
+      "name": "Kharghar",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 0.97
+    }
+  },
+  {
+    "id": "dakshinayan-village",
+    "name": "Dakshinayan Village",
+    "category": "Restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Navi Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.937635,
+    "lng": 72.830147,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 19.39,
+    "nearestStation": {
+      "id": "churchgate",
+      "name": "Churchgate",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 0.47
+    }
+  },
+  {
+    "id": "mitron",
+    "name": "Mitron",
+    "category": "Cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Juinagar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.0559456,
+    "lng": 73.0182495,
+    "anchorArea": "Juinagar",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 20.64,
+    "nearestStation": {
+      "id": "juinagar",
+      "name": "Juinagar",
+      "mode": "local",
+      "systems": [
+        "Harbour Line",
+        "Trans-Harbour Line"
+      ],
+      "distanceKm": 0.18
+    }
+  },
+  {
+    "id": "moyoumee",
+    "name": "Moyoumee",
+    "category": "Cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Belapur",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.0051696,
+    "lng": 73.0282853,
+    "anchorArea": "Belapur",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 23.9,
+    "nearestStation": {
+      "id": "seawoods-darave",
+      "name": "Seawoods-Darave",
+      "mode": "local",
+      "systems": [
+        "Harbour Line",
+        "Trans-Harbour Line"
+      ],
+      "distanceKm": 1.54
+    }
+  },
+  {
+    "id": "gracias-granny",
+    "name": "Gracias Granny",
+    "category": "Cafe / bakery",
+    "normalizedCategory": "eatery",
+    "area": "Belapur",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.014682,
+    "lng": 73.04204,
+    "anchorArea": "Belapur",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 24.68,
+    "nearestStation": {
+      "id": "cbd-belapur",
+      "name": "CBD Belapur",
+      "mode": "local",
+      "systems": [
+        "Harbour Line",
+        "Trans-Harbour Line"
+      ],
+      "distanceKm": 1.15
+    }
+  },
+  {
+    "id": "kaffe-nostalgic",
+    "name": "Kaffe Nostalgic",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Vashi",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.0632481,
+    "lng": 72.9987966,
+    "anchorArea": "Vashi",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 18.45,
+    "nearestStation": {
+      "id": "sanpada",
+      "name": "Sanpada",
+      "mode": "local",
+      "systems": [
+        "Harbour Line",
+        "Trans-Harbour Line"
+      ],
+      "distanceKm": 0.86
+    }
+  },
+  {
+    "id": "cafe-monza",
+    "name": "Cafe Monza",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Kharghar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "anchorArea": "Kharghar",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 25.83,
+    "nearestStation": {
+      "id": "kharghar",
+      "name": "Kharghar",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 0.97
+    }
+  },
+  {
+    "id": "panache",
+    "name": "Panache",
+    "category": "Cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Kharghar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.042568,
+    "lng": 73.065219,
+    "anchorArea": "Kharghar",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 25.8,
+    "nearestStation": {
+      "id": "kharghar",
+      "name": "Kharghar",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 1.02
+    }
+  },
+  {
+    "id": "cafe-central",
+    "name": "Cafe Central",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Kharghar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.050795,
+    "lng": 73.063582,
+    "anchorArea": "Kharghar",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 25.37,
+    "nearestStation": {
+      "id": "kharghar",
+      "name": "Kharghar",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 1.91
+    }
+  },
+  {
+    "id": "swords-cafe",
+    "name": "Swords Cafe",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Kharghar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "anchorArea": "Kharghar",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 25.83,
+    "nearestStation": {
+      "id": "kharghar",
+      "name": "Kharghar",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 0.97
+    }
+  },
+  {
+    "id": "blue-tokai",
+    "name": "Blue Tokai",
+    "category": "Coffee",
+    "normalizedCategory": "eatery",
+    "area": "Kharghar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.042844,
+    "lng": 73.058017,
+    "anchorArea": "Kharghar",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 25.07,
+    "nearestStation": {
+      "id": "kharghar",
+      "name": "Kharghar",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 1.16
+    }
+  },
+  {
+    "id": "yvr-cafe",
+    "name": "YVR Cafe",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Kharghar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "anchorArea": "Kharghar",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 25.83,
+    "nearestStation": {
+      "id": "kharghar",
+      "name": "Kharghar",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 0.97
+    }
+  },
+  {
+    "id": "punjab-grill",
+    "name": "Punjab Grill",
+    "category": "North Indian / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Seawoods",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.0148,
+    "lng": 73.012,
+    "anchorArea": "Seawoods",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 21.88,
+    "nearestStation": {
+      "id": "seawoods-darave",
+      "name": "Seawoods-Darave",
+      "mode": "local",
+      "systems": [
+        "Harbour Line",
+        "Trans-Harbour Line"
+      ],
+      "distanceKm": 0.61
+    }
+  },
+  {
+    "id": "copper-chimney",
+    "name": "Copper Chimney",
+    "category": "North Indian / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Seawoods",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.011482,
+    "lng": 73.01504,
+    "anchorArea": "Seawoods",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 22.34,
+    "nearestStation": {
+      "id": "seawoods-darave",
+      "name": "Seawoods-Darave",
+      "mode": "local",
+      "systems": [
+        "Harbour Line",
+        "Trans-Harbour Line"
+      ],
+      "distanceKm": 0.48
+    }
+  },
+  {
+    "id": "donna-sky-lounge",
+    "name": "Donna Sky Lounge",
+    "category": "Lounge / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Turbhe",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.0761648,
+    "lng": 73.0176615,
+    "anchorArea": "Turbhe",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 20.02,
+    "nearestStation": {
+      "id": "turbhe",
+      "name": "Turbhe",
+      "mode": "local",
+      "systems": [
+        "Harbour Line",
+        "Trans-Harbour Line"
+      ],
+      "distanceKm": 1.1
+    }
+  },
+  {
+    "id": "roadies-coffee-house",
+    "name": "Roadies Coffee House",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Kharghar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "anchorArea": "Kharghar",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 25.83,
+    "nearestStation": {
+      "id": "kharghar",
+      "name": "Kharghar",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 0.97
+    }
+  },
+  {
+    "id": "courtyard-cafe",
+    "name": "Courtyard Cafe",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Kharghar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "anchorArea": "Kharghar",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 25.83,
+    "nearestStation": {
+      "id": "kharghar",
+      "name": "Kharghar",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 0.97
+    }
+  },
+  {
+    "id": "communion-cafe",
+    "name": "Communion Cafe",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Belapur",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.0051696,
+    "lng": 73.0282853,
+    "anchorArea": "Belapur",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 23.9,
+    "nearestStation": {
+      "id": "seawoods-darave",
+      "name": "Seawoods-Darave",
+      "mode": "local",
+      "systems": [
+        "Harbour Line",
+        "Trans-Harbour Line"
+      ],
+      "distanceKm": 1.54
+    }
+  },
+  {
+    "id": "bahaana",
+    "name": "Bahaana",
+    "category": "Cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Belapur",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.0051696,
+    "lng": 73.0282853,
+    "anchorArea": "Belapur",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 23.9,
+    "nearestStation": {
+      "id": "seawoods-darave",
+      "name": "Seawoods-Darave",
+      "mode": "local",
+      "systems": [
+        "Harbour Line",
+        "Trans-Harbour Line"
+      ],
+      "distanceKm": 1.54
+    }
+  },
+  {
+    "id": "zeno-ice-cream-and-pizzeria",
+    "name": "Zeno Ice Cream and Pizzeria",
+    "category": "Desserts / pizza",
+    "normalizedCategory": "eatery",
+    "area": "Kharghar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "anchorArea": "Kharghar",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 25.83,
+    "nearestStation": {
+      "id": "kharghar",
+      "name": "Kharghar",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 0.97
+    }
+  },
+  {
+    "id": "benne-bliss-cafe",
+    "name": "Benne Bliss Cafe",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Kharghar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "anchorArea": "Kharghar",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 25.83,
+    "nearestStation": {
+      "id": "kharghar",
+      "name": "Kharghar",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 0.97
+    }
+  },
+  {
+    "id": "bikers-brewing-cafe",
+    "name": "Bikers Brewing Cafe",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Kharghar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "anchorArea": "Kharghar",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 25.83,
+    "nearestStation": {
+      "id": "kharghar",
+      "name": "Kharghar",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 0.97
+    }
+  },
+  {
+    "id": "el-tacos",
+    "name": "El Tacos",
+    "category": "Mexican / food",
+    "normalizedCategory": "eatery",
+    "area": "Kharghar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "anchorArea": "Kharghar",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 25.83,
+    "nearestStation": {
+      "id": "kharghar",
+      "name": "Kharghar",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 0.97
+    }
+  },
+  {
+    "id": "bouncing-bunny",
+    "name": "Bouncing Bunny",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Kharghar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "anchorArea": "Kharghar",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 25.83,
+    "nearestStation": {
+      "id": "kharghar",
+      "name": "Kharghar",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 0.97
+    }
+  },
+  {
+    "id": "dhoom-dhaam",
+    "name": "Dhoom Dhaam",
+    "category": "Restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Kharghar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "anchorArea": "Kharghar",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 25.83,
+    "nearestStation": {
+      "id": "kharghar",
+      "name": "Kharghar",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 0.97
+    }
+  },
+  {
+    "id": "prontos",
+    "name": "Prontos",
+    "category": "Food / cafe",
+    "normalizedCategory": "eatery",
+    "area": "Kharghar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "anchorArea": "Kharghar",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 25.83,
+    "nearestStation": {
+      "id": "kharghar",
+      "name": "Kharghar",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 0.97
+    }
+  },
+  {
+    "id": "tawa-restaurant",
+    "name": "Tawa Restaurant",
+    "category": "Restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Navi Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.934644,
+    "lng": 72.817817,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 19.78,
+    "nearestStation": {
+      "id": "churchgate-metro",
+      "name": "Churchgate Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.94
+    }
+  },
+  {
+    "id": "pranaam-fine-dining",
+    "name": "Pranaam Fine Dining",
+    "category": "Restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Kharghar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "anchorArea": "Kharghar",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 25.83,
+    "nearestStation": {
+      "id": "kharghar",
+      "name": "Kharghar",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 0.97
+    }
+  },
+  {
+    "id": "social",
+    "name": "Social",
+    "category": "Bar / cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Vashi",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.078739,
+    "lng": 73.00217,
+    "anchorArea": "Vashi",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 18.36,
+    "nearestStation": {
+      "id": "vashi",
+      "name": "Vashi",
+      "mode": "local",
+      "systems": [
+        "Harbour Line",
+        "Trans-Harbour Line"
+      ],
+      "distanceKm": 0.52
+    }
+  },
+  {
+    "id": "quick-break",
+    "name": "Quick Break",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Kharghar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "anchorArea": "Kharghar",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 25.83,
+    "nearestStation": {
+      "id": "kharghar",
+      "name": "Kharghar",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 0.97
+    }
+  },
+  {
+    "id": "pop-tates",
+    "name": "Pop Tates",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "Belapur",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.0051696,
+    "lng": 73.0282853,
+    "anchorArea": "Belapur",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 23.9,
+    "nearestStation": {
+      "id": "seawoods-darave",
+      "name": "Seawoods-Darave",
+      "mode": "local",
+      "systems": [
+        "Harbour Line",
+        "Trans-Harbour Line"
+      ],
+      "distanceKm": 1.54
+    }
+  },
+  {
+    "id": "tales-of-tavern",
+    "name": "Tales of Tavern",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "Belapur",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.0051696,
+    "lng": 73.0282853,
+    "anchorArea": "Belapur",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 23.9,
+    "nearestStation": {
+      "id": "seawoods-darave",
+      "name": "Seawoods-Darave",
+      "mode": "local",
+      "systems": [
+        "Harbour Line",
+        "Trans-Harbour Line"
+      ],
+      "distanceKm": 1.54
+    }
+  },
+  {
+    "id": "house-of-lords",
+    "name": "House of Lords",
+    "category": "Restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Vashi",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.0632481,
+    "lng": 72.9987966,
+    "anchorArea": "Vashi",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 18.45,
+    "nearestStation": {
+      "id": "sanpada",
+      "name": "Sanpada",
+      "mode": "local",
+      "systems": [
+        "Harbour Line",
+        "Trans-Harbour Line"
+      ],
+      "distanceKm": 0.86
+    }
+  },
+  {
+    "id": "earth-soul-cafe",
+    "name": "Earth Soul Cafe",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Belapur",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.0051696,
+    "lng": 73.0282853,
+    "anchorArea": "Belapur",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 23.9,
+    "nearestStation": {
+      "id": "seawoods-darave",
+      "name": "Seawoods-Darave",
+      "mode": "local",
+      "systems": [
+        "Harbour Line",
+        "Trans-Harbour Line"
+      ],
+      "distanceKm": 1.54
+    }
+  },
+  {
+    "id": "zero-degrees",
+    "name": "Zero Degrees",
+    "category": "Cafe / desserts",
+    "normalizedCategory": "eatery",
+    "area": "Kharghar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "anchorArea": "Kharghar",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 25.83,
+    "nearestStation": {
+      "id": "kharghar",
+      "name": "Kharghar",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 0.97
+    }
+  },
+  {
+    "id": "nom-nom",
+    "name": "Nom Nom",
+    "category": "Food / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Seawoods",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.015192,
+    "lng": 73.007517,
+    "anchorArea": "Seawoods",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 21.45,
+    "nearestStation": {
+      "id": "seawoods-darave",
+      "name": "Seawoods-Darave",
+      "mode": "local",
+      "systems": [
+        "Harbour Line",
+        "Trans-Harbour Line"
+      ],
+      "distanceKm": 1.08
+    }
+  },
+  {
+    "id": "mag-st-cafe",
+    "name": "Mag St Cafe",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.947257,
+    "lng": 72.828878,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 18.33,
+    "nearestStation": {
+      "id": "kalbadevi",
+      "name": "Kalbadevi",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.42
+    }
+  },
+  {
+    "id": "boujee",
+    "name": "Boujee",
+    "category": "Restaurant / lounge",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.930485,
+    "lng": 72.829244,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 20.19,
+    "nearestStation": {
+      "id": "churchgate-metro",
+      "name": "Churchgate Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.39
+    }
+  },
+  {
+    "id": "papa-pancho-da-dhaba",
+    "name": "Papa Pancho Da Dhaba",
+    "category": "North Indian / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.942604,
+    "lng": 72.817643,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 18.89,
+    "nearestStation": {
+      "id": "marine-lines",
+      "name": "Marine Lines",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 0.73
+    }
+  },
+  {
+    "id": "cordeliars-cafe",
+    "name": "Cordeliars cafe",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.941506,
+    "lng": 72.834383,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 18.97,
+    "nearestStation": {
+      "id": "csmt-metro",
+      "name": "CSMT Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.2
+    }
+  },
+  {
+    "id": "the-nook",
+    "name": "The Nook",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.931006,
+    "lng": 72.8213,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 20.16,
+    "nearestStation": {
+      "id": "churchgate-metro",
+      "name": "Churchgate Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.6
+    }
+  },
+  {
+    "id": "pause",
+    "name": "Pause",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.95198,
+    "lng": 72.822878,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 17.82,
+    "nearestStation": {
+      "id": "charni-road",
+      "name": "Charni Road",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 0.58
+    }
+  },
+  {
+    "id": "steps-cafe",
+    "name": "Steps cafe",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.931057,
+    "lng": 72.836859,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 20.14,
+    "nearestStation": {
+      "id": "hutatma-chowk",
+      "name": "Hutatma Chowk",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.23
+    }
+  },
+  {
+    "id": "paash",
+    "name": "Paash",
+    "category": "Cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.937038,
+    "lng": 72.812415,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 19.56,
+    "nearestStation": {
+      "id": "marine-lines",
+      "name": "Marine Lines",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 1.5
+    }
+  },
+  {
+    "id": "got-tea",
+    "name": "Got tea",
+    "category": "Tea / cafe",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.949142,
+    "lng": 72.834478,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 18.12,
+    "nearestStation": {
+      "id": "kalbadevi",
+      "name": "Kalbadevi",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.56
+    }
+  },
+  {
+    "id": "taatsu",
+    "name": "Taatsu",
+    "category": "Japanese / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.925313,
+    "lng": 72.826389,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 20.77,
+    "nearestStation": {
+      "id": "churchgate-metro",
+      "name": "Churchgate Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.84
+    }
+  },
+  {
+    "id": "bandra-born",
+    "name": "Bandra Born",
+    "category": "Cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.948346,
+    "lng": 72.816254,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 18.27,
+    "nearestStation": {
+      "id": "charni-road",
+      "name": "Charni Road",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 0.84
+    }
+  },
+  {
+    "id": "bombay-daak",
+    "name": "Bombay Daak",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.938015,
+    "lng": 72.843783,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 19.4,
+    "nearestStation": {
+      "id": "csmt-rail",
+      "name": "CSMT",
+      "mode": "local",
+      "systems": [
+        "Central Line",
+        "Harbour Line"
+      ],
+      "distanceKm": 0.9
+    }
+  },
+  {
+    "id": "yacht",
+    "name": "Yacht",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.92723,
+    "lng": 72.812011,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 20.65,
+    "nearestStation": {
+      "id": "churchgate-metro",
+      "name": "Churchgate Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 1.66
+    }
+  },
+  {
+    "id": "old-street-bar-and-cafe",
+    "name": "Old street bar and cafe",
+    "category": "Bar / cafe",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.956646,
+    "lng": 72.828149,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 17.28,
+    "nearestStation": {
+      "id": "kalbadevi",
+      "name": "Kalbadevi",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.64
+    }
+  },
+  {
+    "id": "positano",
+    "name": "Positano",
+    "category": "Italian / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.924055,
+    "lng": 72.836124,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 20.91,
+    "nearestStation": {
+      "id": "hutatma-chowk",
+      "name": "Hutatma Chowk",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.83
+    }
+  },
+  {
+    "id": "mountain-goat",
+    "name": "Mountain Goat",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.942696,
+    "lng": 72.808227,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 18.98,
+    "nearestStation": {
+      "id": "marine-lines",
+      "name": "Marine Lines",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 1.69
+    }
+  },
+  {
+    "id": "yam-sai",
+    "name": "Yam Sai",
+    "category": "Asian / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9478,
+    "lng": 72.841388,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 18.3,
+    "nearestStation": {
+      "id": "csmt-metro",
+      "name": "CSMT Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 1.09
+    }
+  },
+  {
+    "id": "steam-room",
+    "name": "Steam room",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.917341,
+    "lng": 72.819034,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 21.69,
+    "nearestStation": {
+      "id": "cuffe-parade",
+      "name": "Cuffe Parade",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 1.14
+    }
+  },
+  {
+    "id": "candies",
+    "name": "Candies",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.959192,
+    "lng": 72.816291,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 17.07,
+    "nearestStation": {
+      "id": "girgaon-metro",
+      "name": "Girgaon",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.18
+    }
+  },
+  {
+    "id": "mokai",
+    "name": "Mokai",
+    "category": "Restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.93019,
+    "lng": 72.846587,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 20.29,
+    "nearestStation": {
+      "id": "hutatma-chowk",
+      "name": "Hutatma Chowk",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 1.26
+    }
+  },
+  {
+    "id": "mirai",
+    "name": "Mirai",
+    "category": "Japanese / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.931105,
+    "lng": 72.804657,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 20.31,
+    "nearestStation": {
+      "id": "churchgate-metro",
+      "name": "Churchgate Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 2.32
+    }
+  },
+  {
+    "id": "yeti",
+    "name": "Yeti",
+    "category": "Tibetan / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.958758,
+    "lng": 72.836189,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 17.05,
+    "nearestStation": {
+      "id": "kalbadevi",
+      "name": "Kalbadevi",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 1.11
+    }
+  },
+  {
+    "id": "ammakai",
+    "name": "Ammakai",
+    "category": "South Indian / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.917067,
+    "lng": 72.831623,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 21.68,
+    "nearestStation": {
+      "id": "hutatma-chowk",
+      "name": "Hutatma Chowk",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 1.63
+    }
+  },
+  {
+    "id": "seoul-dak",
+    "name": "Seoul Dak",
+    "category": "Korean / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.953307,
+    "lng": 72.803028,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 17.89,
+    "nearestStation": {
+      "id": "girgaon-metro",
+      "name": "Girgaon",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 1.64
+    }
+  },
+  {
+    "id": "indu-ice-cream",
+    "name": "Indu Ice Cream",
+    "category": "Desserts",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.943489,
+    "lng": 72.85239,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 18.88,
+    "nearestStation": {
+      "id": "csmt-rail",
+      "name": "CSMT",
+      "mode": "local",
+      "systems": [
+        "Central Line",
+        "Harbour Line"
+      ],
+      "distanceKm": 1.83
+    }
+  },
+  {
+    "id": "spunky-gourmet-cafe",
+    "name": "Spunky Gourmet cafe",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.917379,
+    "lng": 72.809363,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 21.77,
+    "nearestStation": {
+      "id": "cuffe-parade",
+      "name": "Cuffe Parade",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.78
+    }
+  },
+  {
+    "id": "mr-misu",
+    "name": "Mr misu",
+    "category": "Desserts / cafe",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.965697,
+    "lng": 72.823447,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 16.29,
+    "nearestStation": {
+      "id": "mumbai-central",
+      "name": "Mumbai Central",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 0.57
+    }
+  },
+  {
+    "id": "house-of-mandarin",
+    "name": "House of Mandarin",
+    "category": "Chinese / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.920559,
+    "lng": 72.845706,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 21.35,
+    "nearestStation": {
+      "id": "hutatma-chowk",
+      "name": "Hutatma Chowk",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 1.67
+    }
+  },
+  {
+    "id": "pomodoro",
+    "name": "Pomodoro",
+    "category": "Italian / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9388,
+    "lng": 72.7988,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 19.56,
+    "nearestStation": {
+      "id": "marine-lines",
+      "name": "Marine Lines",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 2.75
+    }
+  },
+  {
+    "id": "kuuraku",
+    "name": "Kuuraku",
+    "category": "Japanese / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.960081,
+    "lng": 72.849024,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 17.0,
+    "nearestStation": {
+      "id": "dockyard-road",
+      "name": "Dockyard Road",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 0.88
+    }
+  },
+  {
+    "id": "barako",
+    "name": "Barako",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.90742,
+    "lng": 72.823055,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 22.77,
+    "nearestStation": {
+      "id": "cuffe-parade",
+      "name": "Cuffe Parade",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 1.32
+    }
+  },
+  {
+    "id": "chantilly",
+    "name": "Chantilly",
+    "category": "Bakery / cafe",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.963791,
+    "lng": 72.806624,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 16.68,
+    "nearestStation": {
+      "id": "grant-road-metro",
+      "name": "Grant Road Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.88
+    }
+  },
+  {
+    "id": "dessert-therapy",
+    "name": "Dessert Therapy",
+    "category": "Desserts",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.93333,
+    "lng": 72.856821,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 20.06,
+    "nearestStation": {
+      "id": "hutatma-chowk",
+      "name": "Hutatma Chowk",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 2.34
+    }
+  },
+  {
+    "id": "magnolia-bakery",
+    "name": "Magnolia Bakery",
+    "category": "Bakery / desserts",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.921875,
+    "lng": 72.799233,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 21.41,
+    "nearestStation": {
+      "id": "cuffe-parade",
+      "name": "Cuffe Parade",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 1.76
+    }
+  },
+  {
+    "id": "pali-village-cafe",
+    "name": "Pali Village cafe",
+    "category": "Cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.969227,
+    "lng": 72.833953,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 15.88,
+    "nearestStation": {
+      "id": "byculla",
+      "name": "Byculla",
+      "mode": "local",
+      "systems": [
+        "Central Line"
+      ],
+      "distanceKm": 0.84
+    }
+  },
+  {
+    "id": "mezcalita",
+    "name": "Mezcalita",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.906868,
+    "lng": 72.842423,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 22.85,
+    "nearestStation": {
+      "id": "hutatma-chowk",
+      "name": "Hutatma Chowk",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 2.85
+    }
+  },
+  {
+    "id": "tokyo-matcha-bar",
+    "name": "Tokyo matcha bar",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.951113,
+    "lng": 72.791971,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 18.36,
+    "nearestStation": {
+      "id": "girgaon-metro",
+      "name": "Girgaon",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 2.82
+    }
+  },
+  {
+    "id": "copetto",
+    "name": "Copetto",
+    "category": "Cafe / desserts",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.952577,
+    "lng": 72.85906,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 17.98,
+    "nearestStation": {
+      "id": "dockyard-road",
+      "name": "Dockyard Road",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 2.21
+    }
+  },
+  {
+    "id": "miyo",
+    "name": "Miyo",
+    "category": "Restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.906173,
+    "lng": 72.810586,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 22.99,
+    "nearestStation": {
+      "id": "cuffe-parade",
+      "name": "Cuffe Parade",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.48
+    }
+  },
+  {
+    "id": "kepchaki-momo",
+    "name": "Kepchaki Momo",
+    "category": "Momo / food",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.973134,
+    "lng": 72.814975,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 15.54,
+    "nearestStation": {
+      "id": "mumbai-central",
+      "name": "Mumbai Central",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 0.65
+    }
+  },
+  {
+    "id": "drnk",
+    "name": "Drnk",
+    "category": "Bar / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9208,
+    "lng": 72.856977,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 21.44,
+    "nearestStation": {
+      "id": "hutatma-chowk",
+      "name": "Hutatma Chowk",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 2.62
+    }
+  },
+  {
+    "id": "blondie",
+    "name": "Blondie",
+    "category": "Cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.930034,
+    "lng": 72.78626,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 20.78,
+    "nearestStation": {
+      "id": "cuffe-parade",
+      "name": "Cuffe Parade",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 3.38
+    }
+  },
+  {
+    "id": "veronicas",
+    "name": "Veronicas",
+    "category": "Cafe / sandwiches",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.971976,
+    "lng": 72.84903,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 15.69,
+    "nearestStation": {
+      "id": "reay-road",
+      "name": "Reay Road",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 0.64
+    }
+  },
+  {
+    "id": "dough-and-joe",
+    "name": "Dough and Joe",
+    "category": "Bakery / cafe",
+    "normalizedCategory": "eatery",
+    "area": "Bandra",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.898646,
+    "lng": 72.831086,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 23.73,
+    "nearestStation": {
+      "id": "cuffe-parade",
+      "name": "Cuffe Parade",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 2.5
+    }
+  },
+  {
+    "id": "amelia",
+    "name": "Amelia",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "BKC",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.0516738,
+    "lng": 72.8255833,
+    "anchorArea": "BKC",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 6.74,
+    "nearestStation": {
+      "id": "bandra",
+      "name": "Bandra",
+      "mode": "local",
+      "systems": [
+        "Western Line",
+        "Harbour Line"
+      ],
+      "distanceKm": 1.58
+    }
+  },
+  {
+    "id": "blah",
+    "name": "Blah",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "BKC",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.0677245,
+    "lng": 72.8648464,
+    "anchorArea": "BKC",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 6.08,
+    "nearestStation": {
+      "id": "kurla",
+      "name": "Kurla",
+      "mode": "local",
+      "systems": [
+        "Central Line",
+        "Harbour Line"
+      ],
+      "distanceKm": 1.6
+    }
+  },
+  {
+    "id": "cantina",
+    "name": "Cantina",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "BKC",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.0677245,
+    "lng": 72.8648464,
+    "anchorArea": "BKC",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 6.08,
+    "nearestStation": {
+      "id": "kurla",
+      "name": "Kurla",
+      "mode": "local",
+      "systems": [
+        "Central Line",
+        "Harbour Line"
+      ],
+      "distanceKm": 1.6
+    }
+  },
+  {
+    "id": "pa-pa-ya",
+    "name": "PA PA YA",
+    "category": "Asian / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "BKC",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.0677245,
+    "lng": 72.8648464,
+    "anchorArea": "BKC",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 6.08,
+    "nearestStation": {
+      "id": "kurla",
+      "name": "Kurla",
+      "mode": "local",
+      "systems": [
+        "Central Line",
+        "Harbour Line"
+      ],
+      "distanceKm": 1.6
+    }
+  },
+  {
+    "id": "harajuku-tokyo-cafe",
+    "name": "Harajuku Tokyo Cafe",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "BKC",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.0677245,
+    "lng": 72.8648464,
+    "anchorArea": "BKC",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 6.08,
+    "nearestStation": {
+      "id": "kurla",
+      "name": "Kurla",
+      "mode": "local",
+      "systems": [
+        "Central Line",
+        "Harbour Line"
+      ],
+      "distanceKm": 1.6
+    }
+  },
+  {
+    "id": "bawri",
+    "name": "Bawri",
+    "category": "Restaurant",
+    "normalizedCategory": "eatery",
+    "area": "BKC",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.0677245,
+    "lng": 72.8648464,
+    "anchorArea": "BKC",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 6.08,
+    "nearestStation": {
+      "id": "kurla",
+      "name": "Kurla",
+      "mode": "local",
+      "systems": [
+        "Central Line",
+        "Harbour Line"
+      ],
+      "distanceKm": 1.6
+    }
+  },
+  {
+    "id": "masala-library",
+    "name": "Masala Library",
+    "category": "Indian / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "BKC",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.0677245,
+    "lng": 72.8648464,
+    "anchorArea": "BKC",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 6.08,
+    "nearestStation": {
+      "id": "kurla",
+      "name": "Kurla",
+      "mode": "local",
+      "systems": [
+        "Central Line",
+        "Harbour Line"
+      ],
+      "distanceKm": 1.6
+    }
+  },
+  {
+    "id": "lyla",
+    "name": "Lyla",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "BKC",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.0677245,
+    "lng": 72.8648464,
+    "anchorArea": "BKC",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 6.08,
+    "nearestStation": {
+      "id": "kurla",
+      "name": "Kurla",
+      "mode": "local",
+      "systems": [
+        "Central Line",
+        "Harbour Line"
+      ],
+      "distanceKm": 1.6
+    }
+  },
+  {
+    "id": "armani-cafe",
+    "name": "Armani Cafe",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "BKC",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.0677245,
+    "lng": 72.8648464,
+    "anchorArea": "BKC",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 6.08,
+    "nearestStation": {
+      "id": "kurla",
+      "name": "Kurla",
+      "mode": "local",
+      "systems": [
+        "Central Line",
+        "Harbour Line"
+      ],
+      "distanceKm": 1.6
+    }
+  },
+  {
+    "id": "capital-social",
+    "name": "Capital Social",
+    "category": "Bar / cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "BKC",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.0677245,
+    "lng": 72.8648464,
+    "anchorArea": "BKC",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 6.08,
+    "nearestStation": {
+      "id": "kurla",
+      "name": "Kurla",
+      "mode": "local",
+      "systems": [
+        "Central Line",
+        "Harbour Line"
+      ],
+      "distanceKm": 1.6
+    }
+  },
+  {
+    "id": "amazonia",
+    "name": "Amazonia",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "BKC",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.0593672,
+    "lng": 72.8650108,
+    "anchorArea": "BKC",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 6.86,
+    "nearestStation": {
+      "id": "chunabhatti",
+      "name": "Chunabhatti",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 1.18
+    }
+  },
+  {
+    "id": "baglami",
+    "name": "Baglami",
+    "category": "Restaurant",
+    "normalizedCategory": "eatery",
+    "area": "BKC",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.0677245,
+    "lng": 72.8648464,
+    "anchorArea": "BKC",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 6.08,
+    "nearestStation": {
+      "id": "kurla",
+      "name": "Kurla",
+      "mode": "local",
+      "systems": [
+        "Central Line",
+        "Harbour Line"
+      ],
+      "distanceKm": 1.6
+    }
+  },
+  {
+    "id": "pleo",
+    "name": "Pleo",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "BKC",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.0677245,
+    "lng": 72.8648464,
+    "anchorArea": "BKC",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 6.08,
+    "nearestStation": {
+      "id": "kurla",
+      "name": "Kurla",
+      "mode": "local",
+      "systems": [
+        "Central Line",
+        "Harbour Line"
+      ],
+      "distanceKm": 1.6
+    }
+  },
+  {
+    "id": "la-panthera",
+    "name": "La Panthera",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "BKC",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.0677245,
+    "lng": 72.8648464,
+    "anchorArea": "BKC",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 6.08,
+    "nearestStation": {
+      "id": "kurla",
+      "name": "Kurla",
+      "mode": "local",
+      "systems": [
+        "Central Line",
+        "Harbour Line"
+      ],
+      "distanceKm": 1.6
+    }
+  },
+  {
+    "id": "torii",
+    "name": "Torii",
+    "category": "Japanese / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Khar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.964833,
+    "lng": 72.794775,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 16.81,
+    "nearestStation": {
+      "id": "grant-road-metro",
+      "name": "Grant Road Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 2.08
+    }
+  },
+  {
+    "id": "tanjore-tiffin-room",
+    "name": "Tanjore Tiffin Room",
+    "category": "South Indian / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Khar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.940567,
+    "lng": 72.866261,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 19.43,
+    "nearestStation": {
+      "id": "csmt-rail",
+      "name": "CSMT",
+      "mode": "local",
+      "systems": [
+        "Central Line",
+        "Harbour Line"
+      ],
+      "distanceKm": 3.25
+    }
+  },
+  {
+    "id": "mizu",
+    "name": "Mizu",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "Khar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.910162,
+    "lng": 72.797162,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 22.73,
+    "nearestStation": {
+      "id": "cuffe-parade",
+      "name": "Cuffe Parade",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 1.45
+    }
+  },
+  {
+    "id": "lil-gamby-s",
+    "name": "Lil gamby's",
+    "category": "Cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Khar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.983757,
+    "lng": 72.827763,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 14.27,
+    "nearestStation": {
+      "id": "science-museum",
+      "name": "Science Museum",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.73
+    }
+  },
+  {
+    "id": "mercii",
+    "name": "Mercii",
+    "category": "Cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Khar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.904328,
+    "lng": 72.854725,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 23.23,
+    "nearestStation": {
+      "id": "hutatma-chowk",
+      "name": "Hutatma Chowk",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 3.67
+    }
+  },
+  {
+    "id": "all-saints",
+    "name": "All saints",
+    "category": "Bar / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Khar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.944674,
+    "lng": 72.781185,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 19.33,
+    "nearestStation": {
+      "id": "girgaon-metro",
+      "name": "Girgaon",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 4.12
+    }
+  },
+  {
+    "id": "oh-so-silly",
+    "name": "Oh so silly",
+    "category": "Cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Khar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.964611,
+    "lng": 72.862662,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 16.73,
+    "nearestStation": {
+      "id": "dockyard-road",
+      "name": "Dockyard Road",
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ],
+      "distanceKm": 1.95
+    }
+  },
+  {
+    "id": "out-of-the-blue",
+    "name": "Out of the blue",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "Khar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.894867,
+    "lng": 72.81606,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 24.2,
+    "nearestStation": {
+      "id": "cuffe-parade",
+      "name": "Cuffe Parade",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 1.82
+    }
+  },
+  {
+    "id": "3-wise-monkeys",
+    "name": "3 Wise Monkeys",
+    "category": "Bar / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Khar",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.977771,
+    "lng": 72.8033,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 15.21,
+    "nearestStation": {
+      "id": "mahalaxmi",
+      "name": "Mahalaxmi",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 1.72
+    }
+  },
+  {
+    "id": "the-conservatory",
+    "name": "The conservatory",
+    "category": "Cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Ville Parle",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "anchorArea": "Vile Parle",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 0.43,
+    "nearestStation": {
+      "id": "azad-nagar",
+      "name": "Azad Nagar",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 0.78
+    }
+  },
+  {
+    "id": "bora-bora",
+    "name": "Bora Bora",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "Ville Parle",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.096882,
+    "lng": 72.84344,
+    "anchorArea": "Vile Parle",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 2.13,
+    "nearestStation": {
+      "id": "vile-parle",
+      "name": "Vile Parle",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 0.39
+    }
+  },
+  {
+    "id": "silk-route",
+    "name": "Silk route",
+    "category": "Restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Ville Parle",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "anchorArea": "Vile Parle",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 0.43,
+    "nearestStation": {
+      "id": "azad-nagar",
+      "name": "Azad Nagar",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 0.78
+    }
+  },
+  {
+    "id": "3-stories",
+    "name": "3 stories",
+    "category": "Cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Ville Parle",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "anchorArea": "Vile Parle",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 0.43,
+    "nearestStation": {
+      "id": "azad-nagar",
+      "name": "Azad Nagar",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 0.78
+    }
+  },
+  {
+    "id": "bayleaf",
+    "name": "Bayleaf",
+    "category": "Restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Ville Parle",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.095768,
+    "lng": 72.839619,
+    "anchorArea": "Vile Parle",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 2.03,
+    "nearestStation": {
+      "id": "vile-parle",
+      "name": "Vile Parle",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 0.79
+    }
+  },
+  {
+    "id": "bayroute",
+    "name": "Bayroute",
+    "category": "Restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Ville Parle",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "anchorArea": "Vile Parle",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 0.43,
+    "nearestStation": {
+      "id": "azad-nagar",
+      "name": "Azad Nagar",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 0.78
+    }
+  },
+  {
+    "id": "tuya-s",
+    "name": "Tuya's",
+    "category": "Cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Ville Parle",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "anchorArea": "Vile Parle",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 0.43,
+    "nearestStation": {
+      "id": "azad-nagar",
+      "name": "Azad Nagar",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 0.78
+    }
+  },
+  {
+    "id": "bastian-beach-club",
+    "name": "Bastian beach club",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "Ville Parle",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "anchorArea": "Vile Parle",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 0.43,
+    "nearestStation": {
+      "id": "azad-nagar",
+      "name": "Azad Nagar",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 0.78
+    }
+  },
+  {
+    "id": "raspberry-rhinoceros",
+    "name": "Raspberry Rhinoceros",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "Ville Parle",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "anchorArea": "Vile Parle",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 0.43,
+    "nearestStation": {
+      "id": "azad-nagar",
+      "name": "Azad Nagar",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 0.78
+    }
+  },
+  {
+    "id": "estella",
+    "name": "Estella",
+    "category": "Restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Ville Parle",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "anchorArea": "Vile Parle",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 0.43,
+    "nearestStation": {
+      "id": "azad-nagar",
+      "name": "Azad Nagar",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 0.78
+    }
+  },
+  {
+    "id": "facing-east",
+    "name": "Facing east",
+    "category": "Asian / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Ville Parle",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.104004,
+    "lng": 72.832243,
+    "anchorArea": "Vile Parle",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 0.9,
+    "nearestStation": {
+      "id": "vile-parle",
+      "name": "Vile Parle",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 1.57
+    }
+  },
+  {
+    "id": "luuma-house",
+    "name": "Luuma house",
+    "category": "Restaurant / cafe",
+    "normalizedCategory": "eatery",
+    "area": "Ville Parle",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "anchorArea": "Vile Parle",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 0.43,
+    "nearestStation": {
+      "id": "azad-nagar",
+      "name": "Azad Nagar",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 0.78
+    }
+  },
+  {
+    "id": "red-box-cafe",
+    "name": "Red box cafe",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Ville Parle",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.092406,
+    "lng": 72.8359,
+    "anchorArea": "Vile Parle",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 2.24,
+    "nearestStation": {
+      "id": "vile-parle",
+      "name": "Vile Parle",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 1.32
+    }
+  },
+  {
+    "id": "earth-cafe",
+    "name": "Earth cafe",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Ville Parle",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.11338,
+    "lng": 72.837478,
+    "anchorArea": "Vile Parle",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 0.7,
+    "nearestStation": {
+      "id": "azad-nagar",
+      "name": "Azad Nagar",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 0.77
+    }
+  },
+  {
+    "id": "one8-commune",
+    "name": "One8 Commune",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "Ville Parle",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "anchorArea": "Vile Parle",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 0.43,
+    "nearestStation": {
+      "id": "azad-nagar",
+      "name": "Azad Nagar",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 0.78
+    }
+  },
+  {
+    "id": "banana-leaf",
+    "name": "Banana leaf",
+    "category": "South Indian / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Ville Parle",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.098438,
+    "lng": 72.827015,
+    "anchorArea": "Vile Parle",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 1.57,
+    "nearestStation": {
+      "id": "vile-parle",
+      "name": "Vile Parle",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 2.03
+    }
+  },
+  {
+    "id": "nines",
+    "name": "Nines",
+    "category": "Cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Ville Parle",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.110542,
+    "lng": 72.849078,
+    "anchorArea": "Vile Parle",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 1.91,
+    "nearestStation": {
+      "id": "western-express-highway",
+      "name": "WEH Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 0.96
+    }
+  },
+  {
+    "id": "koa",
+    "name": "Koa",
+    "category": "Cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Ville Parle",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "anchorArea": "Vile Parle",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 0.43,
+    "nearestStation": {
+      "id": "azad-nagar",
+      "name": "Azad Nagar",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 0.78
+    }
+  },
+  {
+    "id": "aromas",
+    "name": "Aromas",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Ville Parle",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.109746,
+    "lng": 72.830854,
+    "anchorArea": "Vile Parle",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 0.26,
+    "nearestStation": {
+      "id": "azad-nagar",
+      "name": "Azad Nagar",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 1.34
+    }
+  },
+  {
+    "id": "benne",
+    "name": "Benne",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Ville Parle",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.099415,
+    "lng": 72.858383,
+    "anchorArea": "Vile Parle",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 3.2,
+    "nearestStation": {
+      "id": "vile-parle",
+      "name": "Vile Parle",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 1.27
+    }
+  },
+  {
+    "id": "anand-vada-pav",
+    "name": "Anand Vada pav",
+    "category": "Street food",
+    "normalizedCategory": "eatery",
+    "area": "Ville Parle",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "anchorArea": "Vile Parle",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 0.43,
+    "nearestStation": {
+      "id": "azad-nagar",
+      "name": "Azad Nagar",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 0.78
+    }
+  },
+  {
+    "id": "soho-house",
+    "name": "Soho house",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "Ville Parle",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "anchorArea": "Vile Parle",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 0.43,
+    "nearestStation": {
+      "id": "azad-nagar",
+      "name": "Azad Nagar",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 0.78
+    }
+  },
+  {
+    "id": "blabber-all-day",
+    "name": "Blabber all day",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Ville Parle",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "anchorArea": "Vile Parle",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 0.43,
+    "nearestStation": {
+      "id": "azad-nagar",
+      "name": "Azad Nagar",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 0.78
+    }
+  },
+  {
+    "id": "nusara",
+    "name": "Nusara",
+    "category": "Restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Ville Parle",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "anchorArea": "Vile Parle",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 0.43,
+    "nearestStation": {
+      "id": "azad-nagar",
+      "name": "Azad Nagar",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 0.78
+    }
+  },
+  {
+    "id": "punjab-da-chullah",
+    "name": "Punjab da chullah",
+    "category": "North Indian / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Ville Parle",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "anchorArea": "Vile Parle",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 0.43,
+    "nearestStation": {
+      "id": "azad-nagar",
+      "name": "Azad Nagar",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 0.78
+    }
+  },
+  {
+    "id": "ettarra",
+    "name": "Ettarra",
+    "category": "Cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Ville Parle",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.078741,
+    "lng": 72.833634,
+    "anchorArea": "Vile Parle",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 3.71,
+    "nearestStation": {
+      "id": "santacruz-metro",
+      "name": "Santacruz Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.77
+    }
+  },
+  {
+    "id": "episode-1",
+    "name": "Episode 1",
+    "category": "Cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Powai / Santacruz",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.1176,
+    "lng": 72.906,
+    "anchorArea": "Powai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 7.91,
+    "nearestStation": {
+      "id": "saki-naka",
+      "name": "Saki Naka",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 2.51
+    }
+  },
+  {
+    "id": "aegyo",
+    "name": "Aegyo",
+    "category": "Korean / cafe",
+    "normalizedCategory": "eatery",
+    "area": "Powai / Santacruz",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.114282,
+    "lng": 72.90904,
+    "anchorArea": "Powai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 8.2,
+    "nearestStation": {
+      "id": "saki-naka",
+      "name": "Saki Naka",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 2.55
+    }
+  },
+  {
+    "id": "journal",
+    "name": "Journal",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Powai / Santacruz",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.117992,
+    "lng": 72.901517,
+    "anchorArea": "Powai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 7.44,
+    "nearestStation": {
+      "id": "saki-naka",
+      "name": "Saki Naka",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 2.21
+    }
+  },
+  {
+    "id": "farmers-cafe",
+    "name": "Farmers cafe",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Powai / Santacruz",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.120339,
+    "lng": 72.90957,
+    "anchorArea": "Powai",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 8.31,
+    "nearestStation": {
+      "id": "saki-naka",
+      "name": "Saki Naka",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 2.99
+    }
+  },
+  {
+    "id": "chilli-s",
+    "name": "Chilli's",
+    "category": "Restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Powai / Santacruz",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.1193544,
+    "lng": 72.9114127,
+    "anchorArea": "Powai",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 8.49,
+    "nearestStation": {
+      "id": "saki-naka",
+      "name": "Saki Naka",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 3.07
+    }
+  },
+  {
+    "id": "eve",
+    "name": "Eve",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "Powai / Santacruz",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.1235827,
+    "lng": 72.9130941,
+    "anchorArea": "Powai",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 8.72,
+    "nearestStation": {
+      "id": "saki-naka",
+      "name": "Saki Naka",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 3.51
+    }
+  },
+  {
+    "id": "colaba-social",
+    "name": "Colaba social",
+    "category": "Bar / cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9217405,
+    "lng": 72.8323576,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 21.16,
+    "nearestStation": {
+      "id": "hutatma-chowk",
+      "name": "Hutatma Chowk",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 1.1
+    }
+  },
+  {
+    "id": "bare-bombay",
+    "name": "Bare bombay",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 15.23,
+    "nearestStation": {
+      "id": "mahalaxmi-metro",
+      "name": "Mahalaxmi Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.57
+    }
+  },
+  {
+    "id": "the-bombay-cartel",
+    "name": "The Bombay cartel",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 15.23,
+    "nearestStation": {
+      "id": "mahalaxmi-metro",
+      "name": "Mahalaxmi Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.57
+    }
+  },
+  {
+    "id": "late-checkout",
+    "name": "Late checkout",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 15.23,
+    "nearestStation": {
+      "id": "mahalaxmi-metro",
+      "name": "Mahalaxmi Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.57
+    }
+  },
+  {
+    "id": "pings-cafe-orient",
+    "name": "Pings cafe orient",
+    "category": "Asian / cafe",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 15.23,
+    "nearestStation": {
+      "id": "mahalaxmi-metro",
+      "name": "Mahalaxmi Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.57
+    }
+  },
+  {
+    "id": "soraria",
+    "name": "Soraria",
+    "category": "Restaurant",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 15.23,
+    "nearestStation": {
+      "id": "mahalaxmi-metro",
+      "name": "Mahalaxmi Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.57
+    }
+  },
+  {
+    "id": "demy",
+    "name": "Demy",
+    "category": "Cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.0036412,
+    "lng": 72.8278712,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 12.06,
+    "nearestStation": {
+      "id": "lower-parel",
+      "name": "Lower Parel",
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ],
+      "distanceKm": 1.01
+    }
+  },
+  {
+    "id": "luna-et-sol",
+    "name": "Luna et sol",
+    "category": "Cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 15.23,
+    "nearestStation": {
+      "id": "mahalaxmi-metro",
+      "name": "Mahalaxmi Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.57
+    }
+  },
+  {
+    "id": "americano",
+    "name": "Americano",
+    "category": "Restaurant",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 15.23,
+    "nearestStation": {
+      "id": "mahalaxmi-metro",
+      "name": "Mahalaxmi Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.57
+    }
+  },
+  {
+    "id": "gustoso",
+    "name": "Gustoso",
+    "category": "Restaurant",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9640179,
+    "lng": 72.8079079,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 16.64,
+    "nearestStation": {
+      "id": "grant-road-metro",
+      "name": "Grant Road Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.74
+    }
+  },
+  {
+    "id": "the-dimsum-room",
+    "name": "The dimsum room",
+    "category": "Asian / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 15.23,
+    "nearestStation": {
+      "id": "mahalaxmi-metro",
+      "name": "Mahalaxmi Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.57
+    }
+  },
+  {
+    "id": "aer",
+    "name": "Aer",
+    "category": "Rooftop / bar",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9940904,
+    "lng": 72.8203077,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 13.16,
+    "nearestStation": {
+      "id": "acharya-atre-chowk",
+      "name": "Acharya Atre Chowk",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.61
+    }
+  },
+  {
+    "id": "glocal",
+    "name": "Glocal",
+    "category": "Restaurant",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 15.23,
+    "nearestStation": {
+      "id": "mahalaxmi-metro",
+      "name": "Mahalaxmi Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.57
+    }
+  },
+  {
+    "id": "nandan-coffee",
+    "name": "Nandan coffee",
+    "category": "Coffee",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9317064,
+    "lng": 72.8319248,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 20.05,
+    "nearestStation": {
+      "id": "hutatma-chowk",
+      "name": "Hutatma Chowk",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.29
+    }
+  },
+  {
+    "id": "subko",
+    "name": "Subko",
+    "category": "Bakery / cafe",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9237378,
+    "lng": 72.8327082,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 20.94,
+    "nearestStation": {
+      "id": "hutatma-chowk",
+      "name": "Hutatma Chowk",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.88
+    }
+  },
+  {
+    "id": "roofberries",
+    "name": "Roofberries",
+    "category": "Cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 15.23,
+    "nearestStation": {
+      "id": "mahalaxmi-metro",
+      "name": "Mahalaxmi Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.57
+    }
+  },
+  {
+    "id": "wagamama",
+    "name": "Wagamama",
+    "category": "Asian / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 15.23,
+    "nearestStation": {
+      "id": "mahalaxmi-metro",
+      "name": "Mahalaxmi Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.57
+    }
+  },
+  {
+    "id": "145-kalaghoda",
+    "name": "145 Kalaghoda",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 15.23,
+    "nearestStation": {
+      "id": "mahalaxmi-metro",
+      "name": "Mahalaxmi Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.57
+    }
+  },
+  {
+    "id": "inferno",
+    "name": "Inferno",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 15.23,
+    "nearestStation": {
+      "id": "mahalaxmi-metro",
+      "name": "Mahalaxmi Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.57
+    }
+  },
+  {
+    "id": "bay-view-cafe",
+    "name": "Bay view cafe",
+    "category": "Cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 15.23,
+    "nearestStation": {
+      "id": "mahalaxmi-metro",
+      "name": "Mahalaxmi Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.57
+    }
+  },
+  {
+    "id": "foo",
+    "name": "FOO",
+    "category": "Asian / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9335144,
+    "lng": 72.8258143,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 19.86,
+    "nearestStation": {
+      "id": "churchgate-metro",
+      "name": "Churchgate Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.11
+    }
+  },
+  {
+    "id": "ghetto",
+    "name": "Ghetto",
+    "category": "Restaurant",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9764025,
+    "lng": 72.8072507,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 15.29,
+    "nearestStation": {
+      "id": "grant-road-metro",
+      "name": "Grant Road Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 1.35
+    }
+  },
+  {
+    "id": "kala-ghoda-cafe",
+    "name": "Kala ghoda cafe",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.928482,
+    "lng": 72.8323116,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 20.41,
+    "nearestStation": {
+      "id": "hutatma-chowk",
+      "name": "Hutatma Chowk",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.41
+    }
+  },
+  {
+    "id": "souk-taj-mahal-palace",
+    "name": "Souk taj mahal palace",
+    "category": "Fine dining / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 15.23,
+    "nearestStation": {
+      "id": "mahalaxmi-metro",
+      "name": "Mahalaxmi Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.57
+    }
+  },
+  {
+    "id": "pizza-by-the-bay",
+    "name": "Pizza by the bay",
+    "category": "Pizza / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9332945,
+    "lng": 72.8238813,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 19.89,
+    "nearestStation": {
+      "id": "churchgate-metro",
+      "name": "Churchgate Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.29
+    }
+  },
+  {
+    "id": "rabata-kuuraku",
+    "name": "Rabata kuuraku",
+    "category": "Japanese / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 15.23,
+    "nearestStation": {
+      "id": "mahalaxmi-metro",
+      "name": "Mahalaxmi Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.57
+    }
+  },
+  {
+    "id": "ishaara",
+    "name": "Ishaara",
+    "category": "Indian / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 15.23,
+    "nearestStation": {
+      "id": "mahalaxmi-metro",
+      "name": "Mahalaxmi Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.57
+    }
+  },
+  {
+    "id": "smoke-house-deli",
+    "name": "Smoke house deli",
+    "category": "Cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9215619,
+    "lng": 72.8322661,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 21.18,
+    "nearestStation": {
+      "id": "hutatma-chowk",
+      "name": "Hutatma Chowk",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 1.12
+    }
+  },
+  {
+    "id": "gaylords",
+    "name": "Gaylords",
+    "category": "Bakery / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "South Mumbai",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "anchorArea": "South Mumbai",
+    "coordinateSource": "geocoded-area-fallback",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 15.23,
+    "nearestStation": {
+      "id": "mahalaxmi-metro",
+      "name": "Mahalaxmi Metro",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ],
+      "distanceKm": 0.57
+    }
+  },
+  {
+    "id": "versova-social",
+    "name": "Versova social",
+    "category": "Bar / cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Andheri / Versova",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.1263675,
+    "lng": 72.8205036,
+    "anchorArea": "Versova",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 1.94,
+    "nearestStation": {
+      "id": "versova",
+      "name": "Versova",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 0.32
+    }
+  },
+  {
+    "id": "delhi-se",
+    "name": "Delhi se",
+    "category": "North Indian / food",
+    "normalizedCategory": "eatery",
+    "area": "Andheri / Versova",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.131992,
+    "lng": 72.809617,
+    "anchorArea": "Versova",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 3.16,
+    "nearestStation": {
+      "id": "versova",
+      "name": "Versova",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 1.13
+    }
+  },
+  {
+    "id": "smaa",
+    "name": "Smaa",
+    "category": "Cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Andheri / Versova",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.134339,
+    "lng": 72.81767,
+    "anchorArea": "Versova",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 2.85,
+    "nearestStation": {
+      "id": "versova",
+      "name": "Versova",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 0.62
+    }
+  },
+  {
+    "id": "sorozaie",
+    "name": "Sorozaie",
+    "category": "Restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Andheri / Versova",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.127168,
+    "lng": 72.813319,
+    "anchorArea": "Versova",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 2.5,
+    "nearestStation": {
+      "id": "versova",
+      "name": "Versova",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 0.74
+    }
+  },
+  {
+    "id": "sozo-izakaya",
+    "name": "Sozo Izakaya",
+    "category": "Japanese / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Andheri / Versova",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.135395,
+    "lng": 72.811682,
+    "anchorArea": "Versova",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 3.29,
+    "nearestStation": {
+      "id": "versova",
+      "name": "Versova",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 1.11
+    }
+  },
+  {
+    "id": "uncles-s-chinese",
+    "name": "Uncles's chinese",
+    "category": "Chinese / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Andheri / Versova",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.130435,
+    "lng": 72.818447,
+    "anchorArea": "Versova",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 2.43,
+    "nearestStation": {
+      "id": "versova",
+      "name": "Versova",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 0.21
+    }
+  },
+  {
+    "id": "therapy",
+    "name": "Therapy",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "Andheri / Versova",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.1300633,
+    "lng": 72.8216793,
+    "anchorArea": "Versova",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 2.23,
+    "nearestStation": {
+      "id": "versova",
+      "name": "Versova",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 0.2
+    }
+  },
+  {
+    "id": "tiger-yaki",
+    "name": "Tiger yaki",
+    "category": "Asian / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Andheri / Versova",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.140057,
+    "lng": 72.817178,
+    "anchorArea": "Versova",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 3.44,
+    "nearestStation": {
+      "id": "versova",
+      "name": "Versova",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 1.24
+    }
+  },
+  {
+    "id": "tost",
+    "name": "Tost",
+    "category": "Cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Andheri / Versova",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.123285,
+    "lng": 72.817544,
+    "anchorArea": "Versova",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 1.89,
+    "nearestStation": {
+      "id": "versova",
+      "name": "Versova",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 0.71
+    }
+  },
+  {
+    "id": "bang-bang-noodles",
+    "name": "Bang bang noodles",
+    "category": "Asian / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Andheri / Versova",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.135404,
+    "lng": 72.805943,
+    "anchorArea": "Versova",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 3.7,
+    "nearestStation": {
+      "id": "versova",
+      "name": "Versova",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 1.63
+    }
+  },
+  {
+    "id": "house-of-doh",
+    "name": "House of Doh",
+    "category": "Bakery / cafe",
+    "normalizedCategory": "eatery",
+    "area": "Andheri / Versova",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.134306,
+    "lng": 72.822683,
+    "anchorArea": "Versova",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 2.62,
+    "nearestStation": {
+      "id": "versova",
+      "name": "Versova",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 0.63
+    }
+  },
+  {
+    "id": "joey-s-pizza",
+    "name": "Joey's pizza",
+    "category": "Pizza / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Andheri / Versova",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.123806,
+    "lng": 72.8096,
+    "anchorArea": "Versova",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 2.6,
+    "nearestStation": {
+      "id": "versova",
+      "name": "Versova",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 1.25
+    }
+  },
+  {
+    "id": "pizza-express",
+    "name": "Pizza express",
+    "category": "Pizza / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Andheri / Versova",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.14478,
+    "lng": 72.811178,
+    "anchorArea": "Versova",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 4.19,
+    "nearestStation": {
+      "id": "versova",
+      "name": "Versova",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 1.96
+    }
+  },
+  {
+    "id": "1522-andheri",
+    "name": "1522 Andheri",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "Andheri / Versova",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.1270807,
+    "lng": 72.82477,
+    "anchorArea": "Versova",
+    "coordinateSource": "geocoded-nominatim",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 1.79,
+    "nearestStation": {
+      "id": "versova",
+      "name": "Versova",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 0.55
+    }
+  },
+  {
+    "id": "alfredo-s",
+    "name": "Alfredo's",
+    "category": "Restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Andheri / Versova",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.129838,
+    "lng": 72.800715,
+    "anchorArea": "Versova",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 3.75,
+    "nearestStation": {
+      "id": "versova",
+      "name": "Versova",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 2.03
+    }
+  },
+  {
+    "id": "kefi-eatery",
+    "name": "Kefi Eatery",
+    "category": "Cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Andheri / Versova",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.141942,
+    "lng": 72.822778,
+    "anchorArea": "Versova",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 3.43,
+    "nearestStation": {
+      "id": "lower-oshiwara",
+      "name": "Lower Oshiwara",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 2A"
+      ],
+      "distanceKm": 1.35
+    }
+  },
+  {
+    "id": "jessihas",
+    "name": "Jessihas",
+    "category": "Restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Andheri / Versova",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.118113,
+    "lng": 72.814689,
+    "anchorArea": "Versova",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 1.84,
+    "nearestStation": {
+      "id": "versova",
+      "name": "Versova",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 1.35
+    }
+  },
+  {
+    "id": "darjeeling-lepcha-momo",
+    "name": "Darjeeling Lepcha momo",
+    "category": "Momo / food",
+    "normalizedCategory": "eatery",
+    "area": "Andheri / Versova",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.141146,
+    "lng": 72.804554,
+    "anchorArea": "Versova",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 4.26,
+    "nearestStation": {
+      "id": "versova",
+      "name": "Versova",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 2.1
+    }
+  },
+  {
+    "id": "suraj-lama-momo",
+    "name": "Suraj lama momo",
+    "category": "Momo / food",
+    "normalizedCategory": "eatery",
+    "area": "Andheri / Versova",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.130815,
+    "lng": 72.832083,
+    "anchorArea": "Versova",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 2.09,
+    "nearestStation": {
+      "id": "andheri-west-metro",
+      "name": "Andheri West",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 2A"
+      ],
+      "distanceKm": 0.42
+    }
+  },
+  {
+    "id": "dollalay",
+    "name": "Dollalay",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "Andheri / Versova",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.12003,
+    "lng": 72.800311,
+    "anchorArea": "Versova",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 3.34,
+    "nearestStation": {
+      "id": "versova",
+      "name": "Versova",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 2.31
+    }
+  },
+  {
+    "id": "bar-bank",
+    "name": "Bar bank",
+    "category": "Bar / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Andheri / Versova",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.149446,
+    "lng": 72.816449,
+    "anchorArea": "Versova",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 4.43,
+    "nearestStation": {
+      "id": "lower-oshiwara",
+      "name": "Lower Oshiwara",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 2A"
+      ],
+      "distanceKm": 2.1
+    }
+  },
+  {
+    "id": "bad-boy-pizza",
+    "name": "Bad boy pizza",
+    "category": "Pizza / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Andheri / Versova",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.116855,
+    "lng": 72.824424,
+    "anchorArea": "Versova",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 0.87,
+    "nearestStation": {
+      "id": "dn-nagar",
+      "name": "D.N. Nagar",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1",
+        "Metro Line 2A"
+      ],
+      "distanceKm": 1.06
+    }
+  },
+  {
+    "id": "backyard-brew",
+    "name": "Backyard brew",
+    "category": "Brewery / bar",
+    "normalizedCategory": "eatery",
+    "area": "Andheri / Versova",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.135496,
+    "lng": 72.796527,
+    "anchorArea": "Versova",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 4.46,
+    "nearestStation": {
+      "id": "versova",
+      "name": "Versova",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 2.56
+    }
+  },
+  {
+    "id": "que-sera-sera",
+    "name": "Que sera sera",
+    "category": "Restaurant / bar",
+    "normalizedCategory": "eatery",
+    "area": "Andheri / Versova",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.1406,
+    "lng": 72.829688,
+    "anchorArea": "Versova",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 3.18,
+    "nearestStation": {
+      "id": "lower-oshiwara",
+      "name": "Lower Oshiwara",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 2A"
+      ],
+      "distanceKm": 0.71
+    }
+  },
+  {
+    "id": "shelter-by-javaphile",
+    "name": "Shelter by Javaphile",
+    "category": "Cafe",
+    "normalizedCategory": "eatery",
+    "area": "Andheri / Versova",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.110141,
+    "lng": 72.807334,
+    "anchorArea": "Versova",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 2.49,
+    "nearestStation": {
+      "id": "versova",
+      "name": "Versova",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 2.5
+    }
+  },
+  {
+    "id": "my-oh-my",
+    "name": "My oh my",
+    "category": "Cafe / restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Andheri / Versova",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.151992,
+    "lng": 72.804591,
+    "anchorArea": "Versova",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 5.24,
+    "nearestStation": {
+      "id": "versova",
+      "name": "Versova",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 3.01
+    }
+  },
+  {
+    "id": "rike",
+    "name": "Rike",
+    "category": "Restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Andheri / Versova",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.12299,
+    "lng": 72.834887,
+    "anchorArea": "Versova",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 1.28,
+    "nearestStation": {
+      "id": "azad-nagar",
+      "name": "Azad Nagar",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 0.38
+    }
+  },
+  {
+    "id": "rongmit",
+    "name": "Rongmit",
+    "category": "Restaurant",
+    "normalizedCategory": "eatery",
+    "area": "Andheri / Versova",
+    "rating": null,
+    "famousFor": null,
+    "pricePoint": null,
+    "lat": 19.123905,
+    "lng": 72.792957,
+    "anchorArea": "Versova",
+    "coordinateSource": "approximate-area-centroid",
+    "color": "#f97316",
+    "isHome": false,
+    "distanceFromHomeKm": 4.21,
+    "nearestStation": {
+      "id": "versova",
+      "name": "Versova",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 2.9
+    }
+  }
+]

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Mumbai Field Guide App</title>
+    <meta
+      name="description"
+      content="Installable Mumbai trip planner with maps, local transit overlays, live location, custom places, and day plans."
+    />
+    <meta name="theme-color" content="#f97316" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Mumbai Map" />
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero-card">
+        <div>
+          <p class="eyebrow">Installable Mumbai Planner</p>
+          <h1>Mumbai Field Guide</h1>
+          <p class="lede">
+            Built for iPhone 12 sized screens. Save places, plan a day, track yourself on the
+            map, and find the nearest train or metro station.
+          </p>
+        </div>
+        <div class="hero-actions">
+          <button id="use-location" class="primary-button" type="button">Use My Location</button>
+          <button id="focus-home" class="secondary-button" type="button">Go To Home</button>
+        </div>
+      </header>
+
+      <section class="map-card">
+        <div class="map-toolbar">
+          <div>
+            <p class="eyebrow">Map</p>
+            <h2>Mumbai</h2>
+          </div>
+          <div class="toggle-row" id="layer-toggles"></div>
+        </div>
+        <div id="map" aria-label="Map of Mumbai"></div>
+      </section>
+
+      <section class="stats-row" id="stats-row"></section>
+
+      <section class="panel-grid">
+        <section class="panel">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Selected</p>
+              <h2>Place Details</h2>
+            </div>
+          </div>
+          <div id="detail-card" class="detail-card">
+            <p class="muted">Tap any marker, place card, or plan item to inspect it.</p>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">You</p>
+              <h2>Location + Transit</h2>
+            </div>
+          </div>
+          <div id="location-card" class="detail-card">
+            <p class="muted">Allow location access to see yourself on the map and get the nearest station.</p>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Planner</p>
+              <h2>One-Day List</h2>
+            </div>
+          </div>
+          <label class="field-label" for="plan-date">Plan date</label>
+          <input id="plan-date" class="text-input" type="date" />
+          <div class="action-row">
+            <button id="show-plan" class="secondary-button" type="button">Show Plan On Map</button>
+            <button id="clear-plan" class="ghost-button" type="button">Clear Day</button>
+          </div>
+          <div id="plan-summary" class="mini-card"></div>
+          <div id="plan-list" class="stack-list"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Create</p>
+              <h2>Add New Place</h2>
+            </div>
+          </div>
+          <p class="muted">
+            Tap the map to drop a pin, or use your live location. New places are saved only on this device.
+          </p>
+          <div id="coord-preview" class="mini-card">No custom pin selected yet.</div>
+          <div class="action-row">
+            <button id="use-current-for-place" class="secondary-button" type="button">Use Current Location</button>
+            <button id="clear-custom-places" class="ghost-button" type="button">Clear My Added Places</button>
+          </div>
+          <form id="add-place-form" class="form-stack">
+            <label class="field-label" for="place-name">Name</label>
+            <input id="place-name" class="text-input" type="text" required />
+
+            <label class="field-label" for="place-category">Category</label>
+            <select id="place-category" class="text-input">
+              <option value="eatery">Eatery</option>
+              <option value="sightseeing">Sightseeing</option>
+              <option value="religious">Religious</option>
+              <option value="activity">Activity</option>
+              <option value="other">Other</option>
+            </select>
+
+            <label class="field-label" for="place-area">Area / address</label>
+            <input id="place-area" class="text-input" type="text" required />
+
+            <label class="field-label" for="place-famous">Famous for</label>
+            <textarea id="place-famous" class="text-area" rows="3"></textarea>
+
+            <div class="dual-fields">
+              <div>
+                <label class="field-label" for="place-rating">Rating</label>
+                <input id="place-rating" class="text-input" type="number" min="0" max="5" step="0.1" />
+              </div>
+              <div>
+                <label class="field-label" for="place-price">Price point</label>
+                <input id="place-price" class="text-input" type="text" placeholder="₹₹ / Free / ₹₹₹" />
+              </div>
+            </div>
+
+            <button class="primary-button" type="submit">Save Place</button>
+          </form>
+        </section>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <div>
+            <p class="eyebrow">Explore</p>
+            <h2>Places</h2>
+          </div>
+        </div>
+        <div class="toolbar-stack">
+          <input id="place-search" class="text-input" type="search" placeholder="Search by name, area, or famous for" />
+          <div id="category-filters" class="toggle-row"></div>
+          <div id="line-legend" class="chip-row"></div>
+        </div>
+        <div id="place-list" class="place-list"></div>
+      </section>
+    </div>
+
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>

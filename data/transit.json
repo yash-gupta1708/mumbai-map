@@ -1,0 +1,1385 @@
+{
+  "home": {
+    "id": "kabra-prarthana",
+    "name": "Kabra Prarthana",
+    "category": "Stay",
+    "normalizedCategory": "stay",
+    "area": "Gulmohar Road / MHADA Colony Juhu / Vile Parle West",
+    "rating": null,
+    "famousFor": "Your home base for this Mumbai map.",
+    "pricePoint": null,
+    "lat": 19.1120539,
+    "lng": 72.8309895,
+    "anchorArea": "Juhu",
+    "coordinateSource": "geocoded-nearby-landmark",
+    "color": "#dc2626",
+    "isHome": true,
+    "distanceFromHomeKm": 0.0,
+    "nearestStation": {
+      "id": "azad-nagar",
+      "name": "Azad Nagar",
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ],
+      "distanceKm": 1.12
+    }
+  },
+  "stations": [
+    {
+      "id": "churchgate",
+      "name": "Churchgate",
+      "lat": 18.9349,
+      "lng": 72.8268,
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ]
+    },
+    {
+      "id": "marine-lines",
+      "name": "Marine Lines",
+      "lat": 18.9447,
+      "lng": 72.8242,
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ]
+    },
+    {
+      "id": "charni-road",
+      "name": "Charni Road",
+      "lat": 18.9555,
+      "lng": 72.8188,
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ]
+    },
+    {
+      "id": "grant-road",
+      "name": "Grant Road",
+      "lat": 18.964,
+      "lng": 72.8166,
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ]
+    },
+    {
+      "id": "mumbai-central",
+      "name": "Mumbai Central",
+      "lat": 18.969,
+      "lng": 72.8193,
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ]
+    },
+    {
+      "id": "mahalaxmi",
+      "name": "Mahalaxmi",
+      "lat": 18.9822,
+      "lng": 72.819,
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ]
+    },
+    {
+      "id": "lower-parel",
+      "name": "Lower Parel",
+      "lat": 18.9948,
+      "lng": 72.8301,
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ]
+    },
+    {
+      "id": "prabhadevi",
+      "name": "Prabhadevi",
+      "lat": 19.016,
+      "lng": 72.8424,
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ]
+    },
+    {
+      "id": "dadar-wr",
+      "name": "Dadar (Western)",
+      "lat": 19.0185,
+      "lng": 72.8439,
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ]
+    },
+    {
+      "id": "matunga-road",
+      "name": "Matunga Road",
+      "lat": 19.0271,
+      "lng": 72.8464,
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ]
+    },
+    {
+      "id": "mahim-jn",
+      "name": "Mahim Junction",
+      "lat": 19.0367,
+      "lng": 72.8464,
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ]
+    },
+    {
+      "id": "bandra",
+      "name": "Bandra",
+      "lat": 19.0548,
+      "lng": 72.8402,
+      "mode": "local",
+      "systems": [
+        "Western Line",
+        "Harbour Line"
+      ]
+    },
+    {
+      "id": "khar-road",
+      "name": "Khar Road",
+      "lat": 19.0694,
+      "lng": 72.8397,
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ]
+    },
+    {
+      "id": "santacruz",
+      "name": "Santacruz",
+      "lat": 19.081,
+      "lng": 72.8415,
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ]
+    },
+    {
+      "id": "vile-parle",
+      "name": "Vile Parle",
+      "lat": 19.0991,
+      "lng": 72.8463,
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ]
+    },
+    {
+      "id": "andheri-rail",
+      "name": "Andheri",
+      "lat": 19.1197,
+      "lng": 72.8464,
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ]
+    },
+    {
+      "id": "jogeshwari",
+      "name": "Jogeshwari",
+      "lat": 19.1349,
+      "lng": 72.8486,
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ]
+    },
+    {
+      "id": "goregaon",
+      "name": "Goregaon",
+      "lat": 19.1647,
+      "lng": 72.8494,
+      "mode": "local",
+      "systems": [
+        "Western Line",
+        "Harbour Line"
+      ]
+    },
+    {
+      "id": "borivali",
+      "name": "Borivali",
+      "lat": 19.2296,
+      "lng": 72.8575,
+      "mode": "local",
+      "systems": [
+        "Western Line"
+      ]
+    },
+    {
+      "id": "csmt-rail",
+      "name": "CSMT",
+      "lat": 18.9398,
+      "lng": 72.8354,
+      "mode": "local",
+      "systems": [
+        "Central Line",
+        "Harbour Line"
+      ]
+    },
+    {
+      "id": "byculla",
+      "name": "Byculla",
+      "lat": 18.9767,
+      "lng": 72.8331,
+      "mode": "local",
+      "systems": [
+        "Central Line"
+      ]
+    },
+    {
+      "id": "parel",
+      "name": "Parel",
+      "lat": 18.9988,
+      "lng": 72.8402,
+      "mode": "local",
+      "systems": [
+        "Central Line"
+      ]
+    },
+    {
+      "id": "dadar-cr",
+      "name": "Dadar (Central)",
+      "lat": 19.0182,
+      "lng": 72.8447,
+      "mode": "local",
+      "systems": [
+        "Central Line"
+      ]
+    },
+    {
+      "id": "matunga-cr",
+      "name": "Matunga",
+      "lat": 19.0283,
+      "lng": 72.8578,
+      "mode": "local",
+      "systems": [
+        "Central Line"
+      ]
+    },
+    {
+      "id": "sion-rail",
+      "name": "Sion",
+      "lat": 19.0467,
+      "lng": 72.8649,
+      "mode": "local",
+      "systems": [
+        "Central Line"
+      ]
+    },
+    {
+      "id": "kurla",
+      "name": "Kurla",
+      "lat": 19.0726,
+      "lng": 72.8792,
+      "mode": "local",
+      "systems": [
+        "Central Line",
+        "Harbour Line"
+      ]
+    },
+    {
+      "id": "ghatkopar-rail",
+      "name": "Ghatkopar",
+      "lat": 19.0865,
+      "lng": 72.908,
+      "mode": "local",
+      "systems": [
+        "Central Line"
+      ]
+    },
+    {
+      "id": "dockyard-road",
+      "name": "Dockyard Road",
+      "lat": 18.9666,
+      "lng": 72.8442,
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ]
+    },
+    {
+      "id": "reay-road",
+      "name": "Reay Road",
+      "lat": 18.9761,
+      "lng": 72.8448,
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ]
+    },
+    {
+      "id": "sewri",
+      "name": "Sewri",
+      "lat": 18.9989,
+      "lng": 72.8549,
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ]
+    },
+    {
+      "id": "wadala-road",
+      "name": "Wadala Road",
+      "lat": 19.0179,
+      "lng": 72.8561,
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ]
+    },
+    {
+      "id": "kings-circle",
+      "name": "King's Circle",
+      "lat": 19.0273,
+      "lng": 72.8569,
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ]
+    },
+    {
+      "id": "gtb-nagar",
+      "name": "GTB Nagar",
+      "lat": 19.0409,
+      "lng": 72.8648,
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ]
+    },
+    {
+      "id": "chunabhatti",
+      "name": "Chunabhatti",
+      "lat": 19.0515,
+      "lng": 72.8726,
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ]
+    },
+    {
+      "id": "chembur",
+      "name": "Chembur",
+      "lat": 19.0626,
+      "lng": 72.8989,
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ]
+    },
+    {
+      "id": "turbhe",
+      "name": "Turbhe",
+      "lat": 19.0666,
+      "lng": 73.015,
+      "mode": "local",
+      "systems": [
+        "Harbour Line",
+        "Trans-Harbour Line"
+      ]
+    },
+    {
+      "id": "vashi",
+      "name": "Vashi",
+      "lat": 19.0765,
+      "lng": 72.9978,
+      "mode": "local",
+      "systems": [
+        "Harbour Line",
+        "Trans-Harbour Line"
+      ]
+    },
+    {
+      "id": "sanpada",
+      "name": "Sanpada",
+      "lat": 19.067,
+      "lng": 73.006,
+      "mode": "local",
+      "systems": [
+        "Harbour Line",
+        "Trans-Harbour Line"
+      ]
+    },
+    {
+      "id": "juinagar",
+      "name": "Juinagar",
+      "lat": 19.0547,
+      "lng": 73.0171,
+      "mode": "local",
+      "systems": [
+        "Harbour Line",
+        "Trans-Harbour Line"
+      ]
+    },
+    {
+      "id": "nerul",
+      "name": "Nerul",
+      "lat": 19.033,
+      "lng": 73.018,
+      "mode": "local",
+      "systems": [
+        "Harbour Line",
+        "Trans-Harbour Line"
+      ]
+    },
+    {
+      "id": "seawoods-darave",
+      "name": "Seawoods-Darave",
+      "lat": 19.0149,
+      "lng": 73.0178,
+      "mode": "local",
+      "systems": [
+        "Harbour Line",
+        "Trans-Harbour Line"
+      ]
+    },
+    {
+      "id": "cbd-belapur",
+      "name": "CBD Belapur",
+      "lat": 19.0249,
+      "lng": 73.0401,
+      "mode": "local",
+      "systems": [
+        "Harbour Line",
+        "Trans-Harbour Line"
+      ]
+    },
+    {
+      "id": "kharghar",
+      "name": "Kharghar",
+      "lat": 19.0336,
+      "lng": 73.0632,
+      "mode": "local",
+      "systems": [
+        "Harbour Line"
+      ]
+    },
+    {
+      "id": "versova",
+      "name": "Versova",
+      "lat": 19.1292,
+      "lng": 72.82,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ]
+    },
+    {
+      "id": "dn-nagar",
+      "name": "D.N. Nagar",
+      "lat": 19.1241,
+      "lng": 72.831,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1",
+        "Metro Line 2A"
+      ]
+    },
+    {
+      "id": "azad-nagar",
+      "name": "Azad Nagar",
+      "lat": 19.1203,
+      "lng": 72.8371,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ]
+    },
+    {
+      "id": "andheri-metro",
+      "name": "Andheri Metro",
+      "lat": 19.119,
+      "lng": 72.8465,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ]
+    },
+    {
+      "id": "western-express-highway",
+      "name": "WEH Metro",
+      "lat": 19.1169,
+      "lng": 72.8552,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ]
+    },
+    {
+      "id": "marol-naka",
+      "name": "Marol Naka",
+      "lat": 19.0956,
+      "lng": 72.8821,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1",
+        "Metro Line 3"
+      ]
+    },
+    {
+      "id": "saki-naka",
+      "name": "Saki Naka",
+      "lat": 19.1027,
+      "lng": 72.8881,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ]
+    },
+    {
+      "id": "ghatkopar-metro",
+      "name": "Ghatkopar Metro",
+      "lat": 19.086,
+      "lng": 72.908,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 1"
+      ]
+    },
+    {
+      "id": "andheri-west-metro",
+      "name": "Andheri West",
+      "lat": 19.134,
+      "lng": 72.8342,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 2A"
+      ]
+    },
+    {
+      "id": "lower-oshiwara",
+      "name": "Lower Oshiwara",
+      "lat": 19.1438,
+      "lng": 72.8355,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 2A"
+      ]
+    },
+    {
+      "id": "oshiwara-metro",
+      "name": "Oshiwara",
+      "lat": 19.1526,
+      "lng": 72.8388,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 2A"
+      ]
+    },
+    {
+      "id": "bangur-nagar",
+      "name": "Bangur Nagar",
+      "lat": 19.1669,
+      "lng": 72.8428,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 2A"
+      ]
+    },
+    {
+      "id": "malad-west-metro",
+      "name": "Malad West",
+      "lat": 19.182,
+      "lng": 72.84,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 2A"
+      ]
+    },
+    {
+      "id": "kandivali-west-metro",
+      "name": "Kandivali West",
+      "lat": 19.205,
+      "lng": 72.842,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 2A"
+      ]
+    },
+    {
+      "id": "borivali-west-metro",
+      "name": "Borivali West",
+      "lat": 19.2241,
+      "lng": 72.8568,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 2A"
+      ]
+    },
+    {
+      "id": "dahisar-east",
+      "name": "Dahisar East",
+      "lat": 19.2501,
+      "lng": 72.859,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 2A",
+        "Metro Line 7"
+      ]
+    },
+    {
+      "id": "gundavali",
+      "name": "Gundavali",
+      "lat": 19.1249,
+      "lng": 72.8546,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 7"
+      ]
+    },
+    {
+      "id": "jogeshwari-east-metro",
+      "name": "Jogeshwari East",
+      "lat": 19.134,
+      "lng": 72.8548,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 7"
+      ]
+    },
+    {
+      "id": "goregaon-east-metro",
+      "name": "Goregaon East",
+      "lat": 19.1624,
+      "lng": 72.8604,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 7"
+      ]
+    },
+    {
+      "id": "magathane",
+      "name": "Magathane",
+      "lat": 19.193,
+      "lng": 72.8635,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 7"
+      ]
+    },
+    {
+      "id": "borivali-east-metro",
+      "name": "Borivali East",
+      "lat": 19.2291,
+      "lng": 72.8615,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 7"
+      ]
+    },
+    {
+      "id": "cuffe-parade",
+      "name": "Cuffe Parade",
+      "lat": 18.9105,
+      "lng": 72.8109,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ]
+    },
+    {
+      "id": "churchgate-metro",
+      "name": "Churchgate Metro",
+      "lat": 18.9329,
+      "lng": 72.8266,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ]
+    },
+    {
+      "id": "hutatma-chowk",
+      "name": "Hutatma Chowk",
+      "lat": 18.9314,
+      "lng": 72.8347,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ]
+    },
+    {
+      "id": "csmt-metro",
+      "name": "CSMT Metro",
+      "lat": 18.9399,
+      "lng": 72.8353,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ]
+    },
+    {
+      "id": "kalbadevi",
+      "name": "Kalbadevi",
+      "lat": 18.951,
+      "lng": 72.8295,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ]
+    },
+    {
+      "id": "girgaon-metro",
+      "name": "Girgaon",
+      "lat": 18.9582,
+      "lng": 72.8177,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ]
+    },
+    {
+      "id": "grant-road-metro",
+      "name": "Grant Road Metro",
+      "lat": 18.9664,
+      "lng": 72.8145,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ]
+    },
+    {
+      "id": "mahalaxmi-metro",
+      "name": "Mahalaxmi Metro",
+      "lat": 18.9795,
+      "lng": 72.821,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ]
+    },
+    {
+      "id": "science-museum",
+      "name": "Science Museum",
+      "lat": 18.9902,
+      "lng": 72.8264,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ]
+    },
+    {
+      "id": "acharya-atre-chowk",
+      "name": "Acharya Atre Chowk",
+      "lat": 18.9995,
+      "lng": 72.8193,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ]
+    },
+    {
+      "id": "worli-metro",
+      "name": "Worli",
+      "lat": 19.0095,
+      "lng": 72.8158,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ]
+    },
+    {
+      "id": "siddhivinayak",
+      "name": "Siddhivinayak",
+      "lat": 19.0153,
+      "lng": 72.8307,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ]
+    },
+    {
+      "id": "dadar-metro",
+      "name": "Dadar Metro",
+      "lat": 19.0186,
+      "lng": 72.8445,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ]
+    },
+    {
+      "id": "shitaladevi",
+      "name": "Shitaladevi",
+      "lat": 19.037,
+      "lng": 72.8383,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ]
+    },
+    {
+      "id": "dharavi",
+      "name": "Dharavi",
+      "lat": 19.0467,
+      "lng": 72.8562,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ]
+    },
+    {
+      "id": "bandra-colony",
+      "name": "Bandra Colony",
+      "lat": 19.062,
+      "lng": 72.8465,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ]
+    },
+    {
+      "id": "santacruz-metro",
+      "name": "Santacruz Metro",
+      "lat": 19.079,
+      "lng": 72.841,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ]
+    },
+    {
+      "id": "seepz",
+      "name": "SEEPZ",
+      "lat": 19.1258,
+      "lng": 72.8736,
+      "mode": "metro",
+      "systems": [
+        "Metro Line 3"
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": "western-line",
+      "name": "Western Line",
+      "mode": "local",
+      "color": "#16a34a",
+      "stationIds": [
+        "churchgate",
+        "marine-lines",
+        "charni-road",
+        "grant-road",
+        "mumbai-central",
+        "mahalaxmi",
+        "lower-parel",
+        "prabhadevi",
+        "dadar-wr",
+        "matunga-road",
+        "mahim-jn",
+        "bandra",
+        "khar-road",
+        "santacruz",
+        "vile-parle",
+        "andheri-rail",
+        "jogeshwari",
+        "goregaon",
+        "borivali"
+      ],
+      "coordinates": [
+        [
+          72.8268,
+          18.9349
+        ],
+        [
+          72.8242,
+          18.9447
+        ],
+        [
+          72.8188,
+          18.9555
+        ],
+        [
+          72.8166,
+          18.964
+        ],
+        [
+          72.8193,
+          18.969
+        ],
+        [
+          72.819,
+          18.9822
+        ],
+        [
+          72.8301,
+          18.9948
+        ],
+        [
+          72.8424,
+          19.016
+        ],
+        [
+          72.8439,
+          19.0185
+        ],
+        [
+          72.8464,
+          19.0271
+        ],
+        [
+          72.8464,
+          19.0367
+        ],
+        [
+          72.8402,
+          19.0548
+        ],
+        [
+          72.8397,
+          19.0694
+        ],
+        [
+          72.8415,
+          19.081
+        ],
+        [
+          72.8463,
+          19.0991
+        ],
+        [
+          72.8464,
+          19.1197
+        ],
+        [
+          72.8486,
+          19.1349
+        ],
+        [
+          72.8494,
+          19.1647
+        ],
+        [
+          72.8575,
+          19.2296
+        ]
+      ]
+    },
+    {
+      "id": "central-line",
+      "name": "Central Line",
+      "mode": "local",
+      "color": "#2563eb",
+      "stationIds": [
+        "csmt-rail",
+        "byculla",
+        "parel",
+        "dadar-cr",
+        "matunga-cr",
+        "sion-rail",
+        "kurla",
+        "ghatkopar-rail"
+      ],
+      "coordinates": [
+        [
+          72.8354,
+          18.9398
+        ],
+        [
+          72.8331,
+          18.9767
+        ],
+        [
+          72.8402,
+          18.9988
+        ],
+        [
+          72.8447,
+          19.0182
+        ],
+        [
+          72.8578,
+          19.0283
+        ],
+        [
+          72.8649,
+          19.0467
+        ],
+        [
+          72.8792,
+          19.0726
+        ],
+        [
+          72.908,
+          19.0865
+        ]
+      ]
+    },
+    {
+      "id": "harbour-line",
+      "name": "Harbour Line",
+      "mode": "local",
+      "color": "#f59e0b",
+      "stationIds": [
+        "csmt-rail",
+        "dockyard-road",
+        "reay-road",
+        "sewri",
+        "wadala-road",
+        "kings-circle",
+        "bandra",
+        "mahim-jn",
+        "kurla",
+        "gtb-nagar",
+        "chunabhatti",
+        "chembur",
+        "turbhe",
+        "vashi",
+        "sanpada",
+        "juinagar",
+        "nerul",
+        "seawoods-darave",
+        "cbd-belapur",
+        "kharghar"
+      ],
+      "coordinates": [
+        [
+          72.8354,
+          18.9398
+        ],
+        [
+          72.8442,
+          18.9666
+        ],
+        [
+          72.8448,
+          18.9761
+        ],
+        [
+          72.8549,
+          18.9989
+        ],
+        [
+          72.8561,
+          19.0179
+        ],
+        [
+          72.8569,
+          19.0273
+        ],
+        [
+          72.8402,
+          19.0548
+        ],
+        [
+          72.8464,
+          19.0367
+        ],
+        [
+          72.8792,
+          19.0726
+        ],
+        [
+          72.8648,
+          19.0409
+        ],
+        [
+          72.8726,
+          19.0515
+        ],
+        [
+          72.8989,
+          19.0626
+        ],
+        [
+          73.015,
+          19.0666
+        ],
+        [
+          72.9978,
+          19.0765
+        ],
+        [
+          73.006,
+          19.067
+        ],
+        [
+          73.0171,
+          19.0547
+        ],
+        [
+          73.018,
+          19.033
+        ],
+        [
+          73.0178,
+          19.0149
+        ],
+        [
+          73.0401,
+          19.0249
+        ],
+        [
+          73.0632,
+          19.0336
+        ]
+      ]
+    },
+    {
+      "id": "metro-line-1",
+      "name": "Metro Line 1",
+      "mode": "metro",
+      "color": "#3b82f6",
+      "stationIds": [
+        "versova",
+        "dn-nagar",
+        "azad-nagar",
+        "andheri-metro",
+        "western-express-highway",
+        "marol-naka",
+        "saki-naka",
+        "ghatkopar-metro"
+      ],
+      "coordinates": [
+        [
+          72.82,
+          19.1292
+        ],
+        [
+          72.831,
+          19.1241
+        ],
+        [
+          72.8371,
+          19.1203
+        ],
+        [
+          72.8465,
+          19.119
+        ],
+        [
+          72.8552,
+          19.1169
+        ],
+        [
+          72.8821,
+          19.0956
+        ],
+        [
+          72.8881,
+          19.1027
+        ],
+        [
+          72.908,
+          19.086
+        ]
+      ]
+    },
+    {
+      "id": "metro-line-2a",
+      "name": "Metro Line 2A",
+      "mode": "metro",
+      "color": "#eab308",
+      "stationIds": [
+        "dn-nagar",
+        "andheri-west-metro",
+        "lower-oshiwara",
+        "oshiwara-metro",
+        "bangur-nagar",
+        "malad-west-metro",
+        "kandivali-west-metro",
+        "borivali-west-metro",
+        "dahisar-east"
+      ],
+      "coordinates": [
+        [
+          72.831,
+          19.1241
+        ],
+        [
+          72.8342,
+          19.134
+        ],
+        [
+          72.8355,
+          19.1438
+        ],
+        [
+          72.8388,
+          19.1526
+        ],
+        [
+          72.8428,
+          19.1669
+        ],
+        [
+          72.84,
+          19.182
+        ],
+        [
+          72.842,
+          19.205
+        ],
+        [
+          72.8568,
+          19.2241
+        ],
+        [
+          72.859,
+          19.2501
+        ]
+      ]
+    },
+    {
+      "id": "metro-line-3",
+      "name": "Metro Line 3",
+      "mode": "metro",
+      "color": "#14b8a6",
+      "stationIds": [
+        "cuffe-parade",
+        "churchgate-metro",
+        "hutatma-chowk",
+        "csmt-metro",
+        "kalbadevi",
+        "girgaon-metro",
+        "grant-road-metro",
+        "mahalaxmi-metro",
+        "science-museum",
+        "acharya-atre-chowk",
+        "worli-metro",
+        "siddhivinayak",
+        "dadar-metro",
+        "shitaladevi",
+        "dharavi",
+        "bandra-colony",
+        "santacruz-metro",
+        "marol-naka",
+        "seepz"
+      ],
+      "coordinates": [
+        [
+          72.8109,
+          18.9105
+        ],
+        [
+          72.8266,
+          18.9329
+        ],
+        [
+          72.8347,
+          18.9314
+        ],
+        [
+          72.8353,
+          18.9399
+        ],
+        [
+          72.8295,
+          18.951
+        ],
+        [
+          72.8177,
+          18.9582
+        ],
+        [
+          72.8145,
+          18.9664
+        ],
+        [
+          72.821,
+          18.9795
+        ],
+        [
+          72.8264,
+          18.9902
+        ],
+        [
+          72.8193,
+          18.9995
+        ],
+        [
+          72.8158,
+          19.0095
+        ],
+        [
+          72.8307,
+          19.0153
+        ],
+        [
+          72.8445,
+          19.0186
+        ],
+        [
+          72.8383,
+          19.037
+        ],
+        [
+          72.8562,
+          19.0467
+        ],
+        [
+          72.8465,
+          19.062
+        ],
+        [
+          72.841,
+          19.079
+        ],
+        [
+          72.8821,
+          19.0956
+        ],
+        [
+          72.8736,
+          19.1258
+        ]
+      ]
+    },
+    {
+      "id": "metro-line-7",
+      "name": "Metro Line 7",
+      "mode": "metro",
+      "color": "#ef4444",
+      "stationIds": [
+        "gundavali",
+        "jogeshwari-east-metro",
+        "goregaon-east-metro",
+        "magathane",
+        "borivali-east-metro",
+        "dahisar-east"
+      ],
+      "coordinates": [
+        [
+          72.8546,
+          19.1249
+        ],
+        [
+          72.8548,
+          19.134
+        ],
+        [
+          72.8604,
+          19.1624
+        ],
+        [
+          72.8635,
+          19.193
+        ],
+        [
+          72.8615,
+          19.2291
+        ],
+        [
+          72.859,
+          19.2501
+        ]
+      ]
+    }
+  ],
+  "notes": {
+    "distanceMethod": "straight-line approximation",
+    "coordinatePrecision": "major places and transit stations are plotted approximately for planning use"
+  }
+}

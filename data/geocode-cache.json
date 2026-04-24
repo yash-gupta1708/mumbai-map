@@ -1,0 +1,1941 @@
+{
+  "145 Kalaghoda": {
+    "display_name": "Wockhardt Hospitals, South Mumbai, Motibai Street, Agripada, Tardeo, E Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400011, India",
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "query": "South Mumbai, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "1522 Andheri": {
+    "display_name": "Andheri Indra Darshan, Versova, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, India",
+    "lat": 19.1270807,
+    "lng": 72.82477,
+    "query": "1522 Andheri, Andheri / Versova, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "1BHK": {
+    "display_name": "Vashi, Vashi Station Road, Vashi, Navi Mumbai, Thane Subdistrict, Thane, Maharashtra, 400703, India",
+    "lat": 19.0632481,
+    "lng": 72.9987966,
+    "query": "Vashi, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "3 Wise Monkeys": {
+    "display_name": "Khar Road, Chitrakar Durandhar Road (2nd Road), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400052, India",
+    "lat": 19.0682411,
+    "lng": 72.8400412,
+    "query": "Khar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "3 stories": {
+    "display_name": "Juhu Ville Parle Bus Station, Bhakti Vendanta Swami Marg, Dhangar Wadi, Andheri West, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "query": "Ville Parle, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "7 Hills Juhu": {
+    "display_name": "Juhu, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1070215,
+    "lng": 72.8275275,
+    "query": "Juhu, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "A1 Samosa (opp. Gurukripa)": {
+    "display_name": "Sion, Sion Bandra Link Road, Sion East, G/N Ward, Mumbai Zone 2, Mumbai City District, Maharashtra, 400051, India",
+    "lat": 19.0465213,
+    "lng": 72.8632834,
+    "query": "Sion, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Aaswad": {
+    "display_name": "Aaswad, Hanuman Mandir Road, Andheri East, K/E Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400057, India",
+    "lat": 19.1038512,
+    "lng": 72.8518061,
+    "query": "Aaswad, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Aegyo": {
+    "display_name": null,
+    "lat": null,
+    "lng": null,
+    "query": null,
+    "source": "unresolved"
+  },
+  "Aer": {
+    "display_name": "Aer, Gandhi Nagar, Mariammar Nagar, Mahalakshmi, G/S Ward, Mumbai Zone 2, Mumbai City District, Maharashtra, 400018, India",
+    "lat": 18.9940904,
+    "lng": 72.8203077,
+    "query": "Aer, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Alfredo's": {
+    "display_name": "Alfredo's, Saint Joseph's Church Road, Juhu Market, Juhu, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1069056,
+    "lng": 72.826255,
+    "query": "Alfredo's, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "All saints": {
+    "display_name": "All Saints Church, 11, K S Tayyabji Road No 2, Malabar Hill, D Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400006, India",
+    "lat": 18.9558307,
+    "lng": 72.8034683,
+    "query": "All saints, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Amar Juice Centre": {
+    "display_name": "Juhu, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1070215,
+    "lng": 72.8275275,
+    "query": "Juhu, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Amazonia": {
+    "display_name": "Amazonia, Avenue 3, G Block, Bandra Kurla Complex, H/E Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400051, India",
+    "lat": 19.0593672,
+    "lng": 72.8650108,
+    "query": "Amazonia, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Amelia": {
+    "display_name": "Amelia, Mount Carmel Road, Ranwar Village Square, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0516738,
+    "lng": 72.8255833,
+    "query": "Amelia, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Americano": {
+    "display_name": "Wockhardt Hospitals, South Mumbai, Motibai Street, Agripada, Tardeo, E Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400011, India",
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "query": "South Mumbai, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Ammakai": {
+    "display_name": "Bandra, Gurunanak Marg (Turner Road), Lal Mati (Lal Mitti), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0549792,
+    "lng": 72.8402203,
+    "query": "Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Anand Vada pav": {
+    "display_name": "Juhu Ville Parle Bus Station, Bhakti Vendanta Swami Marg, Dhangar Wadi, Andheri West, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "query": "Ville Parle, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Anando Chocolate Milk": {
+    "display_name": null,
+    "lat": null,
+    "lng": null,
+    "query": null,
+    "source": "unresolved"
+  },
+  "Armani Cafe": {
+    "display_name": "Mumbai BKC, Bandra Kurla Complex Road, G Block, Bandra Kurla Complex, H/E Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400098, India",
+    "lat": 19.0677245,
+    "lng": 72.8648464,
+    "query": "BKC, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Aromas": {
+    "display_name": "Aromas, 1, Central Avenue, Hiranandani Gardens, Powai, S Ward, Mumbai Zone 6, Mumbai, Mumbai Suburban District, Maharashtra, 400076, India",
+    "lat": 19.116857,
+    "lng": 72.9098143,
+    "query": "Aromas, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Ashok Vada Pav": {
+    "display_name": "Ashok Vada Pav, N.M. Kale Marg, Dadar West, G/N Ward, Mumbai Zone 2, Mumbai City District, Maharashtra, 400028, India",
+    "lat": 19.0205197,
+    "lng": 72.8313766,
+    "query": "Ashok Vada Pav, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "B. Merwan & Co.": {
+    "display_name": "B Merwan & Co Bakers, Allibhai Premji Marg (Foras Road), Lamington Road Electronics Area, Gamdevi, D Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400004, India",
+    "lat": 18.9624602,
+    "lng": 72.8161901,
+    "query": "B. Merwan & Co., Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Babulnath Temple": {
+    "display_name": null,
+    "lat": null,
+    "lng": null,
+    "query": null,
+    "source": "unresolved"
+  },
+  "Backyard brew": {
+    "display_name": "The Backyard Brew, JOGGER STREET, Sunder Wadi, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400061, India",
+    "lat": 19.1410045,
+    "lng": 72.8128994,
+    "query": "Backyard brew, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Bad boy pizza": {
+    "display_name": "State Bank of India, Vrindavan Gurukul Haridwar Marg, Mora Village, Dadabhai Naoroji Nagar, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1213038,
+    "lng": 72.8258542,
+    "query": "Andheri / Versova, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Baglami": {
+    "display_name": "Mumbai BKC, Bandra Kurla Complex Road, G Block, Bandra Kurla Complex, H/E Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400098, India",
+    "lat": 19.0677245,
+    "lng": 72.8648464,
+    "query": "BKC, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Bahaana": {
+    "display_name": "Belapur Fort, CIDCO Guest House Road, Belapur West, Navi Mumbai, Thane Subdistrict, Thane, Maharashtra, 400706, India",
+    "lat": 19.0051696,
+    "lng": 73.0282853,
+    "query": "Belapur, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Banana leaf": {
+    "display_name": "Banana Leaf, 2, Balasaheb Sawant Road, Seven Bungalows, Versova, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400053, India",
+    "lat": 19.125049,
+    "lng": 72.8225121,
+    "query": "Banana leaf, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Bandra Born": {
+    "display_name": "Bandra Born, Chapel Road, Ranwar Village Square, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0505091,
+    "lng": 72.8270079,
+    "query": "Bandra Born, Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Bandra Fort (Castella de Aguada)": {
+    "display_name": "Bandra West, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, India",
+    "lat": 19.0583358,
+    "lng": 72.8302669,
+    "query": "Bandra West, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Bang bang noodles": {
+    "display_name": "State Bank of India, Vrindavan Gurukul Haridwar Marg, Mora Village, Dadabhai Naoroji Nagar, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1213038,
+    "lng": 72.8258542,
+    "query": "Andheri / Versova, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Banganga Tank": {
+    "display_name": "Banganga Tank, Malabar Hill, D Ward, Mumbai Zone 1, Mumbai, Mumbai City District, Maharashtra, India",
+    "lat": 18.9454907,
+    "lng": 72.7936429,
+    "query": "Banganga Tank, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Bar bank": {
+    "display_name": "State Bank of India, Vrindavan Gurukul Haridwar Marg, Mora Village, Dadabhai Naoroji Nagar, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1213038,
+    "lng": 72.8258542,
+    "query": "Andheri / Versova, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Barako": {
+    "display_name": "La' Braco, St Peter's Road, Lal Mati (Lal Mitti), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0551273,
+    "lng": 72.8308958,
+    "query": "Barako, Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Bare bombay": {
+    "display_name": "Wockhardt Hospitals, South Mumbai, Motibai Street, Agripada, Tardeo, E Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400011, India",
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "query": "South Mumbai, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Bastian beach club": {
+    "display_name": "Juhu Ville Parle Bus Station, Bhakti Vendanta Swami Marg, Dhangar Wadi, Andheri West, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "query": "Ville Parle, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Bawri": {
+    "display_name": "Mumbai BKC, Bandra Kurla Complex Road, G Block, Bandra Kurla Complex, H/E Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400098, India",
+    "lat": 19.0677245,
+    "lng": 72.8648464,
+    "query": "BKC, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Bay view cafe": {
+    "display_name": "Wockhardt Hospitals, South Mumbai, Motibai Street, Agripada, Tardeo, E Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400011, India",
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "query": "South Mumbai, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Bayleaf": {
+    "display_name": "Bayleaf Cafe, Saint Joseph's Church Road, Juhu Market, Juhu, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1063637,
+    "lng": 72.8262954,
+    "query": "Bayleaf, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Bayroute": {
+    "display_name": "Juhu Ville Parle Bus Station, Bhakti Vendanta Swami Marg, Dhangar Wadi, Andheri West, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "query": "Ville Parle, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Bella Crosta": {
+    "display_name": "Kharghar, Kharghar Station Road, Belpada Village, Navi Mumbai, Panvel Subdistrict, Raigad, Maharashtra, 410210, India",
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "query": "Kharghar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Benne": {
+    "display_name": "Benne, Bhakti Vedanta Swami Marg, Dhangar Wadi, Andheri West, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1162366,
+    "lng": 72.8321513,
+    "query": "Benne, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Benne Bliss Cafe": {
+    "display_name": "Kharghar, Kharghar Station Road, Belpada Village, Navi Mumbai, Panvel Subdistrict, Raigad, Maharashtra, 410210, India",
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "query": "Kharghar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Bikers Brewing Cafe": {
+    "display_name": "Kharghar, Kharghar Station Road, Belpada Village, Navi Mumbai, Panvel Subdistrict, Raigad, Maharashtra, 410210, India",
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "query": "Kharghar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Blabber all day": {
+    "display_name": "Juhu Ville Parle Bus Station, Bhakti Vendanta Swami Marg, Dhangar Wadi, Andheri West, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "query": "Ville Parle, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Blah": {
+    "display_name": "Mumbai BKC, Bandra Kurla Complex Road, G Block, Bandra Kurla Complex, H/E Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400098, India",
+    "lat": 19.0677245,
+    "lng": 72.8648464,
+    "query": "BKC, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Blondie": {
+    "display_name": "Bandra, Gurunanak Marg (Turner Road), Lal Mati (Lal Mitti), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0549792,
+    "lng": 72.8402203,
+    "query": "Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Blue Tokai": {
+    "display_name": "Blue Tokai, 3, Chikoowadi Road, R/C Ward, Mumbai Zone 4, Mumbai, Mumbai Suburban District, Maharashtra, 400092, India",
+    "lat": 19.2188387,
+    "lng": 72.8380629,
+    "query": "Blue Tokai, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Bombay Daak": {
+    "display_name": "Bombay Daak, Nityanand Street, Vaidya Nagar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0497302,
+    "lng": 72.8302232,
+    "query": "Bombay Daak, Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Bombay Sweet Shop (Fort)": {
+    "display_name": null,
+    "lat": null,
+    "lng": null,
+    "query": null,
+    "source": "unresolved"
+  },
+  "Bora Bora": {
+    "display_name": "Bora Bora, Juhu Tara Road, Ashok Nagar, Juhu, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400054, India",
+    "lat": 19.0979538,
+    "lng": 72.8271261,
+    "query": "Bora Bora, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Boujee": {
+    "display_name": "Bandra, Gurunanak Marg (Turner Road), Lal Mati (Lal Mitti), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0549792,
+    "lng": 72.8402203,
+    "query": "Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Bouncing Bunny": {
+    "display_name": "Kharghar, Kharghar Station Road, Belpada Village, Navi Mumbai, Panvel Subdistrict, Raigad, Maharashtra, 410210, India",
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "query": "Kharghar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Breach Candy": {
+    "display_name": "Breach Candy, Cumballa Hill, D Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400026, India",
+    "lat": 18.9714363,
+    "lng": 72.8051492,
+    "query": "Breach Candy, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Britannia & Co.": {
+    "display_name": "Britannia & Co. Restaurant, 11, Shiv Sagar Ram Gulam Marg, Ballard Estate, Fort, A Ward, Mumbai Zone 1, Mumbai, Mumbai City District, Maharashtra, 400038, India",
+    "lat": 18.9344727,
+    "lng": 72.8403579,
+    "query": "Britannia & Co., Ballard Estate / Fort, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "CSMVS": {
+    "display_name": "CSMVS Children\u2019s Museum, Shahid Bhagat Singh Marg, Kala Ghoda, Fort, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400039, India",
+    "lat": 18.9261312,
+    "lng": 72.8330463,
+    "query": "CSMVS, Kala Ghoda, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Cafe Central": {
+    "display_name": "Elementaria Bakery Cafe, Central Avenue, Hiranandani Gardens, Powai, S Ward, Mumbai Zone 6, Mumbai, Mumbai Suburban District, Maharashtra, 400076, India",
+    "lat": 19.1151114,
+    "lng": 72.9071199,
+    "query": "Cafe Central, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Cafe Colony": {
+    "display_name": "Cafe Colony Restaurant & Stores, Tilak Road, Matunga East, F/N Ward, Mumbai Zone 2, Mumbai City District, Maharashtra, 400014, India",
+    "lat": 19.0186376,
+    "lng": 72.8468361,
+    "query": "Cafe Colony, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Cafe Irani Chai": {
+    "display_name": "Nagori Irani Chai, Link Road, Adarsh Nagar, Oshiwara, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400053, India",
+    "lat": 19.1439765,
+    "lng": 72.8315222,
+    "query": "Cafe Irani Chai, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Cafe Madras": {
+    "display_name": "Cafe Madras, Bhau Daji Road, Matunga East, F/N Ward, Mumbai Zone 2, Mumbai City District, Maharashtra, 400019, India",
+    "lat": 19.0276726,
+    "lng": 72.8550473,
+    "query": "Cafe Madras, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Cafe Military": {
+    "display_name": "Cafe Military, Mupanna P Shetty Marg, Kala Ghoda, Fort, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400023, India",
+    "lat": 18.9307521,
+    "lng": 72.8320601,
+    "query": "Cafe Military, Fort, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Cafe Monza": {
+    "display_name": "Kharghar, Kharghar Station Road, Belpada Village, Navi Mumbai, Panvel Subdistrict, Raigad, Maharashtra, 410210, India",
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "query": "Kharghar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Candies": {
+    "display_name": "Candies, St. Andrews Road Extension, Adarsh Nagar, Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0609825,
+    "lng": 72.8268992,
+    "query": "Candies, Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Cantina": {
+    "display_name": "Mumbai BKC, Bandra Kurla Complex Road, G Block, Bandra Kurla Complex, H/E Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400098, India",
+    "lat": 19.0677245,
+    "lng": 72.8648464,
+    "query": "BKC, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Capital Social": {
+    "display_name": "Mumbai BKC, Bandra Kurla Complex Road, G Block, Bandra Kurla Complex, H/E Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400098, India",
+    "lat": 19.0677245,
+    "lng": 72.8648464,
+    "query": "BKC, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Chantilly": {
+    "display_name": "Chantilly The Caf\u00e9, Perry Road, Adarsh Nagar, Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0594569,
+    "lng": 72.8291237,
+    "query": "Chantilly, Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Chhatrapati Shivaji Maharaj Terminus (CSMT)": {
+    "display_name": "Chhatrapati Shivaji Maharaj Terminus, CSMT, Bori Bunder, Fort, A Ward, Mumbai Zone 1, Mumbai, Mumbai City District, Maharashtra, 400038, India",
+    "lat": 18.939856,
+    "lng": 72.8355191,
+    "query": "Chhatrapati Shivaji Maharaj Terminus (CSMT), Fort / CSMT, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Chilli's": {
+    "display_name": "China Chilli, Main Street, Hiranandani Gardens, Powai, S Ward, Mumbai Zone 6, Mumbai, Mumbai Suburban District, Maharashtra, 400076, India",
+    "lat": 19.1193544,
+    "lng": 72.9114127,
+    "query": "Chilli's, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Chor Bazaar": {
+    "display_name": "Chor Bazaar, Bhuleshwar, C Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400003, India",
+    "lat": 18.9593519,
+    "lng": 72.829914,
+    "query": "Chor Bazaar Mumbai Maharashtra India",
+    "source": "geocoded-nominatim"
+  },
+  "Colaba Causeway": {
+    "display_name": "Nanabhai Moos Marg (Upper Colaba Road), Machimar Nagar, Colaba, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400039, India",
+    "lat": 18.9176506,
+    "lng": 72.8277167,
+    "query": "Colaba Causeway, Colaba, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Colaba social": {
+    "display_name": "Colaba SOCIAL, 24, B.K. Boman Behram Road, Apollo Bandar, Koli Nagar, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400001, India",
+    "lat": 18.9217405,
+    "lng": 72.8323576,
+    "query": "Colaba social, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Communion Cafe": {
+    "display_name": "Belapur Fort, CIDCO Guest House Road, Belapur West, Navi Mumbai, Thane Subdistrict, Thane, Maharashtra, 400706, India",
+    "lat": 19.0051696,
+    "lng": 73.0282853,
+    "query": "Belapur, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Copetto": {
+    "display_name": "Bandra, Gurunanak Marg (Turner Road), Lal Mati (Lal Mitti), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0549792,
+    "lng": 72.8402203,
+    "query": "Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Copper Chimney": {
+    "display_name": "Copper Chimney, Link Road, Malad West, P/N Ward, Mumbai Zone 4, Mumbai, Mumbai Suburban District, Maharashtra, 400064, India",
+    "lat": 19.1851499,
+    "lng": 72.8336224,
+    "query": "Copper Chimney, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Cordeliars cafe": {
+    "display_name": "Bandra, Gurunanak Marg (Turner Road), Lal Mati (Lal Mitti), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0549792,
+    "lng": 72.8402203,
+    "query": "Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Courtyard Cafe": {
+    "display_name": "Kharghar, Kharghar Station Road, Belpada Village, Navi Mumbai, Panvel Subdistrict, Raigad, Maharashtra, 410210, India",
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "query": "Kharghar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Crawford Market": {
+    "display_name": "Crawford Market, Lokmanya Tilak Road, Masjid Bunder, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400002, India",
+    "lat": 18.9473586,
+    "lng": 72.8337336,
+    "query": "Crawford Market, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Dakshinayan Village": {
+    "display_name": "Gandhi Hospital - Navi Mumbai, Swatantyaveer Sawarkar Marg, Airoli Sector 5, Airoli, Navi Mumbai, Thane Subdistrict, Thane, Maharashtra, 400022, India",
+    "lat": 19.1511011,
+    "lng": 72.9995356,
+    "query": "Navi Mumbai, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Darjeeling Lepcha momo": {
+    "display_name": "State Bank of India, Vrindavan Gurukul Haridwar Marg, Mora Village, Dadabhai Naoroji Nagar, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1213038,
+    "lng": 72.8258542,
+    "query": "Andheri / Versova, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Delhi se": {
+    "display_name": "State Bank of India, Vrindavan Gurukul Haridwar Marg, Mora Village, Dadabhai Naoroji Nagar, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1213038,
+    "lng": 72.8258542,
+    "query": "Andheri / Versova, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Demy": {
+    "display_name": "Demy Bar + Kitchen, Senapati Bapat Marg, Lower Parel, G/S Ward, Mumbai Zone 2, Mumbai City District, Maharashtra, 400013, India",
+    "lat": 19.0036412,
+    "lng": 72.8278712,
+    "query": "Demy, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Dessert Therapy": {
+    "display_name": "Dessert Therapy, Juhu Tara Road, Ashok Nagar, Juhu, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400054, India",
+    "lat": 19.0992348,
+    "lng": 72.8277598,
+    "query": "Dessert Therapy, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Dhoom Dhaam": {
+    "display_name": "Kharghar, Kharghar Station Road, Belpada Village, Navi Mumbai, Panvel Subdistrict, Raigad, Maharashtra, 410210, India",
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "query": "Kharghar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Dinshaw's Xpress Cafe": {
+    "display_name": "Pair A Dice Boardgames Cafe, 53, Bhau Tatoba Toraskar Marg, Adarsh Nagar, Oshiwara, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400102, India",
+    "lat": 19.1482697,
+    "lng": 72.8316484,
+    "query": "Oshiwara / Andheri West, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Dollalay": {
+    "display_name": "State Bank of India, Vrindavan Gurukul Haridwar Marg, Mora Village, Dadabhai Naoroji Nagar, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1213038,
+    "lng": 72.8258542,
+    "query": "Andheri / Versova, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Donna Sky Lounge": {
+    "display_name": "Turbhe, Turbhe Station Road, Turbhe, Navi Mumbai, Thane Subdistrict, Thane, Maharashtra, 400703, India",
+    "lat": 19.0761648,
+    "lng": 73.0176615,
+    "query": "Turbhe, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Doolally Taproom": {
+    "display_name": "Doolally Taproom, August Kranti Marg, Cumballa Hill, D Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400036, India",
+    "lat": 18.9640974,
+    "lng": 72.8077824,
+    "query": "Doolally Taproom, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Dough and Joe": {
+    "display_name": "Bandra, Gurunanak Marg (Turner Road), Lal Mati (Lal Mitti), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0549792,
+    "lng": 72.8402203,
+    "query": "Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Dr. Bhau Daji Lad Museum": {
+    "display_name": "Dr. Bhau Daji Lad Museum, Dr Baba Saheb Ambedkar Marg (Victoria Garden Road), Byculla East, E Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400027, India",
+    "lat": 18.9791016,
+    "lng": 72.8347935,
+    "query": "Dr. Bhau Daji Lad Museum, Byculla, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Drnk": {
+    "display_name": "Bandra, Gurunanak Marg (Turner Road), Lal Mati (Lal Mitti), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0549792,
+    "lng": 72.8402203,
+    "query": "Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Earth Soul Cafe": {
+    "display_name": "Belapur Fort, CIDCO Guest House Road, Belapur West, Navi Mumbai, Thane Subdistrict, Thane, Maharashtra, 400706, India",
+    "lat": 19.0051696,
+    "lng": 73.0282853,
+    "query": "Belapur, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Earth cafe": {
+    "display_name": "Earth Cafe, 40, RK Patkar Marg, Pali Village, Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0590914,
+    "lng": 72.8339725,
+    "query": "Earth cafe, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "El Tacos": {
+    "display_name": "Kharghar, Kharghar Station Road, Belpada Village, Navi Mumbai, Panvel Subdistrict, Raigad, Maharashtra, 410210, India",
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "query": "Kharghar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Elephanta Caves": {
+    "display_name": null,
+    "lat": null,
+    "lng": null,
+    "query": null,
+    "source": "unresolved"
+  },
+  "Episode 1": {
+    "display_name": null,
+    "lat": null,
+    "lng": null,
+    "query": null,
+    "source": "unresolved"
+  },
+  "Estella": {
+    "display_name": "Juhu Ville Parle Bus Station, Bhakti Vendanta Swami Marg, Dhangar Wadi, Andheri West, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "query": "Ville Parle, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Ettarra": {
+    "display_name": "Ettarra, 36, Chapel Road, Ranwar Village Square, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0530559,
+    "lng": 72.8289745,
+    "query": "Ettarra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Eve": {
+    "display_name": "Eve Cafe, 307, Powai Plaza, Central Avenue, Hiranandani Gardens, Powai, S Ward, Mumbai Zone 6, Mumbai, Mumbai Suburban District, Maharashtra, 400076, India",
+    "lat": 19.1235827,
+    "lng": 72.9130941,
+    "query": "Eve, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "FOO": {
+    "display_name": "Foo, Veer Nariman Road, Churchgate, Fort, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400023, India",
+    "lat": 18.9335144,
+    "lng": 72.8258143,
+    "query": "FOO, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Facing east": {
+    "display_name": "Facing East, Comrade Shamrao Parulekar Marg, Juhu Market, Juhu, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1101036,
+    "lng": 72.8273819,
+    "query": "Facing east, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Farmers cafe": {
+    "display_name": "Farmers Cafe, 14th Road, Linking Road Shopping area, Khar, Bandra West, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0669962,
+    "lng": 72.8328138,
+    "query": "Farmers cafe, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Fresh Catch": {
+    "display_name": null,
+    "lat": null,
+    "lng": null,
+    "query": null,
+    "source": "unresolved"
+  },
+  "Gajalee": {
+    "display_name": null,
+    "lat": null,
+    "lng": null,
+    "query": null,
+    "source": "unresolved"
+  },
+  "Gateway of India": {
+    "display_name": "Gateway of India, Apollo Bandar, Fort, A Ward, Mumbai Zone 1, Mumbai, Mumbai City District, Maharashtra, 400039, India",
+    "lat": 18.9219661,
+    "lng": 72.8345657,
+    "query": "Gateway of India, Colaba, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Gaylords": {
+    "display_name": "Wockhardt Hospitals, South Mumbai, Motibai Street, Agripada, Tardeo, E Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400011, India",
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "query": "South Mumbai, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Ghetto": {
+    "display_name": "The Ghetto, Warden Road (Bhula Bhai Desai Marg), Haji Ali, Cumballa Hill, D Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400026, India",
+    "lat": 18.9764025,
+    "lng": 72.8072507,
+    "query": "Ghetto, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Global Vipassana Pagoda": {
+    "display_name": "Gorai, Gorai Jetty Road, Juipada, Gorai, R/C Ward, Mumbai Zone 4, Gorai, Mumbai Suburban District, Maharashtra, 900092, India",
+    "lat": 19.2364095,
+    "lng": 72.8187174,
+    "query": "Gorai, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Glocal": {
+    "display_name": "Wockhardt Hospitals, South Mumbai, Motibai Street, Agripada, Tardeo, E Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400011, India",
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "query": "South Mumbai, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Got tea": {
+    "display_name": "Bandra, Gurunanak Marg (Turner Road), Lal Mati (Lal Mitti), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0549792,
+    "lng": 72.8402203,
+    "query": "Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Gracias Granny": {
+    "display_name": "Gracias Granny, 1st Gaothan Road, Chembur Gaothan, Chembur, M/W Ward, Mumbai Zone 5, Mumbai, Mumbai Suburban District, Maharashtra, 400089, India",
+    "lat": 19.0572879,
+    "lng": 72.8979892,
+    "query": "Gracias Granny, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Gustoso": {
+    "display_name": "Gustoso, 109, August Kranti Marg, Cumballa Hill, D Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400036, India",
+    "lat": 18.9640179,
+    "lng": 72.8079079,
+    "query": "Gustoso, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Haji Ali Dargah": {
+    "display_name": "Haji Ali Dargah, 23, Haji Ali Causeway, Mahalakshmi, G/S Ward, Mumbai Zone 2, Mumbai, Mumbai City District, Maharashtra, 400027, India",
+    "lat": 18.9828229,
+    "lng": 72.8089926,
+    "query": "Haji Ali Dargah, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Harajuku Tokyo Cafe": {
+    "display_name": "Mumbai BKC, Bandra Kurla Complex Road, G Block, Bandra Kurla Complex, H/E Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400098, India",
+    "lat": 19.0677245,
+    "lng": 72.8648464,
+    "query": "BKC, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "House of Doh": {
+    "display_name": "State Bank of India, Vrindavan Gurukul Haridwar Marg, Mora Village, Dadabhai Naoroji Nagar, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1213038,
+    "lng": 72.8258542,
+    "query": "Andheri / Versova, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "House of Lords": {
+    "display_name": "Vashi, Vashi Station Road, Vashi, Navi Mumbai, Thane Subdistrict, Thane, Maharashtra, 400703, India",
+    "lat": 19.0632481,
+    "lng": 72.9987966,
+    "query": "Vashi, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "House of Mandarin": {
+    "display_name": "House of Mandarin, Hill Road, Chimbai Village, Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0549394,
+    "lng": 72.8266649,
+    "query": "House of Mandarin, Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "ISKCON Juhu": {
+    "display_name": "ISKCON, Juhu, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, India",
+    "lat": 19.1129458,
+    "lng": 72.8269424,
+    "query": "ISKCON Juhu, Juhu, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Indu Ice Cream": {
+    "display_name": "Bandra, Gurunanak Marg (Turner Road), Lal Mati (Lal Mitti), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0549792,
+    "lng": 72.8402203,
+    "query": "Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Inferno": {
+    "display_name": "Wockhardt Hospitals, South Mumbai, Motibai Street, Agripada, Tardeo, E Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400011, India",
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "query": "South Mumbai, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Ishaara": {
+    "display_name": "Wockhardt Hospitals, South Mumbai, Motibai Street, Agripada, Tardeo, E Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400011, India",
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "query": "South Mumbai, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Jai Jawan": {
+    "display_name": "Jai Jawan, PD Hinduja Road (Khar Pali Road), Linking Road Shopping area, Khar, Bandra West, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400052, India",
+    "lat": 19.0680214,
+    "lng": 72.8323561,
+    "query": "Jai Jawan, Bandra West / Linking Road, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Jessihas": {
+    "display_name": "State Bank of India, Vrindavan Gurukul Haridwar Marg, Mora Village, Dadabhai Naoroji Nagar, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1213038,
+    "lng": 72.8258542,
+    "query": "Andheri / Versova, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Jimis Burger": {
+    "display_name": "Jimis Burger, Makwana Rd, Chimatpada, Saki Naka, K/E Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400072, India",
+    "lat": 19.1090877,
+    "lng": 72.8811968,
+    "query": "Jimis Burger, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Jimmy Boy (Mahim listing)": {
+    "display_name": null,
+    "lat": null,
+    "lng": null,
+    "query": null,
+    "source": "unresolved"
+  },
+  "Joey's pizza": {
+    "display_name": "Joey's Pizza, Shop 1 samruddhi commercial complex, plot 1, Chincholi Bunder Road, Bangur Nagar, P/S Ward, Mumbai Zone 4, Mumbai, Mumbai Suburban District, Maharashtra, 400064, India",
+    "lat": 19.1783145,
+    "lng": 72.8347526,
+    "query": "Joey's pizza, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Journal": {
+    "display_name": "Free Press Journal Road, Nariman Point, Colaba, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400021, India",
+    "lat": 18.9253618,
+    "lng": 72.825701,
+    "query": "Journal, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Juhu Beach": {
+    "display_name": "Juhu Beach, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, India",
+    "lat": 19.1026521,
+    "lng": 72.8246792,
+    "query": "Juhu Beach Mumbai Maharashtra India",
+    "source": "geocoded-nominatim"
+  },
+  "Juhu Beach Kayaking": {
+    "display_name": "Juhu Beach, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, India",
+    "lat": 19.1026521,
+    "lng": 72.8246792,
+    "query": "Juhu Beach Mumbai Maharashtra India",
+    "source": "geocoded-nominatim"
+  },
+  "K. Rustoms & Co. Ice Cream Parlour": {
+    "display_name": "K. Rustom & Co. Ice Cream Parlour, 86 Stadium House, Veer Nariman Road, Churchgate, Fort, A Ward, Mumbai Zone 1, Mumbai, Mumbai City District, Maharashtra, 400020, India",
+    "lat": 18.9331765,
+    "lng": 72.8249893,
+    "query": "K. Rustom Ice Cream Mumbai Maharashtra India",
+    "source": "geocoded-nominatim"
+  },
+  "Kabra Prarthana": {
+    "display_name": "Kaifi Azmi Park, Andheri West, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400049, India",
+    "lat": 19.1120539,
+    "lng": 72.8309895,
+    "query": "Kaifi Azmi Park Juhu Mumbai India",
+    "source": "geocoded-nearby-landmark"
+  },
+  "Kaffe Nostalgic": {
+    "display_name": "Vashi, Vashi Station Road, Vashi, Navi Mumbai, Thane Subdistrict, Thane, Maharashtra, 400703, India",
+    "lat": 19.0632481,
+    "lng": 72.9987966,
+    "query": "Vashi, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Kala Ghoda": {
+    "display_name": "Kala Ghoda, Fort, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400032, India",
+    "lat": 18.9284581,
+    "lng": 72.8325994,
+    "query": "Kala Ghoda Mumbai Maharashtra India",
+    "source": "geocoded-nominatim"
+  },
+  "Kala ghoda cafe": {
+    "display_name": "Kala Ghoda Cafe, 10, Rope Walk Street, Kala Ghoda, Fort, A Ward, Mumbai Zone 1, Mumbai, Mumbai City District, Maharashtra, 400001, India",
+    "lat": 18.928482,
+    "lng": 72.8323116,
+    "query": "Kala ghoda cafe, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Kallol Cafe": {
+    "display_name": "Kharghar, Kharghar Station Road, Belpada Village, Navi Mumbai, Panvel Subdistrict, Raigad, Maharashtra, 410210, India",
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "query": "Kharghar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Kanheri Caves": {
+    "display_name": "Kanheri Caves Road, Mallapada, Borivali East, R/C Ward, Mumbai Zone 4, Mumbai Suburban District, Maharashtra, 400066, India",
+    "lat": 19.223126,
+    "lng": 72.8712773,
+    "query": "Kanheri Caves Mumbai Maharashtra India",
+    "source": "geocoded-nominatim"
+  },
+  "Kefi Eatery": {
+    "display_name": "State Bank of India, Vrindavan Gurukul Haridwar Marg, Mora Village, Dadabhai Naoroji Nagar, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1213038,
+    "lng": 72.8258542,
+    "query": "Andheri / Versova, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Kepchaki Momo": {
+    "display_name": "Bandra, Gurunanak Marg (Turner Road), Lal Mati (Lal Mitti), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0549792,
+    "lng": 72.8402203,
+    "query": "Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Khaane Khaas": {
+    "display_name": null,
+    "lat": null,
+    "lng": null,
+    "query": null,
+    "source": "unresolved"
+  },
+  "Khao Man Gai by Seefah": {
+    "display_name": "Bandra West, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, India",
+    "lat": 19.0583358,
+    "lng": 72.8302669,
+    "query": "Bandra West, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Khotachiwadi": {
+    "display_name": null,
+    "lat": null,
+    "lng": null,
+    "query": null,
+    "source": "unresolved"
+  },
+  "Koa": {
+    "display_name": "Juhu Ville Parle Bus Station, Bhakti Vendanta Swami Marg, Dhangar Wadi, Andheri West, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "query": "Ville Parle, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Kuuraku": {
+    "display_name": "Bandra, Gurunanak Marg (Turner Road), Lal Mati (Lal Mitti), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0549792,
+    "lng": 72.8402203,
+    "query": "Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Kyani & Co.": {
+    "display_name": null,
+    "lat": null,
+    "lng": null,
+    "query": null,
+    "source": "unresolved"
+  },
+  "La Farine": {
+    "display_name": "Kharghar, Kharghar Station Road, Belpada Village, Navi Mumbai, Panvel Subdistrict, Raigad, Maharashtra, 410210, India",
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "query": "Kharghar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "La Panthera": {
+    "display_name": "Mumbai BKC, Bandra Kurla Complex Road, G Block, Bandra Kurla Complex, H/E Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400098, India",
+    "lat": 19.0677245,
+    "lng": 72.8648464,
+    "query": "BKC, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Late checkout": {
+    "display_name": "Wockhardt Hospitals, South Mumbai, Motibai Street, Agripada, Tardeo, E Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400011, India",
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "query": "South Mumbai, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Lil gamby's": {
+    "display_name": "Khar Road, Chitrakar Durandhar Road (2nd Road), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400052, India",
+    "lat": 19.0682411,
+    "lng": 72.8400412,
+    "query": "Khar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Luna et sol": {
+    "display_name": "Wockhardt Hospitals, South Mumbai, Motibai Street, Agripada, Tardeo, E Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400011, India",
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "query": "South Mumbai, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Luuma house": {
+    "display_name": "Juhu Ville Parle Bus Station, Bhakti Vendanta Swami Marg, Dhangar Wadi, Andheri West, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "query": "Ville Parle, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Lyla": {
+    "display_name": "Mumbai BKC, Bandra Kurla Complex Road, G Block, Bandra Kurla Complex, H/E Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400098, India",
+    "lat": 19.0677245,
+    "lng": 72.8648464,
+    "query": "BKC, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Mag St Cafe": {
+    "display_name": "Bandra, Gurunanak Marg (Turner Road), Lal Mati (Lal Mitti), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0549792,
+    "lng": 72.8402203,
+    "query": "Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Magnolia Bakery": {
+    "display_name": "Magnolia Bakery, Dr. BR Ambedkar Road, Adarsh Nagar, Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0611687,
+    "lng": 72.8296513,
+    "query": "Magnolia Bakery, Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Mahalaxmi Temple": {
+    "display_name": "Mahalaxmi Mandir, Mahalakshmi Temple Lane, Haji Ali, Cumballa Hill, D Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400026, India",
+    "lat": 18.9773651,
+    "lng": 72.8064639,
+    "query": "Mahalakshmi Mandir Mumbai India",
+    "source": "geocoded-nominatim"
+  },
+  "Maharaja Bhog": {
+    "display_name": null,
+    "lat": null,
+    "lng": null,
+    "query": null,
+    "source": "unresolved"
+  },
+  "Maharaja Dhaba": {
+    "display_name": "UXO-INDIA, Vijay Marg - Matheran Road, New Panvel, Navi Mumbai, Panvel Subdistrict, Raigad, Maharashtra, 410206, India",
+    "lat": 18.9904678,
+    "lng": 73.1279357,
+    "query": "New Panvel / Navi Mumbai, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Mahim Dargah": {
+    "display_name": "Mahim, G/N Ward, Mumbai Zone 2, Mumbai City District, Maharashtra, 400016, India",
+    "lat": 19.0423145,
+    "lng": 72.8398344,
+    "query": "Mahim, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Marine Drive": {
+    "display_name": "Marine Drive, Nariman Point, Fort, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400021, India",
+    "lat": 18.9304214,
+    "lng": 72.822244,
+    "query": "Marine Drive, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Masala Library": {
+    "display_name": "Mumbai BKC, Bandra Kurla Complex Road, G Block, Bandra Kurla Complex, H/E Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400098, India",
+    "lat": 19.0677245,
+    "lng": 72.8648464,
+    "query": "BKC, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Mercii": {
+    "display_name": "Khar Road, Chitrakar Durandhar Road (2nd Road), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400052, India",
+    "lat": 19.0682411,
+    "lng": 72.8400412,
+    "query": "Khar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Mezcalita": {
+    "display_name": "Mezcalita, Veer Nariman Road, Churchgate, Fort, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400023, India",
+    "lat": 18.9335018,
+    "lng": 72.8259987,
+    "query": "Mezcalita, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Mia Kebab (Miya Kebabs)": {
+    "display_name": "Air India Apartments, Nargis Dutt Road, Pali Hill, Khar, Bandra West, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400052, India",
+    "lat": 19.0687787,
+    "lng": 72.8261815,
+    "query": "Bandra West / Pali Village, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Mirai": {
+    "display_name": "Bandra, Gurunanak Marg (Turner Road), Lal Mati (Lal Mitti), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0549792,
+    "lng": 72.8402203,
+    "query": "Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Mitron": {
+    "display_name": "Juinagar, Juinagar Station Road, Sanpada, Navi Mumbai, Thane Subdistrict, Thane, Maharashtra, 400706, India",
+    "lat": 19.0559456,
+    "lng": 73.0182495,
+    "query": "Juinagar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Miyo": {
+    "display_name": "Bandra, Gurunanak Marg (Turner Road), Lal Mati (Lal Mitti), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0549792,
+    "lng": 72.8402203,
+    "query": "Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Mizu": {
+    "display_name": "Khar Road, Chitrakar Durandhar Road (2nd Road), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400052, India",
+    "lat": 19.0682411,
+    "lng": 72.8400412,
+    "query": "Khar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Mokai": {
+    "display_name": "Mokai, Chapel Road, Ranwar Village Square, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.052411,
+    "lng": 72.8284969,
+    "query": "Mokai, Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Monkey Bar": {
+    "display_name": "State Bank of India, 533, Linking Road, Linking Road Shopping area, Khar, Bandra West, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400052, India",
+    "lat": 19.065927,
+    "lng": 72.8343804,
+    "query": "Bandra West / Linking Road, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Mount Mary Basilica": {
+    "display_name": "Bandra West, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, India",
+    "lat": 19.0583358,
+    "lng": 72.8302669,
+    "query": "Bandra West, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Mountain Goat": {
+    "display_name": "Mountain Goat, D. P. Marg, Mount Mary, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.047414,
+    "lng": 72.8250525,
+    "query": "Mountain Goat, Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Moyoumee": {
+    "display_name": "Belapur Fort, CIDCO Guest House Road, Belapur West, Navi Mumbai, Thane Subdistrict, Thane, Maharashtra, 400706, India",
+    "lat": 19.0051696,
+    "lng": 73.0282853,
+    "query": "Belapur, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Mr misu": {
+    "display_name": "Mr MISU, Waroda Road, Ranwar Village Square, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0539473,
+    "lng": 72.8288822,
+    "query": "Mr misu, Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Mumbadevi Temple": {
+    "display_name": "Shree Mumbadevi Temple, Sheikh Memon Street, Navi Wadi, Bhuleshwar, C Ward, Mumbai Zone 1, Mumbai, Mumbai City District, Maharashtra, 400002, India",
+    "lat": 18.9519817,
+    "lng": 72.8307259,
+    "query": "Mumbadevi Temple, Bhuleshwar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "My oh my": {
+    "display_name": "Oh My Dog, Ground Floor, Clanfield Society, Balasaheb Devras Road, Shastri Nagar, Jogeshwari West, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400053, India",
+    "lat": 19.1411702,
+    "lng": 72.827342,
+    "query": "My oh my, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Nandan coffee": {
+    "display_name": "Nandan Coffee, Homi Modi Street, Kala Ghoda, Fort, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400032, India",
+    "lat": 18.9317064,
+    "lng": 72.8319248,
+    "query": "Nandan coffee, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Naturals Ice Cream (Original Store)": {
+    "display_name": "Juhu, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1070215,
+    "lng": 72.8275275,
+    "query": "Juhu, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "New York Ice Cream Parlour": {
+    "display_name": null,
+    "lat": null,
+    "lng": null,
+    "query": null,
+    "source": "unresolved"
+  },
+  "Nines": {
+    "display_name": "The Nines, Devle Marg, Andheri West, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1161914,
+    "lng": 72.827983,
+    "query": "Nines, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Nom Nom": {
+    "display_name": "Nom Nom, Balasaheb Sawant Road, Seven Bungalows, Versova, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400061, India",
+    "lat": 19.1252302,
+    "lng": 72.8223454,
+    "query": "Nom Nom, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Nusara": {
+    "display_name": "Juhu Ville Parle Bus Station, Bhakti Vendanta Swami Marg, Dhangar Wadi, Andheri West, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "query": "Ville Parle, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Oh Dough": {
+    "display_name": "Kala Ghoda, Dr Baba Saheb Ambedkar Marg (Victoria Garden Road), Byculla East, E Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400027, India",
+    "lat": 18.9787476,
+    "lng": 72.8352916,
+    "query": "Kala Ghoda, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Oh so silly": {
+    "display_name": "Khar Road, Chitrakar Durandhar Road (2nd Road), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400052, India",
+    "lat": 19.0682411,
+    "lng": 72.8400412,
+    "query": "Khar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Old street bar and cafe": {
+    "display_name": "Bandra, Gurunanak Marg (Turner Road), Lal Mati (Lal Mitti), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0549792,
+    "lng": 72.8402203,
+    "query": "Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Olympia Coffee House": {
+    "display_name": "Olympia Coffee House, Shahid Bhagat Singh Marg, Kala Ghoda, Fort, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400039, India",
+    "lat": 18.9226052,
+    "lng": 72.8312806,
+    "query": "Olympia Coffee House, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "One8 Commune": {
+    "display_name": "Juhu Ville Parle Bus Station, Bhakti Vendanta Swami Marg, Dhangar Wadi, Andheri West, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "query": "Ville Parle, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Out of the blue": {
+    "display_name": "Out of the Blue, Khau Galli, Union Park, Khar, Bandra West, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400052, India",
+    "lat": 19.0718264,
+    "lng": 72.825446,
+    "query": "Out of the blue, Khar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "PA PA YA": {
+    "display_name": "Mumbai BKC, Bandra Kurla Complex Road, G Block, Bandra Kurla Complex, H/E Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400098, India",
+    "lat": 19.0677245,
+    "lng": 72.8648464,
+    "query": "BKC, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Paash": {
+    "display_name": "Bandra, Gurunanak Marg (Turner Road), Lal Mati (Lal Mitti), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0549792,
+    "lng": 72.8402203,
+    "query": "Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Pali Village cafe": {
+    "display_name": "Bandra, Gurunanak Marg (Turner Road), Lal Mati (Lal Mitti), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0549792,
+    "lng": 72.8402203,
+    "query": "Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Panache": {
+    "display_name": "Tricity - Panache, Banubai Ganpat Tandel Marg, Sector-38, Seawoods West, Navi Mumbai, Thane Subdistrict, Thane, Maharashtra, 400706, India",
+    "lat": 19.0175385,
+    "lng": 73.0133614,
+    "query": "Panache, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Papa Pancho Da Dhaba": {
+    "display_name": "Papa Pancho Da Dhaba, St. John Street, Adarsh Nagar, Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0616567,
+    "lng": 72.8291663,
+    "query": "Papa Pancho Da Dhaba, Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Pass The Salt": {
+    "display_name": "Gateway of India, Apollo Bandar, Koli Nagar, A Ward, Mumbai Zone 1, Mumbai, Mumbai City District, Maharashtra, 400039, India",
+    "lat": 18.9219661,
+    "lng": 72.8345657,
+    "query": "Fort, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Pause": {
+    "display_name": "Pause, Pali Mala Road, Malla, Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0631232,
+    "lng": 72.8249195,
+    "query": "Pause, Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Persian Darbar": {
+    "display_name": "Persian Darbar, Mathuradas Vasanji Road (Andheri Kurla Road), Chimatpada, Saki Naka, K/E Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400072, India",
+    "lat": 19.1076768,
+    "lng": 72.8833929,
+    "query": "Persian Darbar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Pings cafe orient": {
+    "display_name": "Wockhardt Hospitals, South Mumbai, Motibai Street, Agripada, Tardeo, E Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400011, India",
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "query": "South Mumbai, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Pizza by the bay": {
+    "display_name": "Pizza By The Bay, 143 Soona Mahal, Veer Nariman Road, Churchgate, Fort, A Ward, Mumbai Zone 1, Mumbai, Mumbai City District, Maharashtra, 400020, India",
+    "lat": 18.9332945,
+    "lng": 72.8238813,
+    "query": "Pizza by the bay, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Pizza express": {
+    "display_name": "State Bank of India, Vrindavan Gurukul Haridwar Marg, Mora Village, Dadabhai Naoroji Nagar, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1213038,
+    "lng": 72.8258542,
+    "query": "Andheri / Versova, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Pleo": {
+    "display_name": "Mumbai BKC, Bandra Kurla Complex Road, G Block, Bandra Kurla Complex, H/E Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400098, India",
+    "lat": 19.0677245,
+    "lng": 72.8648464,
+    "query": "BKC, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Pomodoro": {
+    "display_name": "Pomodoro, Padmashree Mohammed Rafi Marg (16th Road), Pali Village, Khar, Bandra West, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0644091,
+    "lng": 72.8310334,
+    "query": "Pomodoro, Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Pop Tates": {
+    "display_name": "Belapur Fort, CIDCO Guest House Road, Belapur West, Navi Mumbai, Thane Subdistrict, Thane, Maharashtra, 400706, India",
+    "lat": 19.0051696,
+    "lng": 73.0282853,
+    "query": "Belapur, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Positano": {
+    "display_name": "Bandra, Gurunanak Marg (Turner Road), Lal Mati (Lal Mitti), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0549792,
+    "lng": 72.8402203,
+    "query": "Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Pranaam Fine Dining": {
+    "display_name": "Kharghar, Kharghar Station Road, Belpada Village, Navi Mumbai, Panvel Subdistrict, Raigad, Maharashtra, 410210, India",
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "query": "Kharghar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Prithvi Cafe": {
+    "display_name": "Prithvi Cafe, 20, Saint Joseph's Church Road, Juhu Market, Juhu, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400049, India",
+    "lat": 19.1062054,
+    "lng": 72.825633,
+    "query": "Prithvi Cafe, Juhu, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Prontos": {
+    "display_name": "Kharghar, Kharghar Station Road, Belpada Village, Navi Mumbai, Panvel Subdistrict, Raigad, Maharashtra, 410210, India",
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "query": "Kharghar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Public Beer Hall & Snack Bar": {
+    "display_name": "Versova, Jai Prakash Road, Seven Bungalows, Versova, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400061, India",
+    "lat": 19.1302521,
+    "lng": 72.8213775,
+    "query": "Versova, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Punjab Grill": {
+    "display_name": "Punjab Grill, Kaikhushru Dubash Marg, Kala Ghoda, Fort, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400001, India",
+    "lat": 18.9279453,
+    "lng": 72.8321691,
+    "query": "Punjab Grill, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Punjab da chullah": {
+    "display_name": "Juhu Ville Parle Bus Station, Bhakti Vendanta Swami Marg, Dhangar Wadi, Andheri West, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "query": "Ville Parle, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Que sera sera": {
+    "display_name": "State Bank of India, Vrindavan Gurukul Haridwar Marg, Mora Village, Dadabhai Naoroji Nagar, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1213038,
+    "lng": 72.8258542,
+    "query": "Andheri / Versova, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Quick Break": {
+    "display_name": "Kharghar, Kharghar Station Road, Belpada Village, Navi Mumbai, Panvel Subdistrict, Raigad, Maharashtra, 410210, India",
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "query": "Kharghar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Rabata kuuraku": {
+    "display_name": "Wockhardt Hospitals, South Mumbai, Motibai Street, Agripada, Tardeo, E Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400011, India",
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "query": "South Mumbai, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Ranwar Village": {
+    "display_name": "Union Bank of India, Saint Sebastian Road, Ranwar Village Square, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0513608,
+    "lng": 72.8250811,
+    "query": "Ranwar Village, Bandra West, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Raspberry Rhinoceros": {
+    "display_name": "Juhu Ville Parle Bus Station, Bhakti Vendanta Swami Marg, Dhangar Wadi, Andheri West, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "query": "Ville Parle, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Red box cafe": {
+    "display_name": "Red Box, Krantiveer Lakhuji Salve Marg, Kondivita Village, MIDC, K/E Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400096, India",
+    "lat": 19.1186874,
+    "lng": 72.87033,
+    "query": "Red box cafe, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Rike": {
+    "display_name": "State Bank of India, Vrindavan Gurukul Haridwar Marg, Mora Village, Dadabhai Naoroji Nagar, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1213038,
+    "lng": 72.8258542,
+    "query": "Andheri / Versova, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Roadies Coffee House": {
+    "display_name": "Kharghar, Kharghar Station Road, Belpada Village, Navi Mumbai, Panvel Subdistrict, Raigad, Maharashtra, 410210, India",
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "query": "Kharghar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Rongmit": {
+    "display_name": "State Bank of India, Vrindavan Gurukul Haridwar Marg, Mora Village, Dadabhai Naoroji Nagar, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1213038,
+    "lng": 72.8258542,
+    "query": "Andheri / Versova, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Roofberries": {
+    "display_name": "Wockhardt Hospitals, South Mumbai, Motibai Street, Agripada, Tardeo, E Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400011, India",
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "query": "South Mumbai, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Sanjay Gandhi National Park": {
+    "display_name": "Sanjay Gandhi National Park, Thane, Thane Subdistrict, Thane, Maharashtra, India",
+    "lat": 19.215041,
+    "lng": 72.9121984,
+    "query": "Sanjay Gandhi National Park Mumbai Maharashtra India",
+    "source": "geocoded-nominatim"
+  },
+  "Sardar Pav Bhaji": {
+    "display_name": "Tardeo, E Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400004, India",
+    "lat": 18.9722351,
+    "lng": 72.8203423,
+    "query": "Tardeo, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Sassanian Restaurant & Bakery": {
+    "display_name": null,
+    "lat": null,
+    "lng": null,
+    "query": null,
+    "source": "unresolved"
+  },
+  "Sassoon Dock": {
+    "display_name": "Sassoon Dock, Nanabhai Moos Marg, Cuffe Parade, Colaba, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400005, India",
+    "lat": 18.9144076,
+    "lng": 72.8242278,
+    "query": "Sassoon Dock, Colaba, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Seoul Dak": {
+    "display_name": "Bandra, Gurunanak Marg (Turner Road), Lal Mati (Lal Mitti), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0549792,
+    "lng": 72.8402203,
+    "query": "Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Shankar Bhel": {
+    "display_name": "Shankar Bhel Sandwiches, Swami Vivekanand Road, Willingdon, Santacruz West, Bandra West, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400054, India",
+    "lat": 19.0723694,
+    "lng": 72.8374764,
+    "query": "Shankar Bhel, Khar West, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Shelter by Javaphile": {
+    "display_name": "State Bank of India, Vrindavan Gurukul Haridwar Marg, Mora Village, Dadabhai Naoroji Nagar, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1213038,
+    "lng": 72.8258542,
+    "query": "Andheri / Versova, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Siddhivinayak Temple": {
+    "display_name": "Siddhivinayak Temple, Dadar West, G/N Ward, Mumbai Zone 2, Mumbai City District, Maharashtra, India",
+    "lat": 19.0169869,
+    "lng": 72.8302725,
+    "query": "Siddhivinayak Temple, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Silk route": {
+    "display_name": "Juhu Ville Parle Bus Station, Bhakti Vendanta Swami Marg, Dhangar Wadi, Andheri West, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "query": "Ville Parle, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Smaa": {
+    "display_name": "State Bank of India, Vrindavan Gurukul Haridwar Marg, Mora Village, Dadabhai Naoroji Nagar, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1213038,
+    "lng": 72.8258542,
+    "query": "Andheri / Versova, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Smoke house deli": {
+    "display_name": "Smoke House Deli, 24, B.K. Boman Behram Road, Apollo Bandar, Koli Nagar, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400001, India",
+    "lat": 18.9215619,
+    "lng": 72.8322661,
+    "query": "Smoke house deli, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Soam": {
+    "display_name": "Soam Restaurant, Kulpati KM Munshi Marg, Gamdevi, D Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400036, India",
+    "lat": 18.9574682,
+    "lng": 72.8089759,
+    "query": "Soam, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Social": {
+    "display_name": "Colaba SOCIAL, 24, B.K. Boman Behram Road, Apollo Bandar, Koli Nagar, A Ward, Mumbai Zone 1, Mumbai, Mumbai City District, Maharashtra, 400001, India",
+    "lat": 18.9217405,
+    "lng": 72.8323576,
+    "query": "Social, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Soho house": {
+    "display_name": "Juhu Ville Parle Bus Station, Bhakti Vendanta Swami Marg, Dhangar Wadi, Andheri West, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "query": "Ville Parle, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Soraria": {
+    "display_name": "Wockhardt Hospitals, South Mumbai, Motibai Street, Agripada, Tardeo, E Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400011, India",
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "query": "South Mumbai, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Sorozaie": {
+    "display_name": "State Bank of India, Vrindavan Gurukul Haridwar Marg, Mora Village, Dadabhai Naoroji Nagar, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1213038,
+    "lng": 72.8258542,
+    "query": "Andheri / Versova, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Souk taj mahal palace": {
+    "display_name": "Wockhardt Hospitals, South Mumbai, Motibai Street, Agripada, Tardeo, E Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400011, India",
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "query": "South Mumbai, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Sozo Izakaya": {
+    "display_name": "State Bank of India, Vrindavan Gurukul Haridwar Marg, Mora Village, Dadabhai Naoroji Nagar, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1213038,
+    "lng": 72.8258542,
+    "query": "Andheri / Versova, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Spunky Gourmet cafe": {
+    "display_name": "Bandra, Gurunanak Marg (Turner Road), Lal Mati (Lal Mitti), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0549792,
+    "lng": 72.8402203,
+    "query": "Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "St. Thomas Cathedral": {
+    "display_name": "St Thomas Cathedral, Veer Nariman Road, Kala Ghoda, Fort, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400038, India",
+    "lat": 18.9318624,
+    "lng": 72.8336822,
+    "query": "St. Thomas Cathedral, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Steam room": {
+    "display_name": "Bandra, Gurunanak Marg (Turner Road), Lal Mati (Lal Mitti), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0549792,
+    "lng": 72.8402203,
+    "query": "Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Steps cafe": {
+    "display_name": "Bandra, Gurunanak Marg (Turner Road), Lal Mati (Lal Mitti), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0549792,
+    "lng": 72.8402203,
+    "query": "Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Sthamba Global Brewery": {
+    "display_name": null,
+    "lat": null,
+    "lng": null,
+    "query": null,
+    "source": "unresolved"
+  },
+  "Subko": {
+    "display_name": "Subko Mini at Abode Bombay, Mahakavi Bhushan Road (Lansdowne Road), Apollo Bandar, Fort, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400001, India",
+    "lat": 18.9237378,
+    "lng": 72.8327082,
+    "query": "Subko, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Suraj lama momo": {
+    "display_name": "State Bank of India, Vrindavan Gurukul Haridwar Marg, Mora Village, Dadabhai Naoroji Nagar, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1213038,
+    "lng": 72.8258542,
+    "query": "Andheri / Versova, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Swati Snacks": {
+    "display_name": "Swati snacks, Javji Dadaji Marg, Chikalwadi, Gamdevi, D Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400007, India",
+    "lat": 18.9664905,
+    "lng": 72.8134201,
+    "query": "Swati Snacks, Tardeo, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Swords Cafe": {
+    "display_name": "Kharghar, Kharghar Station Road, Belpada Village, Navi Mumbai, Panvel Subdistrict, Raigad, Maharashtra, 410210, India",
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "query": "Kharghar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Taatsu": {
+    "display_name": "Taatsu Japanese Cheesecake Tarts, Chapel Road, Ranwar Village Square, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.05291,
+    "lng": 72.828768,
+    "query": "Taatsu, Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Taj Ice Cream": {
+    "display_name": null,
+    "lat": null,
+    "lng": null,
+    "query": null,
+    "source": "unresolved"
+  },
+  "Tales of Tavern": {
+    "display_name": "Belapur Fort, CIDCO Guest House Road, Belapur West, Navi Mumbai, Thane Subdistrict, Thane, Maharashtra, 400706, India",
+    "lat": 19.0051696,
+    "lng": 73.0282853,
+    "query": "Belapur, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Tanjore Tiffin Room": {
+    "display_name": "Khar Road, Chitrakar Durandhar Road (2nd Road), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400052, India",
+    "lat": 19.0682411,
+    "lng": 72.8400412,
+    "query": "Khar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Tawa Restaurant": {
+    "display_name": "Gandhi Hospital - Navi Mumbai, Swatantyaveer Sawarkar Marg, Airoli Sector 5, Airoli, Navi Mumbai, Thane Subdistrict, Thane, Maharashtra, 400022, India",
+    "lat": 19.1511011,
+    "lng": 72.9995356,
+    "query": "Navi Mumbai, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "The Bombay cartel": {
+    "display_name": "Wockhardt Hospitals, South Mumbai, Motibai Street, Agripada, Tardeo, E Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400011, India",
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "query": "South Mumbai, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "The Nook": {
+    "display_name": "The Nook, Dr. Peter Dias Road, Mount Mary, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0502033,
+    "lng": 72.8243192,
+    "query": "The Nook, Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "The conservatory": {
+    "display_name": "Juhu Ville Parle Bus Station, Bhakti Vendanta Swami Marg, Dhangar Wadi, Andheri West, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "query": "Ville Parle, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "The dimsum room": {
+    "display_name": "Wockhardt Hospitals, South Mumbai, Motibai Street, Agripada, Tardeo, E Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400011, India",
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "query": "South Mumbai, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Therapy": {
+    "display_name": "Therapy, Jai Prakash Road, Seven Bungalows, Versova, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400061, India",
+    "lat": 19.1300633,
+    "lng": 72.8216793,
+    "query": "Therapy, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Tiger yaki": {
+    "display_name": "Tiger Yaki, New Kantwadi Road, Malla, Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.061944,
+    "lng": 72.8244934,
+    "query": "Tiger yaki, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Time To Sea": {
+    "display_name": null,
+    "lat": null,
+    "lng": null,
+    "query": null,
+    "source": "unresolved"
+  },
+  "Tokyo matcha bar": {
+    "display_name": "Tokyo Matcha Bar, Chapel Road, Ranwar Village Square, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0527561,
+    "lng": 72.8287399,
+    "query": "Tokyo matcha bar, Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Torii": {
+    "display_name": "Khar Road, Chitrakar Durandhar Road (2nd Road), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400052, India",
+    "lat": 19.0682411,
+    "lng": 72.8400412,
+    "query": "Khar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Tost": {
+    "display_name": "State Bank of India, Vrindavan Gurukul Haridwar Marg, Mora Village, Dadabhai Naoroji Nagar, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1213038,
+    "lng": 72.8258542,
+    "query": "Andheri / Versova, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Toto's Garage": {
+    "display_name": "Toto's Garage, 30, Dr KS Hedgewar Road (30th Road), Adarsh Nagar, Khar, Bandra West, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0624858,
+    "lng": 72.8298004,
+    "query": "Toto's Garage, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Trishna": {
+    "display_name": "Trishna, Rope Walk Street, Kala Ghoda, Fort, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400032, India",
+    "lat": 18.9286576,
+    "lng": 72.8323932,
+    "query": "Trishna, Kala Ghoda / Fort, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Tuya's": {
+    "display_name": "Juhu Ville Parle Bus Station, Bhakti Vendanta Swami Marg, Dhangar Wadi, Andheri West, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1159409,
+    "lng": 72.8312863,
+    "query": "Ville Parle, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Twenty Seven Bakehouse": {
+    "display_name": "State Bank of India, New Kantwadi Road, Malla, Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0612409,
+    "lng": 72.8245069,
+    "query": "Pali Hill / Bandra West, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Uncles's chinese": {
+    "display_name": "State Bank of India, Vrindavan Gurukul Haridwar Marg, Mora Village, Dadabhai Naoroji Nagar, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400058, India",
+    "lat": 19.1213038,
+    "lng": 72.8258542,
+    "query": "Andheri / Versova, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Veronica's": {
+    "display_name": "Veronica\u2018s, Veronica Street, Ranwar Village Square, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0540462,
+    "lng": 72.8268024,
+    "query": "Veronica's, Ranwar / Bandra West, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Veronicas": {
+    "display_name": "Bandra, Gurunanak Marg (Turner Road), Lal Mati (Lal Mitti), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0549792,
+    "lng": 72.8402203,
+    "query": "Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Versova social": {
+    "display_name": "Versova Social, Mumbai Coastal Road - Phase II, Mandar Apartments, Sunder Wadi, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400061, India",
+    "lat": 19.1263675,
+    "lng": 72.8205036,
+    "query": "Versova social, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Wagamama": {
+    "display_name": "Wockhardt Hospitals, South Mumbai, Motibai Street, Agripada, Tardeo, E Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400011, India",
+    "lat": 18.9752099,
+    "lng": 72.8239654,
+    "query": "South Mumbai, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Walkeshwar Temple": {
+    "display_name": "Walkeshwar Temple, Banganga Lane, Malabar Hill, D Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400006, India",
+    "lat": 18.9456145,
+    "lng": 72.7932007,
+    "query": "Walkeshwar Temple, Malabar Hill, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Walkeshwar Temple precinct": {
+    "display_name": "Malabar Hill, D Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400036, India",
+    "lat": 18.9581616,
+    "lng": 72.8033665,
+    "query": "Malabar Hill, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "YVR Cafe": {
+    "display_name": "Kharghar, Kharghar Station Road, Belpada Village, Navi Mumbai, Panvel Subdistrict, Raigad, Maharashtra, 410210, India",
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "query": "Kharghar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Yacht": {
+    "display_name": "Yacht, Hill Road, Chimbai Village, Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0548533,
+    "lng": 72.8255119,
+    "query": "Yacht, Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Yam Sai": {
+    "display_name": "Bandra, Gurunanak Marg (Turner Road), Lal Mati (Lal Mitti), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0549792,
+    "lng": 72.8402203,
+    "query": "Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Yazdani Bakery": {
+    "display_name": "Yazdani Restaurant & Bakery, Cawasji Patel Street, Bora Bazaar, Fort, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400001, India",
+    "lat": 18.9330785,
+    "lng": 72.8335542,
+    "query": "Yazdani Bakery, Fort, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Yeti": {
+    "display_name": "Bandra, Gurunanak Marg (Turner Road), Lal Mati (Lal Mitti), Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+    "lat": 19.0549792,
+    "lng": 72.8402203,
+    "query": "Bandra, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Zeno Ice Cream and Pizzeria": {
+    "display_name": "Kharghar, Kharghar Station Road, Belpada Village, Navi Mumbai, Panvel Subdistrict, Raigad, Maharashtra, 410210, India",
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "query": "Kharghar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  },
+  "Zero Degrees": {
+    "display_name": "Kharghar, Kharghar Station Road, Belpada Village, Navi Mumbai, Panvel Subdistrict, Raigad, Maharashtra, 410210, India",
+    "lat": 19.025773,
+    "lng": 73.0591845,
+    "query": "Kharghar, Mumbai, Maharashtra, India",
+    "source": "geocoded-nominatim"
+  }
+}

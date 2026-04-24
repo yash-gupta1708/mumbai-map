@@ -1,0 +1,17 @@
+{
+  "name": "Mumbai Field Guide",
+  "short_name": "Mumbai Map",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4ead8",
+  "theme_color": "#f97316",
+  "description": "Mumbai trip planner with map layers, local places, day plans, and live transit suggestions.",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
